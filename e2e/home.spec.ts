@@ -1,0 +1,80 @@
+import { expect, type Page, test } from "@playwright/test";
+import { ALL_WORK_CATEGORIES, work } from "@/data/work";
+import { filterWork, getDefaultYearRange, getYearBounds } from "@/lib/work";
+
+// Expectations come from the real content and the same filter logic the page
+// uses, so adding or editing work items doesn't break these tests.
+const PAGE_SIZE = 3;
+const bounds = getYearBounds(work);
+const defaultRange = getDefaultYearRange(bounds, 5);
+
+const titlesOf = (items: typeof work) => items.map((i) => i.workInfo.title);
+
+const cardTitles = (page: Page) =>
+  page.locator('[data-slot="card-title"]').allTextContents();
+const counter = (page: Page) => page.getByText(/^\d+ \/ \d+$/);
+const loadMore = (page: Page) =>
+  page.getByRole("button", { name: "Load more work" });
+
+test.beforeEach(async ({ page }) => {
+  await page.goto("/");
+});
+
+test("renders every section", async ({ page }) => {
+  await expect(
+    page.getByRole("heading", { level: 1, name: "welcome" }),
+  ).toBeVisible();
+  for (const name of ["work", "about", "contact"]) {
+    await expect(
+      page.getByRole("heading", { level: 2, name, exact: true }),
+    ).toBeVisible();
+  }
+});
+
+test("load more pages through the default year range", async ({ page }) => {
+  const expected = titlesOf(
+    filterWork(work, defaultRange, ALL_WORK_CATEGORIES),
+  );
+  expect(expected.length).toBeGreaterThan(PAGE_SIZE);
+
+  await expect(counter(page)).toHaveText(`${PAGE_SIZE} / ${expected.length}`);
+  expect(await cardTitles(page)).toEqual(expected.slice(0, PAGE_SIZE));
+
+  for (let shown = PAGE_SIZE; shown < expected.length; shown += PAGE_SIZE) {
+    await loadMore(page).click();
+  }
+
+  await expect(counter(page)).toHaveText(
+    `${expected.length} / ${expected.length}`,
+  );
+  expect(await cardTitles(page)).toEqual(expected);
+  await expect(loadMore(page)).toBeDisabled();
+});
+
+test("category filter narrows the list", async ({ page }) => {
+  const development = page.getByRole("button", { name: "Development" });
+  await expect(development).toHaveAttribute("aria-pressed", "true");
+  await development.click();
+  await expect(development).toHaveAttribute("aria-pressed", "false");
+
+  const expected = titlesOf(
+    filterWork(
+      work,
+      defaultRange,
+      ALL_WORK_CATEGORIES.filter((c) => c !== "development"),
+    ),
+  );
+  const shown = Math.min(PAGE_SIZE, expected.length);
+  await expect(counter(page)).toHaveText(`${shown} / ${expected.length}`);
+  expect(await cardTitles(page)).toEqual(expected.slice(0, shown));
+});
+
+test("year slider widens the range to all years", async ({ page }) => {
+  // The first thumb is the range start; Home moves it to the earliest year.
+  await page.getByRole("slider").first().press("Home");
+
+  const expected = titlesOf(filterWork(work, bounds, ALL_WORK_CATEGORIES));
+  await expect(counter(page)).toHaveText(
+    `${Math.min(PAGE_SIZE, expected.length)} / ${expected.length}`,
+  );
+});
