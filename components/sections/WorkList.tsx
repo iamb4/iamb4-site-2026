@@ -1,12 +1,16 @@
 "use client";
 
-import { useMemo, useState } from "react";
 import { Plus } from "lucide-react";
-import { Button } from "@/components/ui/button";
+import { useMemo, useState } from "react";
 import { CategoryFilter } from "@/components/sections/CategoryFilter";
 import { WorkCard } from "@/components/sections/WorkCard";
 import { YearRangeSlider } from "@/components/sections/YearRangeSlider";
-import { ALL_WORK_CATEGORIES, WorkItem, WorkItemCategory } from "@/data/work";
+import { Button } from "@/components/ui/button";
+import {
+  ALL_WORK_CATEGORIES,
+  type WorkItem,
+  type WorkItemCategory,
+} from "@/data/work";
 
 const PAGE_SIZE = 3;
 const DEFAULT_RANGE_YEARS = 5;
@@ -17,32 +21,31 @@ export function WorkList({ items }: { items: WorkItem[] }) {
   const maxYear = Math.max(...allYears);
   const defaultStartYear = Math.max(
     minYear,
-    maxYear - (DEFAULT_RANGE_YEARS - 1)
+    maxYear - (DEFAULT_RANGE_YEARS - 1),
   );
 
   const [range, setRange] = useState<[number, number]>([
     defaultStartYear,
     maxYear,
   ]);
-  const [selectedCategories, setSelectedCategories] = useState<
-    WorkItemCategory[]
-  >(ALL_WORK_CATEGORIES);
+  const [selectedCategories, setSelectedCategories] =
+    useState<WorkItemCategory[]>(ALL_WORK_CATEGORIES);
   const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
 
   const filteredItems = useMemo(
     () =>
       items.filter((item) => {
         const inRange = item.years.some(
-          (year) => year >= range[0] && year <= range[1]
+          (year) => year >= range[0] && year <= range[1],
         );
         const inCategory =
           selectedCategories.length === 0 ||
           item.categories.some((category) =>
-            selectedCategories.includes(category)
+            selectedCategories.includes(category),
           );
         return inRange && inCategory;
       }),
-    [items, range, selectedCategories]
+    [items, range, selectedCategories],
   );
 
   const visibleItems = filteredItems.slice(0, visibleCount);
@@ -91,7 +94,7 @@ export function WorkList({ items }: { items: WorkItem[] }) {
           disabled={!hasMore}
           onClick={() =>
             setVisibleCount((count) =>
-              Math.min(count + PAGE_SIZE, filteredItems.length)
+              Math.min(count + PAGE_SIZE, filteredItems.length),
             )
           }
           aria-label="Load more work"

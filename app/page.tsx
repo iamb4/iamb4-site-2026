@@ -1,10 +1,10 @@
 import Image from "next/image";
 import { ContentSection } from "@/components/sections/ContentSection";
 import { WorkList } from "@/components/sections/WorkList";
-import { welcome } from "@/data/welcome";
-import { workCopy, work } from "@/data/work";
 import { about } from "@/data/about";
 import { contact } from "@/data/contact";
+import { welcome } from "@/data/welcome";
+import { work, workCopy } from "@/data/work";
 
 export default function Home() {
   return (

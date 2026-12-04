@@ -1,4 +1,4 @@
-import { ContentBlock } from "@/types/content";
+import type { ContentBlock } from "@/types/content";
 
 export const welcome: ContentBlock[] = [
   {
