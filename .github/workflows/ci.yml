@@ -41,10 +41,13 @@ jobs:
     steps:
       - uses: actions/checkout@v7
 
+      # Restore the pnpm cache only; the check job saves it, and both
+      # jobs saving the same key at once makes one of them fail to save.
       - uses: pnpm/setup@v3
         with:
           runtime: node@22
           cache: true
+          save-cache: false
           require-lockfile: true
 
       - run: pnpm exec playwright install --with-deps chromium
