@@ -16,9 +16,15 @@ export function HeadlineAndCopy({
   const Tag = as;
 
   return (
-    <div className="mb-11">
-      <Tag className="mb-5">{title}</Tag>
-      {text && <p>{text}</p>}
+    <div className="mb-20">
+      <Tag className="mb-8 text-6xl font-bold tracking-tight text-foreground">
+        {title}
+      </Tag>
+      {text && (
+        <p className="text-2xl leading-relaxed text-muted-foreground">
+          {text}
+        </p>
+      )}
       {children}
     </div>
   );
