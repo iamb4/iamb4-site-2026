@@ -1,3 +1,4 @@
+// biome-ignore-all lint/suspicious/noArrayIndexKey: blocks are static content that is never reordered, so index keys are stable.
 import type { ContentBlock } from "@/types/content";
 
 export function ContentBlocks({ blocks }: { blocks: ContentBlock[] }) {
