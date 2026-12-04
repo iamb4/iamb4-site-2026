@@ -2,7 +2,7 @@
 
 import { Code2, Fingerprint, Paintbrush, Shirt } from "lucide-react";
 import { ToggleGroup, ToggleGroupItem } from "@/components/ui/toggle-group";
-import { WorkItemCategory } from "@/data/work";
+import type { WorkItemCategory } from "@/data/work";
 
 const categoryIcons: Record<WorkItemCategory, typeof Paintbrush> = {
   design: Paintbrush,

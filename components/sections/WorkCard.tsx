@@ -8,7 +8,7 @@ import {
   CardTitle,
 } from "@/components/ui/card";
 import { Separator } from "@/components/ui/separator";
-import { WorkItemCategory } from "@/data/work";
+import type { WorkItemCategory } from "@/data/work";
 
 const categoryIcons: Record<WorkItemCategory, typeof Paintbrush> = {
   design: Paintbrush,

@@ -1,4 +1,4 @@
-import { ReactNode } from "react";
+import type { ReactNode } from "react";
 
 type HeadlineAndCopyType = {
   title: string;
@@ -21,9 +21,7 @@ export function HeadlineAndCopy({
         {title}
       </Tag>
       {text && (
-        <p className="text-2xl leading-relaxed text-muted-foreground">
-          {text}
-        </p>
+        <p className="text-2xl leading-relaxed text-muted-foreground">{text}</p>
       )}
       {children}
     </div>

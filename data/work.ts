@@ -1,4 +1,4 @@
-import { ContentBlock } from "@/types/content";
+import type { ContentBlock } from "@/types/content";
 
 export const workCopy: ContentBlock[] = [
   {
@@ -10,9 +10,13 @@ export const workCopy: ContentBlock[] = [
       },
     ],
   },
-]
+];
 
-export type WorkItemCategory = "design" | "development" | "identity" | "apparel";
+export type WorkItemCategory =
+  | "design"
+  | "development"
+  | "identity"
+  | "apparel";
 
 export const ALL_WORK_CATEGORIES: WorkItemCategory[] = [
   "design",
@@ -50,8 +54,7 @@ export const work: WorkItem[] = [
     workInfo: {
       tagline: "Front-end Developer",
       title: "Onset Ventures",
-      description:
-        "Front-end development work for the Onset Ventures website.",
+      description: "Front-end development work for the Onset Ventures website.",
     },
     categories: ["development"],
     years: [2024],

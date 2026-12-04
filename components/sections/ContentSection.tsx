@@ -1,7 +1,7 @@
-import { ReactNode } from "react";
-import { ContentBlock } from "@/types/content";
-import { HeadlineAndCopy } from "@/components/sections/HeadlineCopy";
+import type { ReactNode } from "react";
 import { ContentBlocks } from "@/components/sections/ContentBlocks";
+import { HeadlineAndCopy } from "@/components/sections/HeadlineCopy";
+import type { ContentBlock } from "@/types/content";
 
 type ContentSectionProps = {
   title: string;
