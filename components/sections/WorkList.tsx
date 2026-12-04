@@ -11,47 +11,36 @@ import {
   type WorkItem,
   type WorkItemCategory,
 } from "@/data/work";
+import {
+  filterWork,
+  getDefaultYearRange,
+  getYearBounds,
+  type YearRange,
+} from "@/lib/work";
 
 const PAGE_SIZE = 3;
 const DEFAULT_RANGE_YEARS = 5;
 
 export function WorkList({ items }: { items: WorkItem[] }) {
-  const allYears = items.flatMap((item) => item.years);
-  const minYear = Math.min(...allYears);
-  const maxYear = Math.max(...allYears);
-  const defaultStartYear = Math.max(
-    minYear,
-    maxYear - (DEFAULT_RANGE_YEARS - 1),
-  );
+  const bounds = getYearBounds(items);
+  const [minYear, maxYear] = bounds;
 
-  const [range, setRange] = useState<[number, number]>([
-    defaultStartYear,
-    maxYear,
-  ]);
+  const [range, setRange] = useState<YearRange>(() =>
+    getDefaultYearRange(bounds, DEFAULT_RANGE_YEARS),
+  );
   const [selectedCategories, setSelectedCategories] =
     useState<WorkItemCategory[]>(ALL_WORK_CATEGORIES);
   const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
 
   const filteredItems = useMemo(
-    () =>
-      items.filter((item) => {
-        const inRange = item.years.some(
-          (year) => year >= range[0] && year <= range[1],
-        );
-        const inCategory =
-          selectedCategories.length === 0 ||
-          item.categories.some((category) =>
-            selectedCategories.includes(category),
-          );
-        return inRange && inCategory;
-      }),
+    () => filterWork(items, range, selectedCategories),
     [items, range, selectedCategories],
   );
 
   const visibleItems = filteredItems.slice(0, visibleCount);
   const hasMore = visibleCount < filteredItems.length;
 
-  function handleRangeChange(next: [number, number]) {
+  function handleRangeChange(next: YearRange) {
     setRange(next);
     setVisibleCount(PAGE_SIZE);
   }

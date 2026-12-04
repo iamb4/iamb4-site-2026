@@ -9,6 +9,7 @@ import {
 } from "@/components/ui/card";
 import { Separator } from "@/components/ui/separator";
 import type { WorkItemCategory } from "@/data/work";
+import { formatYears } from "@/lib/work";
 
 const categoryIcons: Record<WorkItemCategory, typeof Paintbrush> = {
   design: Paintbrush,
@@ -16,12 +17,6 @@ const categoryIcons: Record<WorkItemCategory, typeof Paintbrush> = {
   identity: Fingerprint,
   apparel: Shirt,
 };
-
-function formatYears(years: number[]) {
-  const sorted = [...years].sort((a, b) => a - b);
-  if (sorted.length <= 1) return String(sorted[0]);
-  return `${sorted[0]}–${sorted[sorted.length - 1]}`;
-}
 
 type WorkCardProps = {
   tagline: string;
