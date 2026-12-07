@@ -1,7 +1,7 @@
 {
   "fileKey": "FfniG3sIMLyGUlQ6LCmUSc",
   "updated": "2026-12-07",
-  "checkpoint": "Version 'Before design-sync setup' saved manually by the user before any changes",
+  "checkpoint": "Versions saved manually by the user before design-sync setup and before Phase 3 Figma bindings",
   "pages": {
     "Final": "0:1",
     "Components": "439:50",
@@ -58,9 +58,10 @@
     "text-styles",
     "proposed-components",
     "move-components-to-components-page",
-    "proposals-approved-and-moved"
+    "proposals-approved-and-moved",
+    "phase3-figma-bindings"
   ],
-  "next": "Phase 2 review of CLAUDE.md, then Phase 3 (tokens)",
+  "next": "Phase 4: Code Connect (try one mapping first)",
   "componentsPage": {
     "headline-text-block": "157:53",
     "portfolio-item-1": "161:121",
