@@ -1,0 +1,304 @@
+{
+  "$comment": "Exported from Figma file FfniG3sIMLyGUlQ6LCmUSc (local variables and text styles). Re-export from Figma when variables change, then run `pnpm tokens`.",
+  "exported": "2026-12-07",
+  "collections": [
+    {
+      "name": "Color",
+      "modes": ["Light", "Dark"],
+      "variables": [
+        {
+          "name": "color/background",
+          "type": "COLOR",
+          "web": "var(--background)",
+          "values": {
+            "Light": { "r": 0.9412, "g": 0.9412, "b": 0.9412, "a": 1 },
+            "Dark": { "r": 0.0116, "g": 0.0276, "b": 0.0719, "a": 1 }
+          }
+        },
+        {
+          "name": "color/foreground",
+          "type": "COLOR",
+          "web": "var(--foreground)",
+          "values": {
+            "Light": { "r": 0, "g": 0, "b": 0, "a": 1 },
+            "Dark": { "r": 0.9764, "g": 0.981, "b": 0.9856, "a": 1 }
+          }
+        },
+        {
+          "name": "color/card",
+          "type": "COLOR",
+          "web": "var(--card)",
+          "values": {
+            "Light": { "r": 1, "g": 1, "b": 1, "a": 1 },
+            "Dark": { "r": 0.0645, "g": 0.0937, "b": 0.1568, "a": 1 }
+          }
+        },
+        {
+          "name": "color/card-foreground",
+          "type": "COLOR",
+          "web": "var(--card-foreground)",
+          "values": {
+            "Light": { "r": 0, "g": 0, "b": 0, "a": 1 },
+            "Dark": { "r": 0.9764, "g": 0.981, "b": 0.9856, "a": 1 }
+          }
+        },
+        {
+          "name": "color/popover",
+          "type": "COLOR",
+          "web": "var(--popover)",
+          "values": {
+            "Light": { "r": 1, "g": 1, "b": 1, "a": 1 },
+            "Dark": { "r": 0.0645, "g": 0.0937, "b": 0.1568, "a": 1 }
+          }
+        },
+        {
+          "name": "color/popover-foreground",
+          "type": "COLOR",
+          "web": "var(--popover-foreground)",
+          "values": {
+            "Light": { "r": 0, "g": 0, "b": 0, "a": 1 },
+            "Dark": { "r": 0.9764, "g": 0.981, "b": 0.9856, "a": 1 }
+          }
+        },
+        {
+          "name": "color/primary",
+          "type": "COLOR",
+          "web": "var(--primary)",
+          "values": {
+            "Light": { "r": 0.0645, "g": 0.0937, "b": 0.1568, "a": 1 },
+            "Dark": { "r": 0.8983, "g": 0.9064, "b": 0.9226, "a": 1 }
+          }
+        },
+        {
+          "name": "color/primary-foreground",
+          "type": "COLOR",
+          "web": "var(--primary-foreground)",
+          "values": {
+            "Light": { "r": 0.9764, "g": 0.981, "b": 0.9856, "a": 1 },
+            "Dark": { "r": 0.0645, "g": 0.0937, "b": 0.1568, "a": 1 }
+          }
+        },
+        {
+          "name": "color/secondary",
+          "type": "COLOR",
+          "web": "var(--secondary)",
+          "values": {
+            "Light": { "r": 0.9528, "g": 0.9569, "b": 0.9651, "a": 1 },
+            "Dark": { "r": 0.117, "g": 0.1608, "b": 0.222, "a": 1 }
+          }
+        },
+        {
+          "name": "color/secondary-foreground",
+          "type": "COLOR",
+          "web": "var(--secondary-foreground)",
+          "values": {
+            "Light": { "r": 0.0645, "g": 0.0937, "b": 0.1568, "a": 1 },
+            "Dark": { "r": 0.9764, "g": 0.981, "b": 0.9856, "a": 1 }
+          }
+        },
+        {
+          "name": "color/muted",
+          "type": "COLOR",
+          "web": "var(--muted)",
+          "values": {
+            "Light": { "r": 0.9528, "g": 0.9569, "b": 0.9651, "a": 1 },
+            "Dark": { "r": 0.117, "g": 0.1608, "b": 0.222, "a": 1 }
+          }
+        },
+        {
+          "name": "color/muted-foreground",
+          "type": "COLOR",
+          "web": "var(--muted-foreground)",
+          "values": {
+            "Light": { "r": 0, "g": 0, "b": 0, "a": 0.8 },
+            "Dark": { "r": 0.6, "g": 0.6314, "b": 0.6852, "a": 1 }
+          }
+        },
+        {
+          "name": "color/accent",
+          "type": "COLOR",
+          "web": "var(--accent)",
+          "values": {
+            "Light": { "r": 0.9528, "g": 0.9569, "b": 0.9651, "a": 1 },
+            "Dark": { "r": 0.117, "g": 0.1608, "b": 0.222, "a": 1 }
+          }
+        },
+        {
+          "name": "color/accent-foreground",
+          "type": "COLOR",
+          "web": "var(--accent-foreground)",
+          "values": {
+            "Light": { "r": 0.0645, "g": 0.0937, "b": 0.1568, "a": 1 },
+            "Dark": { "r": 0.9764, "g": 0.981, "b": 0.9856, "a": 1 }
+          }
+        },
+        {
+          "name": "color/destructive",
+          "type": "COLOR",
+          "web": "var(--destructive)",
+          "values": {
+            "Light": { "r": 0.9065, "g": 0, "b": 0.0422, "a": 1 },
+            "Dark": { "r": 1, "g": 0.3912, "b": 0.4039, "a": 1 }
+          }
+        },
+        {
+          "name": "color/border",
+          "type": "COLOR",
+          "web": "var(--border)",
+          "values": {
+            "Light": { "r": 0.9216, "g": 0.902, "b": 0.9059, "a": 1 },
+            "Dark": { "r": 1, "g": 1, "b": 1, "a": 0.1 }
+          }
+        },
+        {
+          "name": "color/input",
+          "type": "COLOR",
+          "web": "var(--input)",
+          "values": {
+            "Light": { "r": 0.9216, "g": 0.902, "b": 0.9059, "a": 1 },
+            "Dark": { "r": 1, "g": 1, "b": 1, "a": 0.15 }
+          }
+        },
+        {
+          "name": "color/ring",
+          "type": "COLOR",
+          "web": "var(--ring)",
+          "values": {
+            "Light": { "r": 0.6, "g": 0.6314, "b": 0.6852, "a": 1 },
+            "Dark": { "r": 0.4155, "g": 0.4471, "b": 0.5105, "a": 1 }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Spacing",
+      "modes": ["Value"],
+      "variables": [
+        {
+          "name": "spacing/2",
+          "type": "FLOAT",
+          "web": "calc(var(--spacing) * 2)",
+          "values": { "Value": 8 }
+        },
+        {
+          "name": "spacing/3",
+          "type": "FLOAT",
+          "web": "calc(var(--spacing) * 3)",
+          "values": { "Value": 12 }
+        },
+        {
+          "name": "spacing/7",
+          "type": "FLOAT",
+          "web": "calc(var(--spacing) * 7)",
+          "values": { "Value": 28 }
+        },
+        {
+          "name": "spacing/8",
+          "type": "FLOAT",
+          "web": "calc(var(--spacing) * 8)",
+          "values": { "Value": 32 }
+        },
+        {
+          "name": "spacing/9",
+          "type": "FLOAT",
+          "web": "calc(var(--spacing) * 9)",
+          "values": { "Value": 36 }
+        },
+        {
+          "name": "spacing/11",
+          "type": "FLOAT",
+          "web": "calc(var(--spacing) * 11)",
+          "values": { "Value": 44 }
+        },
+        {
+          "name": "spacing/16",
+          "type": "FLOAT",
+          "web": "calc(var(--spacing) * 16)",
+          "values": { "Value": 64 }
+        },
+        {
+          "name": "spacing/22",
+          "type": "FLOAT",
+          "web": "calc(var(--spacing) * 22)",
+          "values": { "Value": 88 }
+        }
+      ]
+    },
+    {
+      "name": "Radius",
+      "modes": ["Value"],
+      "variables": [
+        {
+          "name": "radius/none",
+          "type": "FLOAT",
+          "web": "0",
+          "values": { "Value": 0 }
+        },
+        {
+          "name": "radius/full",
+          "type": "FLOAT",
+          "web": "calc(infinity * 1px)",
+          "values": { "Value": 9999 }
+        }
+      ]
+    }
+  ],
+  "textStyles": [
+    {
+      "name": "Heading/Section",
+      "family": "Inter",
+      "style": "Bold",
+      "size": 48,
+      "lineHeight": 60,
+      "letterSpacing": -0.528
+    },
+    {
+      "name": "Body/Copy",
+      "family": "Inter",
+      "style": "Medium",
+      "size": 20,
+      "lineHeight": 34,
+      "letterSpacing": -0.34
+    },
+    {
+      "name": "Card/Title",
+      "family": "Inter",
+      "style": "Bold",
+      "size": 24,
+      "lineHeight": 22,
+      "letterSpacing": -0.408
+    },
+    {
+      "name": "Card/Tagline",
+      "family": "Inter",
+      "style": "Regular",
+      "size": 14,
+      "lineHeight": 22,
+      "letterSpacing": -0.238
+    },
+    {
+      "name": "Card/Description",
+      "family": "Inter",
+      "style": "Regular",
+      "size": 14,
+      "lineHeight": 22,
+      "letterSpacing": -0.084
+    },
+    {
+      "name": "Label",
+      "family": "Inter",
+      "style": "Medium",
+      "size": 14,
+      "lineHeight": 22,
+      "letterSpacing": -0.238
+    },
+    {
+      "name": "Caption",
+      "family": "Inter",
+      "style": "Regular",
+      "size": 14,
+      "lineHeight": 20,
+      "letterSpacing": 0
+    }
+  ]
+}
