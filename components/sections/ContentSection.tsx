@@ -19,7 +19,9 @@ export function ContentSection({
   return (
     <section>
       <HeadlineAndCopy title={title} as={as}>
-        <ContentBlocks blocks={blocks} />
+        <div>
+          <ContentBlocks blocks={blocks} />
+        </div>
         {children}
       </HeadlineAndCopy>
     </section>

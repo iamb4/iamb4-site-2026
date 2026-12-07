@@ -8,7 +8,7 @@ export function ContentBlocks({ blocks }: { blocks: ContentBlock[] }) {
       return (
         <p
           key={i}
-          className="mb-6 text-2xl leading-relaxed text-muted-foreground last:mb-0"
+          className="mb-6 text-body-copy text-muted-foreground last:mb-0"
         >
           {blockText}
         </p>
@@ -17,7 +17,7 @@ export function ContentBlocks({ blocks }: { blocks: ContentBlock[] }) {
       return (
         <ul
           key={i}
-          className="mb-6 list-disc space-y-2 pl-6 text-2xl leading-relaxed text-muted-foreground last:mb-0"
+          className="mb-6 list-disc space-y-2 pl-6 text-body-copy text-muted-foreground last:mb-0"
         >
           {block.content.map((c, j) => (
             <li key={j}>{c.text}</li>

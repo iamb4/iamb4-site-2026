@@ -16,7 +16,7 @@ export function YearRangeSlider({
   onValueChange,
 }: YearRangeSliderProps) {
   return (
-    <div className="mb-10">
+    <div>
       <div className="mb-3 flex justify-between text-sm text-muted-foreground">
         <span>{value[1]}</span>
         <span>{value[0]}</span>

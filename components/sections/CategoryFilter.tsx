@@ -38,7 +38,7 @@ export function CategoryFilter({
       onValueChange={(next: string[]) =>
         onValueChange(next as WorkItemCategory[])
       }
-      className="mb-10 flex-wrap justify-start"
+      className="flex-wrap justify-start"
     >
       {categories.map((category) => {
         const Icon = categoryIcons[category];
