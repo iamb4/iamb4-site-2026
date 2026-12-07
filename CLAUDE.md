@@ -28,6 +28,9 @@ audit and decisions: `docs/design-sync/` (`audit.md`, `figma-state.json` for nod
 
 ### Component map
 
+Code Connect isn't available on the Pro plan. Property ↔ prop details live in
+`docs/design-sync/component-map.md`; keep it and this table up to date.
+
 | Figma component | Code |
 | --- | --- |
 | `headline-text-block` | `components/sections/HeadlineCopy.tsx` (via `ContentSection`) |
@@ -61,6 +64,10 @@ audit and decisions: `docs/design-sync/` (`audit.md`, `figma-state.json` for nod
 - Figma variable names match the CSS variables: `color/background` → `var(--background)`.
   `spacing/N` is Tailwind's `N` step (`spacing/7` = `gap-7` = 28px).
 - Font: **Inter** everywhere.
+- Text styles are Tailwind utilities (`text-heading-section`, `text-body-copy`, `text-card-title`,
+  `text-card-tagline`, `text-card-description`, `text-label`, `text-caption`). Each sets size,
+  line height, tracking and weight, so don't add `font-*`, `leading-*` or `tracking-*` next to one.
+  `pnpm tokens` also writes `lib/text-styles.generated.ts` so `cn` merges them correctly.
 
 ### Figma read limits
 

@@ -98,3 +98,18 @@ writeFileSync(join(root, target), css);
 console.log(
   `Wrote ${target}: ${colors.variables.length} colors x 2 modes, ${data.textStyles.length} text styles`,
 );
+
+// The text-style names, so `cn` treats `text-card-title` etc. as font sizes
+// rather than colors when merging classes (see lib/utils.ts).
+const textStylesTarget = "lib/text-styles.generated.ts";
+const names = data.textStyles.map((s) => `  "${slug(s.name)}",`).join("\n");
+writeFileSync(
+  join(root, textStylesTarget),
+  `// GENERATED FILE: do not hand-edit. Run \`pnpm tokens\` (scripts/generate-tokens.mjs).
+// Tailwind \`text-*\` utilities generated from the Figma text styles.
+export const TEXT_STYLES = [
+${names}
+];
+`,
+);
+console.log(`Wrote ${textStylesTarget}`);
