@@ -37,7 +37,7 @@ export default function RootLayout({
           enableSystem
           disableTransitionOnChange
         >
-          <div className="mx-auto w-full max-w-6xl px-4">
+          <div className="mx-auto w-full max-w-308 px-4">
             <main>{children}</main>
             <Footer />
           </div>

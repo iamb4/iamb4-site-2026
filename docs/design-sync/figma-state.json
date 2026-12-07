@@ -59,9 +59,12 @@
     "proposed-components",
     "move-components-to-components-page",
     "proposals-approved-and-moved",
-    "phase3-figma-bindings"
+    "phase3-figma-bindings",
+    "phase4-component-map",
+    "phase5-components",
+    "phase6-route-/"
   ],
-  "next": "Phase 4: Code Connect (try one mapping first)",
+  "next": "User reviews 'Proposed from code' (page with slider/filter/footer, work list states)",
   "componentsPage": {
     "headline-text-block": "157:53",
     "portfolio-item-1": "161:121",
@@ -86,5 +89,9 @@
   "finalPage": {
     "page frame": "157:9",
     "Timeline instance (replaced main component in layout)": "444:50"
+  },
+  "proposedFromCode": {
+    "Proposed — page (/)": "448:53",
+    "Proposed — work list states": "448:278"
   }
 }
