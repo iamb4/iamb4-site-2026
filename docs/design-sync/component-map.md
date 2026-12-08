@@ -46,6 +46,7 @@ Code: `components/sections/YearRangeSlider.tsx` (shadcn `Slider`, `dir="rtl"`).
 | `End year` (left label) | `value[1]` |
 | `Start year` (right label) | `value[0]` |
 | — | `min`, `max`, `onValueChange`: behavior, code only |
+| — | Thumb tooltip with the year on hover or keyboard focus (shadcn `Tooltip` via `Slider`'s `thumbLabel`): code only, needs Figma sync |
 
 Replaces `Timeline` (`377:55`), which is still on the Components page and in `page` on Final.
 

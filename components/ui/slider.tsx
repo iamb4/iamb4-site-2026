@@ -2,6 +2,12 @@
 
 import { Slider as SliderPrimitive } from "radix-ui";
 import * as React from "react";
+import {
+  Tooltip,
+  TooltipContent,
+  TooltipProvider,
+  TooltipTrigger,
+} from "@/components/ui/tooltip";
 import { cn } from "@/lib/utils";
 
 function Slider({
@@ -10,8 +16,12 @@ function Slider({
   value,
   min = 0,
   max = 100,
+  thumbLabel,
   ...props
-}: React.ComponentProps<typeof SliderPrimitive.Root>) {
+}: React.ComponentProps<typeof SliderPrimitive.Root> & {
+  /** Shows a tooltip with this content when a thumb is hovered or focused. */
+  thumbLabel?: (value: number, index: number) => React.ReactNode;
+}) {
   const _values = React.useMemo(
     () =>
       Array.isArray(value)
@@ -22,7 +32,7 @@ function Slider({
     [value, defaultValue, min, max],
   );
 
-  return (
+  const slider = (
     <SliderPrimitive.Root
       data-slot="slider"
       defaultValue={defaultValue}
@@ -48,15 +58,32 @@ function Slider({
           )}
         />
       </SliderPrimitive.Track>
-      {Array.from({ length: _values.length }, (_, index) => (
-        <SliderPrimitive.Thumb
-          data-slot="slider-thumb"
-          key={index}
-          className="block size-4 shrink-0 rounded-full border border-primary bg-white shadow-sm ring-ring/50 transition-[color,box-shadow] hover:ring-4 focus-visible:ring-4 focus-visible:outline-hidden disabled:pointer-events-none disabled:opacity-50"
-        />
-      ))}
+      {Array.from({ length: _values.length }, (_, index) => {
+        const thumb = (
+          <SliderPrimitive.Thumb
+            data-slot="slider-thumb"
+            key={index}
+            className="block size-4 shrink-0 rounded-full border border-primary bg-white shadow-sm ring-ring/50 transition-[color,box-shadow] hover:ring-4 focus-visible:ring-4 focus-visible:outline-hidden disabled:pointer-events-none disabled:opacity-50"
+          />
+        );
+        if (!thumbLabel) return thumb;
+        return (
+          <Tooltip key={index}>
+            <TooltipTrigger asChild>{thumb}</TooltipTrigger>
+            <TooltipContent
+              sideOffset={4}
+              updatePositionStrategy="always"
+              className="text-caption"
+            >
+              {thumbLabel(_values[index], index)}
+            </TooltipContent>
+          </Tooltip>
+        );
+      })}
     </SliderPrimitive.Root>
   );
+
+  return thumbLabel ? <TooltipProvider>{slider}</TooltipProvider> : slider;
 }
 
 export { Slider };

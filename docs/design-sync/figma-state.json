@@ -1,6 +1,6 @@
 {
   "fileKey": "FfniG3sIMLyGUlQ6LCmUSc",
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "checkpoint": "Versions saved manually by the user before design-sync setup and before Phase 3 Figma bindings",
   "pages": {
     "Final": "0:1",
@@ -64,7 +64,7 @@
     "phase5-components",
     "phase6-route-/"
   ],
-  "next": "User reviews 'Proposed from code' (page with slider/filter/footer, work list states)",
+  "next": "Proposals 448:53 and 448:278 approved 2026-12-08; user moves them to Final and Components, then Proposed from code is empty",
   "componentsPage": {
     "headline-text-block": "157:53",
     "portfolio-item-1": "161:121",

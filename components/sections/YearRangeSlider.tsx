@@ -26,6 +26,7 @@ export function YearRangeSlider({
         min={min}
         max={max}
         step={1}
+        thumbLabel={(year) => year}
         value={value}
         onValueChange={(next) => onValueChange([next[0], next[1]])}
       />
