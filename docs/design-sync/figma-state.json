@@ -64,7 +64,7 @@
     "phase5-components",
     "phase6-route-/"
   ],
-  "next": "Proposals 448:53 and 448:278 approved 2026-12-08; user moves them to Final and Components, then Proposed from code is empty",
+  "next": "User reviews 'Proposed — Year range slider' (469:223); decide on Work list states (keep on Final or move to WIP) and on leftover Frame 1 / copy-column / Frame 3 on Final",
   "componentsPage": {
     "headline-text-block": "157:53",
     "portfolio-item-1": "161:121",
@@ -87,11 +87,13 @@
     "Work card": "442:113"
   },
   "finalPage": {
-    "page frame": "157:9",
+    "Home (page frame for /)": "448:53",
+    "Work list states": "448:278",
     "Timeline instance (replaced main component in layout)": "444:50"
   },
   "proposedFromCode": {
-    "Proposed — page (/)": "448:53",
-    "Proposed — work list states": "448:278"
+    "Proposed — Year range slider (oldest-left order, thumb tooltip)": "469:223",
+    "Year range slider (proposed) component": "469:225",
+    "Tooltip (proposed) component": "469:234"
   }
 }
