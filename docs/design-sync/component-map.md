@@ -39,12 +39,12 @@ Icon per category: `design` → `Icon/Paintbrush`, `development` → `Icon/Code`
 
 ### `Year range slider` (`442:104`) → `YearRangeSlider`
 
-Code: `components/sections/YearRangeSlider.tsx` (shadcn `Slider`, `dir="rtl"`).
+Code: `components/sections/YearRangeSlider.tsx` (shadcn `Slider`). Years run oldest on the left to newest on the right; Figma still has them the other way (needs Figma sync).
 
 | Figma property | Code prop |
 | --- | --- |
-| `End year` (left label) | `value[1]` |
-| `Start year` (right label) | `value[0]` |
+| `Start year` (left label in code, right in Figma) | `value[0]` |
+| `End year` (right label in code, left in Figma) | `value[1]` |
 | — | `min`, `max`, `onValueChange`: behavior, code only |
 | — | Thumb tooltip with the year on hover or keyboard focus (shadcn `Tooltip` via `Slider`'s `thumbLabel`): code only, needs Figma sync |
 
