@@ -101,9 +101,14 @@
     "More work — no other matches": "525:425",
     "Home cards — Editorial (replaces Work card in the home work list)": "481:338"
   },
-  "proposedFromCode": {},
+  "proposedFromCode": {
+    "Home — Editorial cards (proposed): Home with ProjectCard in place of Work card": "536:438"
+  },
   "wipPage": {
     "Frame 1 (old prototype placeholder)": "112:3",
-    "Frame 3 (old logo)": "161:68"
+    "Archive — project page directions (Mosaic, Index, Clarity copies)": "536:437"
+  },
+  "componentsPage": {
+    "FPO image (image slot; real images are instance fills)": "479:231"
   }
 }
