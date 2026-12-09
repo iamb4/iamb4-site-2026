@@ -1,7 +1,7 @@
 ---
 project: Hunters Alley
 role:
-  - Front-end Developer
+  - Front-end Engineer
 categories:
   - engineering
 client: Hunters Alley

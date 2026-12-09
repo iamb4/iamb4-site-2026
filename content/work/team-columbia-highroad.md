@@ -2,7 +2,7 @@
 project: Team Columbia Highroad
 role:
   - Designer
-  - Developer
+  - Engineer
 categories:
   - design
   - engineering

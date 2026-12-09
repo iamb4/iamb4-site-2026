@@ -1,7 +1,7 @@
 ---
 project: The Information
 role:
-  - Front-end Developer
+  - Front-end Engineer
 categories:
   - engineering
 client: The Information

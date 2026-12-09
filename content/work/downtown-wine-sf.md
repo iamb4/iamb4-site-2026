@@ -3,7 +3,7 @@ project: Downtown Wine SF
 role:
   - Creative Director
   - Designer
-  - Developer
+  - Engineer
 categories:
   - design
   - engineering

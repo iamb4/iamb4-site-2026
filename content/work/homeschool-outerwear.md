@@ -1,7 +1,7 @@
 ---
 project: Homeschool Outerwear
 role:
-  - Front-end Developer
+  - Front-end Engineer
 categories:
   - engineering
 client: Homeschool Outerwear
