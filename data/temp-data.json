@@ -100,7 +100,7 @@
     "slug": "homeschool-outerwear",
     "role": ["Front-end Developer"],
     "categories": ["development"],
-    "client": "Landonsea / Homeschool Outerwear",
+    "client": "Homeschool Outerwear",
     "date": "2023",
     "startDate": null,
     "summary": "Front-end development of a fully responsive WordPress-based site for a high-end outerwear company.",
@@ -139,7 +139,12 @@
     ],
     "liveUrl": null,
     "status": null,
-    "collaborators": [],
+    "collaborators": [
+      {
+        "name": "Landonsea",
+        "role": "Agency"
+      }
+    ],
     "tools": [],
     "oldUrl": "http://iamb4.com/projects/homeschool-outerwear/"
   },
@@ -148,7 +153,7 @@
     "slug": "moniker",
     "role": ["Front-end Developer"],
     "categories": ["development"],
-    "client": "Upperquad",
+    "client": "Moniker",
     "date": "2022",
     "startDate": null,
     "summary": "Responsive WordPress site featuring custom grid layouts and subtle animations for a branding studio.",
@@ -187,7 +192,12 @@
     ],
     "liveUrl": null,
     "status": null,
-    "collaborators": [],
+    "collaborators": [
+      {
+        "name": "Upperquad",
+        "role": "Agency"
+      }
+    ],
     "tools": [],
     "oldUrl": "http://iamb4.com/projects/moniker/"
   },
@@ -340,7 +350,7 @@
     "slug": "tonal-clothing",
     "role": ["Creative Director", "Designer", "Developer"],
     "categories": ["design", "development"],
-    "client": "Tonal Clothing / Agility Graphics",
+    "client": "Tonal Clothing",
     "date": "2018",
     "startDate": null,
     "summary": "Independent clothing brand project involving product development, marketing, and ecommerce.",
@@ -379,7 +389,12 @@
     ],
     "liveUrl": null,
     "status": null,
-    "collaborators": [],
+    "collaborators": [
+      {
+        "name": "Agility Graphics",
+        "role": "Agency"
+      }
+    ],
     "tools": [],
     "oldUrl": "http://iamb4.com/projects/tonal-clothing/"
   },
@@ -388,7 +403,7 @@
     "slug": "mansfield-dunne-wines",
     "role": ["Creative Director", "Designer", "Developer"],
     "categories": ["design", "development"],
-    "client": "Bronze Creative",
+    "client": "Mansfield-Dunne Wines",
     "date": "2017",
     "startDate": null,
     "summary": "Website redesign to position the winery as a boutique premium Pinot Noir producer.",
@@ -427,7 +442,12 @@
     ],
     "liveUrl": null,
     "status": null,
-    "collaborators": [],
+    "collaborators": [
+      {
+        "name": "Bronze Creative",
+        "role": "Agency"
+      }
+    ],
     "tools": [],
     "oldUrl": "http://iamb4.com/projects/mansfield-dunne-wines/"
   },
