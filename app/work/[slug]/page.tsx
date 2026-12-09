@@ -29,9 +29,7 @@ export function generateStaticParams() {
 // build and so fails a type check that runs first (as CI does).
 type Props = { params: Promise<{ slug: string }> };
 
-export async function generateMetadata({
-  params,
-}: Props): Promise<Metadata> {
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const project = getProject(slug);
   return project
@@ -39,9 +37,7 @@ export async function generateMetadata({
     : {};
 }
 
-export default async function ProjectPage({
-  params,
-}: Props) {
+export default async function ProjectPage({ params }: Props) {
   const { slug } = await params;
   const projects = getProjects();
   const index = projects.findIndex((p) => p.slug === slug);
