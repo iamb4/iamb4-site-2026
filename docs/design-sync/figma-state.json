@@ -72,6 +72,7 @@
   ],
   "next": "Nothing pending in Figma",
   "componentsPage": {
+    "FPO image (image slot; real images are instance fills)": "479:231",
     "headline-text-block": "157:53",
     "icons": {
       "Icon/Paintbrush": "440:58",
@@ -105,8 +106,5 @@
   "wipPage": {
     "Frame 1 (old prototype placeholder)": "112:3",
     "Archive — project page directions (Mosaic, Index, Clarity copies, old Home)": "536:437"
-  },
-  "componentsPage": {
-    "FPO image (image slot; real images are instance fills)": "479:231"
   }
 }
