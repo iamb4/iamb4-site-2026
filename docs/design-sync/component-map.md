@@ -118,4 +118,11 @@ Code: `components/sections/WorkListEmpty.tsx` (shadcn `Empty`, restyled left-ali
 | `Title` (Card/Title, `color/card-foreground`) | `EmptyTitle` with `text-card-title text-card-foreground` |
 | `Description` (Card/Description, `color/muted-foreground`) | `EmptyDescription` with `text-card-description` |
 | library `button`, `type=outline`, label "Reset filters" | `Button variant="outline"` with `bg-card`, `onReset` |
+| button overrides: fill `color/card`, stroke `color/input`, label `color/foreground` | Light: `bg-card`, `border-input`. Dark: shadcn outline's `dark:bg-input/30` (no exact Figma variable; `color/card` is the closest) |
 | — | `onReset`: restores the default year range (last 5 years) and all categories |
+
+### Library `button` instances (load more, Reset filters)
+
+The library `button` is a remote component with hard-coded colors, so each instance binds its
+overrides to local variables to follow Light/Dark: fill `color/card`, stroke `color/input`, and
+label or icon `color/foreground`. Do the same for any new instance.
