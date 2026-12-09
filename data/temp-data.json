@@ -1,5 +1,97 @@
 [
   {
+    "project": "Clarity",
+    "slug": "clarity",
+    "role": [],
+    "categories": ["design", "development"],
+    "client": "Clarity RCM",
+    "date": "2026",
+    "startDate": null,
+    "summary": "Billing and revenue cycle tools for dermatology practices: an admin app for statements, claims and reconciliation, and practice analytics dashboards.",
+    "description": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Billing and revenue cycle tools for dermatology practices: an admin app for statements, claims and reconciliation, and practice analytics dashboards."
+          }
+        ]
+      }
+    ],
+    "cover": {
+      "src": "/work/clarity/practice-analytics-trends.webp",
+      "alt": "Practice Analytics dashboard with KPI cards and a performance trend chart"
+    },
+    "images": [
+      {
+        "src": "/work/clarity/practice-analytics-summary.webp",
+        "alt": "Practice Analytics summary dashboard with KPI cards and performance trends"
+      },
+      {
+        "src": "/work/clarity/practice-analytics-revenue.webp",
+        "alt": "Practice Analytics revenue tab with revenue by service and by source"
+      },
+      {
+        "src": "/work/clarity/practice-analytics-collections.webp",
+        "alt": "Practice Analytics collections and A/R tab with insurance and patient aging"
+      },
+      {
+        "src": "/work/clarity/kpi-tooltip.webp",
+        "alt": "Close-up of a payments KPI card with its explanatory tooltip"
+      },
+      {
+        "src": "/work/clarity/kpi-comparison.webp",
+        "alt": "Close-up of a collection rate KPI card comparing with last month"
+      },
+      {
+        "src": "/work/clarity/organization-config.webp",
+        "alt": "Clarity RCM admin: organization configuration form"
+      },
+      {
+        "src": "/work/clarity/patient-guarantors.webp",
+        "alt": "Clarity RCM admin: patient guarantors table"
+      },
+      {
+        "src": "/work/clarity/statements.webp",
+        "alt": "Clarity RCM admin: statements table with status badges"
+      },
+      {
+        "src": "/work/clarity/claims.webp",
+        "alt": "Clarity RCM admin: claims table"
+      },
+      {
+        "src": "/work/clarity/tasks.webp",
+        "alt": "Clarity RCM admin: tasks table with assignees"
+      },
+      {
+        "src": "/work/clarity/statement-upload.webp",
+        "alt": "Clarity RCM admin: statement upload with a file drop zone"
+      },
+      {
+        "src": "/work/clarity/users.webp",
+        "alt": "Clarity RCM admin: users with roles and permissions"
+      },
+      {
+        "src": "/work/clarity/roles.webp",
+        "alt": "Clarity RCM admin: roles list"
+      },
+      {
+        "src": "/work/clarity/permissions.webp",
+        "alt": "Clarity RCM admin: granular permission settings"
+      },
+      {
+        "src": "/work/clarity/create-tag-dialog.webp",
+        "alt": "Clarity RCM admin: \"Create New Tag\" dialog"
+      }
+    ],
+    "liveUrl": null,
+    "status": null,
+    "collaborators": [],
+    "tools": [],
+    "oldUrl": null
+  },
+  {
     "project": "Awesome Surfboards",
     "slug": "awesome-surfboards",
     "role": ["Creative Director", "Designer", "Developer"],
@@ -200,6 +292,98 @@
     ],
     "tools": [],
     "oldUrl": "http://iamb4.com/projects/moniker/"
+  },
+  {
+    "project": "Twitter Atmosphere",
+    "slug": "twitter-atmosphere",
+    "role": [],
+    "categories": ["design", "development"],
+    "client": "Twitter",
+    "date": "2021",
+    "startDate": "2020",
+    "summary": "Atmosphere, the design system and component library behind Twitter's marketing websites and developer platform.",
+    "description": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Atmosphere, the design system and component library behind Twitter's marketing websites and developer platform."
+          }
+        ]
+      }
+    ],
+    "cover": {
+      "src": "/work/twitter-atmosphere/developer-platform-hero.webp",
+      "alt": "Twitter Developer Platform hero, \"Tap into what's happening to build what's next\", with a space shuttle collage"
+    },
+    "images": [
+      {
+        "src": "/work/twitter-atmosphere/campaign-collage.webp",
+        "alt": "Collage of Twitter campaign graphics, including \"Love to see it\", \"American Rockstar #2KDays\" and \"Be the first to know\""
+      },
+      {
+        "src": "/work/twitter-atmosphere/hello-world.webp",
+        "alt": "\"Hello world\" Tweet from @twitterapi set over a halftone city and code collage"
+      },
+      {
+        "src": "/work/twitter-atmosphere/atmosphere-home.webp",
+        "alt": "Atmosphere documentation home page, \"Design with Atmosphere\""
+      },
+      {
+        "src": "/work/twitter-atmosphere/about-homepage.webp",
+        "alt": "Twitter About homepage, \"We serve a #Healthy public conversation\", with an article card"
+      },
+      {
+        "src": "/work/twitter-atmosphere/business-homepage.webp",
+        "alt": "Twitter Business homepage, \"Grow your business\""
+      },
+      {
+        "src": "/work/twitter-atmosphere/design-language-deck.webp",
+        "alt": "Slides from the Atmosphere design language presentation"
+      },
+      {
+        "src": "/work/twitter-atmosphere/grid-usage.webp",
+        "alt": "Atmosphere \"Grid Usage\" guidelines with responsive patterns"
+      },
+      {
+        "src": "/work/twitter-atmosphere/color-usage.webp",
+        "alt": "Atmosphere \"Color Usage in UI\" guidelines with background and brand color scales"
+      },
+      {
+        "src": "/work/twitter-atmosphere/spacing.webp",
+        "alt": "Atmosphere \"Spacing\" guidelines showing responsive scaling"
+      },
+      {
+        "src": "/work/twitter-atmosphere/preconfigured-layouts.webp",
+        "alt": "Atmosphere pre-configured layouts: callouts, article plates and card layouts"
+      },
+      {
+        "src": "/work/twitter-atmosphere/aem-authoring.webp",
+        "alt": "Atmosphere components mapped from Figma to the AEM authoring interface"
+      },
+      {
+        "src": "/work/twitter-atmosphere/developer-docs.webp",
+        "alt": "Twitter Developer Platform documentation page for the Advertiser API"
+      },
+      {
+        "src": "/work/twitter-atmosphere/color-tokens.webp",
+        "alt": "Diagram of Atmosphere color token naming and the token linter"
+      },
+      {
+        "src": "/work/twitter-atmosphere/design-team-site.webp",
+        "alt": "Design team site pages showing 2020 objectives"
+      },
+      {
+        "src": "/work/twitter-atmosphere/additional-resources.webp",
+        "alt": "Atmosphere documentation footer with additional resources and an illustration"
+      }
+    ],
+    "liveUrl": null,
+    "status": null,
+    "collaborators": [],
+    "tools": [],
+    "oldUrl": null
   },
   {
     "project": "Arno Surfboards",

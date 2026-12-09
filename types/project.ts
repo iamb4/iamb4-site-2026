@@ -48,6 +48,6 @@ export type Project = {
   collaborators: Collaborator[];
   /** Tools and technologies used. */
   tools: string[];
-  /** The project's page on the old site, for redirects. */
-  oldUrl: string;
+  /** The project's page on the old site, for redirects. Null if it had none. */
+  oldUrl: string | null;
 };

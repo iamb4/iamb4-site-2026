@@ -34,7 +34,7 @@ describe("project data", () => {
     }
     expect([null, "live", "offline"]).toContain(p.status);
     if (p.liveUrl !== null) expect(p.liveUrl).toMatch(/^https?:\/\//);
-    expect(p.oldUrl).toMatch(/^https?:\/\//);
+    if (p.oldUrl !== null) expect(p.oldUrl).toMatch(/^https?:\/\//);
   });
 
   it("is sorted newest first, with undated projects last", () => {
