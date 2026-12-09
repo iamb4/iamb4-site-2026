@@ -17,7 +17,7 @@ audit and decisions: `docs/design-sync/` (`audit.md`, `figma-state.json` for nod
 | --- | --- |
 | **Final** (`0:1`) | Ready designs. Implement only from here. |
 | **Components** (`439:50`) | Library components. Don't edit from code. |
-| **WIP** (`439:51`) | Work in progress and reference (e.g. old `Frame 1`). Guidance only. |
+| **WIP** (`439:51`) | Work in progress and reference (old `Frame 1` and `Frame 3`). Guidance only. |
 | **Proposed from code** (`439:52`) | Code-originated changes waiting for review. Empty when nothing is pending. |
 
 ### Frame → route map
@@ -25,7 +25,7 @@ audit and decisions: `docs/design-sync/` (`audit.md`, `figma-state.json` for nod
 | Figma frame | Route | Notes |
 | --- | --- | --- |
 | `Home` (`448:53`) on Final | `/` (`app/page.tsx`) | The work section will change. |
-| `Work list states` (`448:278`) on Final | `/` work list | All-shown and no-results states. |
+| `Work list states` (`448:278`) on Final | `/` work list | All-shown, no-results and thumb-hover states. |
 
 ### Component map
 
@@ -35,9 +35,9 @@ Code Connect isn't available on the Pro plan. Property ↔ prop details live in
 | Figma component | Code |
 | --- | --- |
 | `headline-text-block` | `components/sections/HeadlineCopy.tsx` (via `ContentSection`) |
-| `portfolio-item-1`, `Work card` | `components/sections/WorkCard.tsx` (shadcn `Card`) |
-| `Year range slider` (replaces `Timeline`) | `components/sections/YearRangeSlider.tsx` (shadcn `Slider`) |
-| `Tooltip` (proposed, `469:234`) | `components/ui/tooltip.tsx` (shadcn `Tooltip`, via `Slider`'s `thumbLabel`) |
+| `Work card` | `components/sections/WorkCard.tsx` (shadcn `Card`) |
+| `Year range slider` | `components/sections/YearRangeSlider.tsx` (shadcn `Slider`) |
+| `Tooltip` | `components/ui/tooltip.tsx` (shadcn `Tooltip`, via `Slider`'s `thumbLabel`) |
 | `Category filter`, `Category toggle` | `components/sections/CategoryFilter.tsx` (shadcn `ToggleGroup`) |
 | `Footer` | `components/layout/footer.tsx` |
 | `Theme toggle`, `Switch` | `components/providers/theme-toggle.tsx` (shadcn `Switch`) |

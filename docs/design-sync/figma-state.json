@@ -62,13 +62,12 @@
     "phase3-figma-bindings",
     "phase4-component-map",
     "phase5-components",
-    "phase6-route-/"
+    "phase6-route-/",
+    "year-slider-order-and-tooltip-applied"
   ],
-  "next": "User reviews 'Proposed — Year range slider' (469:223); decide on Work list states (keep on Final or move to WIP) and on leftover Frame 1 / copy-column / Frame 3 on Final",
+  "next": "Nothing pending in Figma. Open: design an empty message for No results (or drop the note); merge design-sync into main",
   "componentsPage": {
     "headline-text-block": "157:53",
-    "portfolio-item-1": "161:121",
-    "Timeline": "377:55",
     "icons": {
       "Icon/Paintbrush": "440:58",
       "Icon/Code": "440:63",
@@ -84,16 +83,16 @@
     "Theme toggle": "441:127",
     "Footer": "441:128",
     "Year range slider": "442:104",
-    "Work card": "442:113"
+    "Work card": "442:113",
+    "Tooltip": "469:234"
   },
   "finalPage": {
     "Home (page frame for /)": "448:53",
-    "Work list states": "448:278",
-    "Timeline instance (replaced main component in layout)": "444:50"
+    "Work list states": "448:278"
   },
-  "proposedFromCode": {
-    "Proposed — Year range slider (oldest-left order, thumb tooltip)": "469:223",
-    "Year range slider (proposed) component": "469:225",
-    "Tooltip (proposed) component": "469:234"
+  "proposedFromCode": {},
+  "wipPage": {
+    "Frame 1 (old prototype placeholder)": "112:3",
+    "Frame 3 (old logo)": "161:68"
   }
 }

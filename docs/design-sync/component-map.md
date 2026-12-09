@@ -21,10 +21,9 @@ Code: `components/sections/HeadlineCopy.tsx`, used through `components/sections/
 | gap 28 (`spacing/7`) | `mb-7` on the heading |
 | — | `as` (`h1`–`h6`): code only, for document outline |
 
-### `portfolio-item-1` (`161:121`) and `Work card` (`442:113`) → `WorkCard`
+### `Work card` (`442:113`) → `WorkCard`
 
-Code: `components/sections/WorkCard.tsx` (shadcn `Card`). `Work card` is the current design;
-`portfolio-item-1` is the original it was built from.
+Code: `components/sections/WorkCard.tsx` (shadcn `Card`). Replaces `portfolio-item-1`, now deleted.
 
 | Figma property (`Work card`) | Code prop |
 | --- | --- |
@@ -39,16 +38,20 @@ Icon per category: `design` → `Icon/Paintbrush`, `development` → `Icon/Code`
 
 ### `Year range slider` (`442:104`) → `YearRangeSlider`
 
-Code: `components/sections/YearRangeSlider.tsx` (shadcn `Slider`). Years run oldest on the left to newest on the right; Figma still has them the other way (needs Figma sync).
+Code: `components/sections/YearRangeSlider.tsx` (shadcn `Slider`). Years run oldest on the left to newest on the right.
 
 | Figma property | Code prop |
 | --- | --- |
-| `Start year` (left label in code, right in Figma) | `value[0]` |
-| `End year` (right label in code, left in Figma) | `value[1]` |
+| `Start year` (left label) | `value[0]` |
+| `End year` (right label) | `value[1]` |
 | — | `min`, `max`, `onValueChange`: behavior, code only |
-| — | Thumb tooltip with the year on hover or keyboard focus (shadcn `Tooltip` via `Slider`'s `thumbLabel`): code only, needs Figma sync |
+| `Tooltip` (`469:234`) on a thumb, shown in `Work list states` → `Thumb hover` | `thumbLabel` on `Slider`: the thumb's year on hover or keyboard focus |
 
-Replaces `Timeline` (`377:55`), which is still on the Components page and in `page` on Final.
+Replaces `Timeline`, now deleted.
+
+### `Tooltip` (`469:234`) → shadcn `Tooltip`
+
+Code: `components/ui/tooltip.tsx`. Text property `Year`. Fill `color/foreground`, text `color/background`, Caption style, padding `spacing/3` × 6px, radius 6px (no variable for 6px yet).
 
 ### `Category filter` (`441:63`) and `Category toggle` (`441:62`) → `CategoryFilter`
 
