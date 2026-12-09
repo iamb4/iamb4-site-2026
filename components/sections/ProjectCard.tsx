@@ -39,9 +39,7 @@ export function ProjectCard({ project, number, href }: ProjectCardProps) {
         <p className="text-caption">
           {String(number).padStart(2, "0")} · {formatYears(project.years)}
         </p>
-        <h3 className="text-display-small">
-          {project.project}
-        </h3>
+        <h3 className="text-display-small">{project.project}</h3>
         {project.role.length > 0 && (
           <p className="text-card-tagline">{project.role.join(", ")}</p>
         )}
