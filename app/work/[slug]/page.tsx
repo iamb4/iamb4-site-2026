@@ -25,9 +25,13 @@ export function generateStaticParams() {
   return getProjects().map(({ slug }) => ({ slug }));
 }
 
+// Written out rather than Next's generated PageProps, which only exists after a
+// build and so fails a type check that runs first (as CI does).
+type Props = { params: Promise<{ slug: string }> };
+
 export async function generateMetadata({
   params,
-}: PageProps<"/work/[slug]">): Promise<Metadata> {
+}: Props): Promise<Metadata> {
   const { slug } = await params;
   const project = getProject(slug);
   return project
@@ -37,7 +41,7 @@ export async function generateMetadata({
 
 export default async function ProjectPage({
   params,
-}: PageProps<"/work/[slug]">) {
+}: Props) {
   const { slug } = await params;
   const projects = getProjects();
   const index = projects.findIndex((p) => p.slug === slug);
