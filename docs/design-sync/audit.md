@@ -149,7 +149,7 @@ Figma has almost no variables, so this compares the **values Figma actually uses
 | `button` (library instance, `189:359`) | shadcn `Button` (`outline`, `icon`) | **differs** | 40px (12 padding + 16 icon) vs 56px (`size-14`) with a 20px icon; border color differs. |
 | `icon/plus` (library) | lucide `Plus` | matches (icon); size differs (16 vs 20) |
 | Logo frame `Frame 4` (`161:92`) | `public/b4-logo.svg` via `next/image` | **matches** | Same 120 × 120 black square with the "B4" mark. In Figma it's a frame plus a vector, not a component. |
-| — | `CategoryFilter` (shadcn `ToggleGroup`) | **code only** | Four category pills (Design, Development, Identity, Apparel). |
+| — | `CategoryFilter` (shadcn `ToggleGroup`) | **code only** | Four category pills (Design, Engineering, Identity, Apparel). |
 | — | `Footer` + `ThemeToggle` (shadcn `Switch`, `Label`) | **code only** | Copyright line and light/dark switch. |
 | — | `ContentBlocks` | **code only** | Lists and subheadings inside sections. |
 

@@ -49,8 +49,8 @@ test("filters carry from the home page to a project and back", async ({
   page,
 }) => {
   await page.goto("/");
-  // Turn Development off: the URL records the change.
-  await page.getByRole("button", { name: "Development" }).click();
+  // Turn Engineering off: the URL records the change.
+  await page.getByRole("button", { name: "Engineering" }).click();
   await expect(page).toHaveURL(/categories=design,identity,apparel/);
 
   const card = page.locator("#work a").first();
@@ -66,14 +66,14 @@ test("filters carry from the home page to a project and back", async ({
   // Change filters returns to the list with the same selection.
   await page.getByRole("link", { name: "Change filters" }).click();
   await expect(
-    page.getByRole("button", { name: "Development" }),
+    page.getByRole("button", { name: "Engineering" }),
   ).toHaveAttribute("aria-pressed", "false");
 
   // Arriving without them in the URL (the logo, a typed address) restores them
   // from the session.
   await page.goto("/");
   await expect(
-    page.getByRole("button", { name: "Development" }),
+    page.getByRole("button", { name: "Engineering" }),
   ).toHaveAttribute("aria-pressed", "false");
 });
 

@@ -3,7 +3,7 @@ project: Moniker
 role:
   - Front-end Developer
 categories:
-  - development
+  - engineering
 client: Moniker
 date: '2022'
 summary: >-

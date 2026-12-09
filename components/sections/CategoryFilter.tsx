@@ -6,7 +6,7 @@ import { WORK_CATEGORY_LABELS, type WorkItemCategory } from "@/data/work";
 
 const categoryIcons: Record<WorkItemCategory, typeof Paintbrush> = {
   design: Paintbrush,
-  development: Code2,
+  engineering: Code2,
   identity: Fingerprint,
   apparel: Shirt,
 };

@@ -3,7 +3,7 @@ project: Hunters Alley
 role:
   - Front-end Developer
 categories:
-  - development
+  - engineering
 client: Hunters Alley
 date: null
 summary: >-

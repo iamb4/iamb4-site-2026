@@ -19,8 +19,8 @@ function item(
 
 const items = [
   item("A", [2025], ["design"]),
-  item("B", [2022, 2023], ["development"]),
-  item("C", [2019], ["design", "development"]),
+  item("B", [2022, 2023], ["engineering"]),
+  item("C", [2019], ["design", "engineering"]),
   item("D", [2015, 2018], ["apparel"]),
 ];
 
@@ -63,7 +63,7 @@ describe("getDefaultYearRange", () => {
 describe("filterWork", () => {
   const all: WorkItemCategory[] = [
     "design",
-    "development",
+    "engineering",
     "identity",
     "apparel",
   ];
@@ -82,7 +82,7 @@ describe("filterWork", () => {
   });
 
   it("matches an item with any selected category", () => {
-    expect(titles(filterWork(items, [2015, 2025], ["development"]))).toEqual([
+    expect(titles(filterWork(items, [2015, 2025], ["engineering"]))).toEqual([
       "B",
       "C",
     ]);

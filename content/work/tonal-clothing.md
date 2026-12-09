@@ -6,7 +6,7 @@ role:
   - Developer
 categories:
   - design
-  - development
+  - engineering
 client: Tonal Clothing
 date: '2018'
 summary: >-

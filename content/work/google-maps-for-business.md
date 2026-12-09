@@ -3,7 +3,7 @@ project: Google Maps for Business
 role:
   - Front-end Developer
 categories:
-  - development
+  - engineering
 client: Google
 date: null
 summary: >-

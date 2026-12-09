@@ -6,7 +6,7 @@ role:
   - Developer
 categories:
   - design
-  - development
+  - engineering
 client: Public Barber Salon
 date: '2020'
 summary: >-

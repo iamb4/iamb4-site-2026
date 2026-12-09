@@ -77,7 +77,7 @@ describe("pickMoreWork", () => {
   });
   const projects = [
     project("a", 2026, "design"),
-    project("b", 2025, "development"),
+    project("b", 2025, "engineering"),
     project("c", 2024, "design"),
     ...Array.from({ length: 10 }, (_, i) =>
       project(`old-${i}`, 2018, "design"),
@@ -96,7 +96,7 @@ describe("pickMoreWork", () => {
   it("falls back to the newest work when nothing else matches", () => {
     const { items, matched } = pickMoreWork(projects, "b", {
       range: [2025, 2026],
-      categories: ["development"],
+      categories: ["engineering"],
     });
     expect(matched).toBe(false);
     expect(items.map((p) => p.slug).slice(0, 2)).toEqual(["a", "c"]);

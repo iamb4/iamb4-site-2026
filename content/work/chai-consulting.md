@@ -6,7 +6,7 @@ role:
   - Developer
 categories:
   - design
-  - development
+  - engineering
 client: Chai Consulting
 date: null
 summary: >-

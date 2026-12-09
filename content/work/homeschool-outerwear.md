@@ -3,7 +3,7 @@ project: Homeschool Outerwear
 role:
   - Front-end Developer
 categories:
-  - development
+  - engineering
 client: Homeschool Outerwear
 date: '2023'
 summary: >-

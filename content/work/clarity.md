@@ -3,7 +3,7 @@ project: Clarity
 role: []
 categories:
   - design
-  - development
+  - engineering
 client: Clarity RCM
 date: '2026'
 summary: >-

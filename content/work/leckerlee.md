@@ -3,7 +3,7 @@ project: Leckerlee
 role:
   - Front-end Developer
 categories:
-  - development
+  - engineering
 client: Leckerlee
 date: null
 summary: >-

@@ -80,7 +80,7 @@ export function serializeFilters(
   if (start !== defaults.range[0] || end !== defaults.range[1]) {
     params.set("years", `${start}-${end}`);
   }
-  // Keep the comma readable: categories=design,development
+  // Keep the comma readable: categories=design,engineering
   return params.toString().replaceAll("%2C", ",");
 }
 

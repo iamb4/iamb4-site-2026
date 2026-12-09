@@ -6,7 +6,7 @@ role:
   - Developer
 categories:
   - design
-  - development
+  - engineering
 client: Awesome Surfboards
 date: '2025'
 summary: >-

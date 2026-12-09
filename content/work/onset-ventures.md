@@ -3,7 +3,7 @@ project: Onset Ventures
 role:
   - Front-end Developer
 categories:
-  - development
+  - engineering
 client: Onset Ventures
 date: '2024'
 summary: Front-end development work for the Onset Ventures website.

@@ -6,7 +6,7 @@ role:
   - Developer
 categories:
   - design
-  - development
+  - engineering
 client: Philipp Muckenfuss
 date: '2019'
 summary: Website and identity design for a German music producer and sound engineer.

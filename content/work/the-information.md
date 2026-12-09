@@ -3,7 +3,7 @@ project: The Information
 role:
   - Front-end Developer
 categories:
-  - development
+  - engineering
 client: The Information
 date: null
 summary: >-
