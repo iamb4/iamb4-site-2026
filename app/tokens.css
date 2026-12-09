@@ -23,6 +23,7 @@
   --border: #ebe6e7;
   --input: #ebe6e7;
   --ring: #99a1af;
+  --card-muted: #f8f8f8;
 }
 
 .dark {
@@ -44,6 +45,7 @@
   --border: rgb(255 255 255 / 10%);
   --input: rgb(255 255 255 / 15%);
   --ring: #6a7282;
+  --card-muted: #0a101d;
 }
 
 @theme {
