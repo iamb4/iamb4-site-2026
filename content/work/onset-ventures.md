@@ -1,7 +1,7 @@
 ---
 project: Onset Ventures
 role:
-  - Front-end Developer
+  - Front-end Engineer
 categories:
   - engineering
 client: Onset Ventures

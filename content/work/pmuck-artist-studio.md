@@ -3,7 +3,7 @@ project: PMuck Artist/Studio
 role:
   - Creative Director
   - Designer
-  - Developer
+  - Engineer
 categories:
   - design
   - engineering

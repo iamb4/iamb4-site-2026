@@ -3,7 +3,7 @@ project: Chai Consulting
 role:
   - Creative Director
   - Designer
-  - Developer
+  - Engineer
 categories:
   - design
   - engineering

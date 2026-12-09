@@ -3,7 +3,7 @@ project: WNZL
 role:
   - Creative Director
   - Designer
-  - Developer
+  - Engineer
 categories:
   - design
   - engineering

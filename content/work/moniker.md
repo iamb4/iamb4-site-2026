@@ -1,7 +1,7 @@
 ---
 project: Moniker
 role:
-  - Front-end Developer
+  - Front-end Engineer
 categories:
   - engineering
 client: Moniker

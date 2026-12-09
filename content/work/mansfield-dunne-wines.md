@@ -3,7 +3,7 @@ project: Mansfield-Dunne Wines
 role:
   - Creative Director
   - Designer
-  - Developer
+  - Engineer
 categories:
   - design
   - engineering

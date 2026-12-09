@@ -14,7 +14,7 @@ date: '2026'                     # 'YYYY', 'YYYY-MM' or 'YYYY-MM-DD', in quotes.
 startDate: '2025'                # optional, for work spanning several years
 role:
   - Designer
-  - Developer
+  - Engineer
 categories:                      # design, engineering, identity, apparel
   - design
   - engineering

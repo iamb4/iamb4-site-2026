@@ -3,7 +3,7 @@ project: Public Barber Salon
 role:
   - Creative Director
   - Designer
-  - Developer
+  - Engineer
 categories:
   - design
   - engineering
