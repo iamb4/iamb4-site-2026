@@ -20,7 +20,7 @@ export function ProjectCard({ project, number, href }: ProjectCardProps) {
   return (
     <Link
       href={href}
-      className="group relative flex flex-col focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring md:block md:h-110"
+      className="group relative flex flex-col bg-card-muted focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring md:block md:h-110"
     >
       <ProjectImage
         image={project.cover}
@@ -39,7 +39,7 @@ export function ProjectCard({ project, number, href }: ProjectCardProps) {
         <p className="text-caption">
           {String(number).padStart(2, "0")} · {formatYears(project.years)}
         </p>
-        <h3 className="text-display-small group-hover:underline group-hover:underline-offset-4">
+        <h3 className="text-display-small">
           {project.project}
         </h3>
         {project.role.length > 0 && (

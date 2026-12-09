@@ -34,6 +34,7 @@ so new values can't silently go missing.
 | `color/border` | `--border` | `#ebe6e7` | `rgb(255 255 255 / 10%)` | design (button border) / code |
 | `color/input` | `--input` | `#ebe6e7` | `rgb(255 255 255 / 15%)` | design / code |
 | `color/ring` | `--ring` | `#99a1af` | `#6a7282` | code (no design source) |
+| `color/card-muted` | `--card-muted` | `#f8f8f8` | `#0a101d` | design (home work cards) |
 
 ### shadcn variables with no Figma source
 
