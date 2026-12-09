@@ -93,7 +93,7 @@
     "Work list empty": "473:231"
   },
   "finalPage": {
-    "Home (page frame for /)": "448:53",
+    "Home (page frame for /)": "536:438",
     "Work list states": "448:278",
     "Project page — Editorial (page frame for /work/[slug])": "481:263",
     "Project page — Editorial, 1 image": "523:436",
@@ -101,12 +101,10 @@
     "More work — no other matches": "525:425",
     "Home cards — Editorial (replaces Work card in the home work list)": "481:338"
   },
-  "proposedFromCode": {
-    "Home — Editorial cards (proposed): Home with ProjectCard in place of Work card": "536:438"
-  },
+  "proposedFromCode": {},
   "wipPage": {
     "Frame 1 (old prototype placeholder)": "112:3",
-    "Archive — project page directions (Mosaic, Index, Clarity copies)": "536:437"
+    "Archive — project page directions (Mosaic, Index, Clarity copies, old Home)": "536:437"
   },
   "componentsPage": {
     "FPO image (image slot; real images are instance fills)": "479:231"

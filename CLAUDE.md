@@ -24,7 +24,7 @@ audit and decisions: `docs/design-sync/` (`audit.md`, `figma-state.json` for nod
 
 | Figma frame | Route | Notes |
 | --- | --- | --- |
-| `Home` (`448:53`) on Final | `/` (`app/page.tsx`) | The work section will change. |
+| `Home` (`536:438`) on Final | `/` (`app/page.tsx`) | Work list uses `Home cards — Editorial`. |
 | `Work list states` (`448:278`) on Final | `/` work list | All-shown, no-results (`Work list empty`) and thumb-hover states. |
 | `Project page — Editorial` (`481:263`) on Final | `/work/[slug]` | Full page: cover, overview, details, image sequence (spread, pair, full width), More work grid. |
 | `Project page — Editorial, 1 image` (`523:436`), `…, 2 images` (`523:491`) on Final | `/work/[slug]` | Short pages: cover only; cover plus one full-width image. |
@@ -39,7 +39,7 @@ Code Connect isn't available on the Pro plan. Property ↔ prop details live in
 | Figma component | Code |
 | --- | --- |
 | `headline-text-block` | `components/sections/HeadlineCopy.tsx` (via `ContentSection`) |
-| `Home cards — Editorial` (frame) | `components/sections/ProjectCard.tsx` (replaces `Work card`, now unused) |
+| `Home cards — Editorial` (frame) | `components/sections/ProjectCard.tsx` (replaces `Work card`, now unused in Figma and code) |
 | `Project page — Editorial` (frame) | `app/work/[slug]/page.tsx` with `components/project/*` |
 | `Year range slider` | `components/sections/YearRangeSlider.tsx` (shadcn `Slider`) |
 | `Work list empty` | `components/sections/WorkListEmpty.tsx` (shadcn `Empty`) |

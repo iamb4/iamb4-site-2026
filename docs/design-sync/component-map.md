@@ -24,7 +24,7 @@ Code: `components/sections/HeadlineCopy.tsx`, used through `components/sections/
 ### `Home cards — Editorial` (`481:338`, frame on Final) → `ProjectCard`
 
 Code: `components/sections/ProjectCard.tsx`, listed by `WorkList.tsx`. Replaces `Work card`
-(`442:113`), which the home page no longer uses (the `Home` frame still shows it).
+(`442:113`), which neither the `Home` frame nor the code uses any more.
 
 | Figma layer | Code |
 | --- | --- |
