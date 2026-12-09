@@ -13,17 +13,17 @@ summary: >-
   Independent clothing brand project involving product development, marketing,
   and ecommerce.
 cover:
-  src: /fpo/fpo-16x9.svg
-  alt: Tonal Clothing cover image (placeholder)
+  src: /work/tonal-clothing/tonal-01.webp
+  alt: 'Tonal Clothing T-shirts, hang tags and stickers'
 images:
-  - src: /fpo/fpo-16x9.svg
-    alt: Tonal Clothing image 1 (placeholder)
-  - src: /fpo/fpo-4x3.svg
-    alt: Tonal Clothing image 2 (placeholder)
-  - src: /fpo/fpo-4x3.svg
-    alt: Tonal Clothing image 3 (placeholder)
-  - src: /fpo/fpo-3x4.svg
-    alt: Tonal Clothing image 4 (placeholder)
+  - src: /work/tonal-clothing/tonal-03.webp
+    alt: Tonal Clothing website pages
+  - src: /work/tonal-clothing/tonal-02.webp
+    alt: Tonal Clothing logo and T-shirt graphics
+  - src: /work/tonal-clothing/tonal-05.webp
+    alt: 'Tonal Clothing T-shirts, hoodie and caps'
+  - src: /work/tonal-clothing/tonal-04.webp
+    alt: Tonal Clothing posters and marketing graphics
 liveUrl: null
 status: null
 collaborators:
@@ -32,4 +32,4 @@ collaborators:
 tools: []
 oldUrl: 'http://iamb4.com/projects/tonal-clothing/'
 ---
-Independent clothing brand project involving product development, marketing, and ecommerce.
+Tonal Clothing was a clothing brand I created in 2007 as a side project and creative outlet. It was a great learning experience for me in terms of getting product into shops and developing some marketing and social media promotional skills. I received orders from all over the world and made it to the best of the U.S. Thrillist.

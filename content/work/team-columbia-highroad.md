@@ -1,26 +1,34 @@
 ---
 project: Team Columbia Highroad
-role: []
-categories: []
+role:
+  - Designer
+  - Developer
+categories:
+  - design
+  - development
 client: Team Columbia Highroad
 date: null
-summary: ''
+summary: >-
+  Redesign of a pro cycling team's website, with Flash elements and HTML/CSS
+  templates for the in-house team.
 cover:
-  src: /fpo/fpo-16x9.svg
-  alt: Team Columbia Highroad cover image (placeholder)
+  src: /work/team-columbia-highroad/highroad-01.webp
+  alt: Team Columbia Highroad splash page with riders and a world map
 images:
-  - src: /fpo/fpo-16x9.svg
-    alt: Team Columbia Highroad image 1 (placeholder)
-  - src: /fpo/fpo-4x3.svg
-    alt: Team Columbia Highroad image 2 (placeholder)
-  - src: /fpo/fpo-4x3.svg
-    alt: Team Columbia Highroad image 3 (placeholder)
-  - src: /fpo/fpo-3x4.svg
-    alt: Team Columbia Highroad image 4 (placeholder)
+  - src: /work/team-columbia-highroad/highroad-02.webp
+    alt: Team Columbia Highroad home page
+  - src: /work/team-columbia-highroad/highroad-03.webp
+    alt: Team Columbia Highroad team roster page
+  - src: /work/team-columbia-highroad/highroad-04.webp
+    alt: Team Columbia Highroad rider profile page
+  - src: /work/team-columbia-highroad/highroad-05.webp
+    alt: Team Columbia Highroad news page
 liveUrl: null
 status: null
-collaborators: []
+collaborators:
+  - name: Metrik LLC
+    role: Agency
 tools: []
 oldUrl: 'http://iamb4.com/projects/team-columbia-highroad/'
 ---
-
+Metrik asked me to help with the piece-by-piece redesign of the web site for Team Columbia Highroad, one of the best cycling teams in the world. The goal was to organize the large amount of information more clearly and make the site visually more exciting. Once design was done, I built out the Flash elements and html/css templates for use by their in-house development team.
