@@ -14,20 +14,20 @@ export const workCopy: ContentBlock[] = [
 
 export type WorkItemCategory =
   | "design"
-  | "development"
+  | "engineering"
   | "identity"
   | "apparel";
 
 export const ALL_WORK_CATEGORIES: WorkItemCategory[] = [
   "design",
-  "development",
+  "engineering",
   "identity",
   "apparel",
 ];
 
 export const WORK_CATEGORY_LABELS: Record<WorkItemCategory, string> = {
   design: "Design",
-  development: "Development",
+  engineering: "Engineering",
   identity: "Identity",
   apparel: "Apparel",
 };

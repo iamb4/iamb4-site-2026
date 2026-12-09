@@ -6,24 +6,20 @@ role:
   - Developer
 categories:
   - design
-  - development
+  - engineering
 client: Mansfield-Dunne Wines
 date: '2017'
 summary: >-
   Website redesign to position the winery as a boutique premium Pinot Noir
   producer.
 cover:
-  src: /fpo/fpo-16x9.svg
-  alt: Mansfield-Dunne Wines cover image (placeholder)
+  src: /work/mansfield-dunne-wines/md-01.webp
+  alt: Mansfield-Dunne Wines home page
 images:
-  - src: /fpo/fpo-16x9.svg
-    alt: Mansfield-Dunne Wines image 1 (placeholder)
-  - src: /fpo/fpo-4x3.svg
-    alt: Mansfield-Dunne Wines image 2 (placeholder)
-  - src: /fpo/fpo-4x3.svg
-    alt: Mansfield-Dunne Wines image 3 (placeholder)
-  - src: /fpo/fpo-3x4.svg
-    alt: Mansfield-Dunne Wines image 4 (placeholder)
+  - src: /work/mansfield-dunne-wines/md-02.webp
+    alt: Mansfield-Dunne Wines about page
+  - src: /work/mansfield-dunne-wines/md-03.webp
+    alt: Mansfield-Dunne Wines contact page
 liveUrl: null
 status: null
 collaborators:
@@ -32,4 +28,4 @@ collaborators:
 tools: []
 oldUrl: 'http://iamb4.com/projects/mansfield-dunne-wines/'
 ---
-Website redesign to position the winery as a boutique premium Pinot Noir producer.
+Working with Bronze Creative on the redesign of this web site, the objective was to help position this brand as a boutique, estate-grown, premium pinot noir producer. Since this was a fairly small project, we focused on creating a mood with the image treatments, while keeping the site design simple and minimal.

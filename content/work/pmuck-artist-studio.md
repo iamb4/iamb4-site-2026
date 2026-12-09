@@ -6,26 +6,22 @@ role:
   - Developer
 categories:
   - design
-  - development
+  - engineering
 client: Philipp Muckenfuss
 date: '2019'
 summary: Website and identity design for a German music producer and sound engineer.
 cover:
-  src: /fpo/fpo-16x9.svg
-  alt: PMuck Artist/Studio cover image (placeholder)
+  src: /work/pmuck-artist-studio/pmuck-01.webp
+  alt: >-
+    PMuck Studio logo beside a sunset skyline and a portrait of Philipp
+    Muckenfuss
 images:
-  - src: /fpo/fpo-16x9.svg
-    alt: PMuck Artist/Studio image 1 (placeholder)
-  - src: /fpo/fpo-4x3.svg
-    alt: PMuck Artist/Studio image 2 (placeholder)
-  - src: /fpo/fpo-4x3.svg
-    alt: PMuck Artist/Studio image 3 (placeholder)
-  - src: /fpo/fpo-3x4.svg
-    alt: PMuck Artist/Studio image 4 (placeholder)
+  - src: /work/pmuck-artist-studio/pmuck-02.webp
+    alt: PMuck Studio logo mark with field recording photos
 liveUrl: null
 status: null
 collaborators: []
 tools: []
 oldUrl: 'http://iamb4.com/projects/pmuck-artiststudio/'
 ---
-Website and identity design for a German music producer and sound engineer.
+Philipp Muckenfuss (PMuck) is a German music producer and sound engineer working in the video game industry. I was fortunate to work on both his artist web site as well as his studio web site and identity. Both turned out well and helped him land a job with Bigpoint in Hamburg in a leading role, building an audio division/team.

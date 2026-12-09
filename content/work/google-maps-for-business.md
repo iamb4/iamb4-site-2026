@@ -1,26 +1,27 @@
 ---
 project: Google Maps for Business
-role: []
-categories: []
+role:
+  - Front-end Developer
+categories:
+  - engineering
 client: Google
 date: null
-summary: ''
+summary: >-
+  A responsive site showing businesses what the Google Maps API can do, built on
+  Google's Maia framework.
 cover:
-  src: /fpo/fpo-16x9.svg
-  alt: Google Maps for Business cover image (placeholder)
+  src: /work/google-maps-for-business/mfb-home.webp
+  alt: 'Google Maps for Business home page, "Visualize your world"'
+  focus: 50% 0%
 images:
-  - src: /fpo/fpo-16x9.svg
-    alt: Google Maps for Business image 1 (placeholder)
-  - src: /fpo/fpo-4x3.svg
-    alt: Google Maps for Business image 2 (placeholder)
-  - src: /fpo/fpo-4x3.svg
-    alt: Google Maps for Business image 3 (placeholder)
-  - src: /fpo/fpo-3x4.svg
-    alt: Google Maps for Business image 4 (placeholder)
+  - src: /work/google-maps-for-business/mfb-solutions.webp
+    alt: Google Maps for Business solutions page
 liveUrl: null
 status: null
-collaborators: []
+collaborators:
+  - name: Upperquad
+    role: Agency
 tools: []
 oldUrl: 'http://iamb4.com/projects/google-maps-for-business/'
 ---
-
+While working at Upperquad I had the opportunity to work on this project for Google, it was developing a site for their maps api, highlighting its capabilities for businesses. The site was built utilizing their responsive css/js framework maia.

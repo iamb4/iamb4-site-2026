@@ -1,26 +1,34 @@
 ---
 project: Chai Consulting
-role: []
-categories: []
+role:
+  - Creative Director
+  - Designer
+  - Developer
+categories:
+  - design
+  - engineering
 client: Chai Consulting
 date: null
-summary: ''
+summary: >-
+  A custom WordPress site that gave a wine consultancy a more established look
+  and let the team post regular updates.
 cover:
-  src: /fpo/fpo-16x9.svg
-  alt: Chai Consulting cover image (placeholder)
+  src: /work/chai-consulting/chai-01.webp
+  alt: Chai Consulting home page with updates and a client quote
+  focus: 50% 0%
 images:
-  - src: /fpo/fpo-16x9.svg
-    alt: Chai Consulting image 1 (placeholder)
-  - src: /fpo/fpo-4x3.svg
-    alt: Chai Consulting image 2 (placeholder)
-  - src: /fpo/fpo-4x3.svg
-    alt: Chai Consulting image 3 (placeholder)
-  - src: /fpo/fpo-3x4.svg
-    alt: Chai Consulting image 4 (placeholder)
+  - src: /work/chai-consulting/chai-02.webp
+    alt: Chai Consulting services page
+  - src: /work/chai-consulting/chai-03.webp
+    alt: Chai Consulting updates page
+  - src: /work/chai-consulting/chai-04.webp
+    alt: Chai Consulting article page
 liveUrl: null
 status: null
-collaborators: []
+collaborators:
+  - name: Bronze Creative
+    role: Agency
 tools: []
 oldUrl: 'http://iamb4.com/projects/chai-consulting/'
 ---
-
+Chai wanted to enhance their web presence in an effort to expand their business and convey a more established look. I developed a customized WordPress content management system for the site, allowing the team at Chai to add updates to their site on a regular basis; this led to more traffic from the wine world.

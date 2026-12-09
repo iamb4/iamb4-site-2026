@@ -53,16 +53,16 @@ test("load more pages through the default year range", async ({ page }) => {
 });
 
 test("category filter narrows the list", async ({ page }) => {
-  const development = page.getByRole("button", { name: "Development" });
-  await expect(development).toHaveAttribute("aria-pressed", "true");
-  await development.click();
-  await expect(development).toHaveAttribute("aria-pressed", "false");
+  const engineering = page.getByRole("button", { name: "Engineering" });
+  await expect(engineering).toHaveAttribute("aria-pressed", "true");
+  await engineering.click();
+  await expect(engineering).toHaveAttribute("aria-pressed", "false");
 
   const expected = titlesOf(
     filterWork(
       work,
       defaultRange,
-      ALL_WORK_CATEGORIES.filter((c) => c !== "development"),
+      ALL_WORK_CATEGORIES.filter((c) => c !== "engineering"),
     ),
   );
   const shown = Math.min(PAGE_SIZE, expected.length);
@@ -86,7 +86,7 @@ test("no results shows the empty state, and reset restores the defaults", async 
   // Only Apparel selected. The test relies on that leaving no work in the
   // default years; the precondition fails loudly if the content changes.
   expect(filterWork(work, defaultRange, ["apparel"])).toHaveLength(0);
-  for (const name of ["Design", "Development", "Identity"]) {
+  for (const name of ["Design", "Engineering", "Identity"]) {
     await page.getByRole("button", { name }).click();
   }
 
@@ -103,7 +103,7 @@ test("no results shows the empty state, and reset restores the defaults", async 
   await expect(counter(page)).toHaveText(
     `${Math.min(PAGE_SIZE, expected.length)} / ${expected.length}`,
   );
-  for (const name of ["Design", "Development", "Identity", "Apparel"]) {
+  for (const name of ["Design", "Engineering", "Identity", "Apparel"]) {
     await expect(page.getByRole("button", { name })).toHaveAttribute(
       "aria-pressed",
       "true",

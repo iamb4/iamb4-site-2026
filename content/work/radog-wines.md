@@ -1,26 +1,26 @@
 ---
 project: Radog Wines
-role: []
-categories: []
+role:
+  - Creative Director
+  - Designer
+categories:
+  - design
+  - identity
 client: Radog Wines
 date: null
-summary: ''
+summary: >-
+  Wine label design and branding for a new brand: a surfing dog across three
+  varietals, now sold worldwide.
 cover:
-  src: /fpo/fpo-16x9.svg
-  alt: Radog Wines cover image (placeholder)
-images:
-  - src: /fpo/fpo-16x9.svg
-    alt: Radog Wines image 1 (placeholder)
-  - src: /fpo/fpo-4x3.svg
-    alt: Radog Wines image 2 (placeholder)
-  - src: /fpo/fpo-4x3.svg
-    alt: Radog Wines image 3 (placeholder)
-  - src: /fpo/fpo-3x4.svg
-    alt: Radog Wines image 4 (placeholder)
+  src: /work/radog-wines/radog-01.webp
+  alt: Three Radog wine bottles with the surfing dog label
+images: []
 liveUrl: null
 status: null
-collaborators: []
+collaborators:
+  - name: Landon Dowlen
+    role: Illustrator
 tools: []
 oldUrl: 'http://iamb4.com/projects/radog-wines/'
 ---
-
+Tudor Wines asked me to design a label for a new brand they wanted to launch. The idea was to create something that looked serious at first glance, but upon closer inspection, a person would smile. Working with illustrator Landon Dowlen, a final design with a surfing dog was implemented across three different varietals, with wines now sold worldwide. Meant to be pronounced raa doh, winos can’t help coming back to the “Rad Dog.”

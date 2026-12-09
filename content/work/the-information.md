@@ -1,26 +1,27 @@
 ---
 project: The Information
-role: []
-categories: []
-client: ''
+role:
+  - Front-end Developer
+categories:
+  - engineering
+client: The Information
 date: null
-summary: ''
+summary: >-
+  A responsive tech news site that keeps its content readable and well displayed
+  at every screen size.
 cover:
-  src: /fpo/fpo-16x9.svg
-  alt: The Information cover image (placeholder)
+  src: /work/the-information/ti-home-01.webp
+  alt: The Information home page with a list of articles
+  focus: 50% 0%
 images:
-  - src: /fpo/fpo-16x9.svg
-    alt: The Information image 1 (placeholder)
-  - src: /fpo/fpo-4x3.svg
-    alt: The Information image 2 (placeholder)
-  - src: /fpo/fpo-4x3.svg
-    alt: The Information image 3 (placeholder)
-  - src: /fpo/fpo-3x4.svg
-    alt: The Information image 4 (placeholder)
+  - src: /work/the-information/ti-article-02.webp
+    alt: The Information article page
 liveUrl: null
 status: null
-collaborators: []
+collaborators:
+  - name: Upperquad
+    role: Agency
 tools: []
 oldUrl: 'http://iamb4.com/projects/the-information/'
 ---
-
+Jessica Lessin’s web site reporting on tech news. The idea of this site was to really let the content be in the foreground and to make sure that it was easily readable and beautifully displayed in all screen sizes. We spent a large amount of time working on the display of the content in the different view sizes.

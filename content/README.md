@@ -15,9 +15,9 @@ startDate: '2025'                # optional, for work spanning several years
 role:
   - Designer
   - Developer
-categories:                      # design, development, identity, apparel
+categories:                      # design, engineering, identity, apparel
   - design
-  - development
+  - engineering
 summary: >-                      # one or two sentences: the home card and the page's lead
   Billing and revenue cycle tools for dermatology practices.
 cover:                           # the home card, More work tile and top of the page
