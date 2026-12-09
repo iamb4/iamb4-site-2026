@@ -3,160 +3,850 @@
     "project": "Awesome Surfboards",
     "slug": "awesome-surfboards",
     "role": ["Creative Director", "Designer", "Developer"],
+    "categories": ["design", "development"],
     "client": "Awesome Surfboards",
-    "description": "Awesome Surfboards is a brand started in 2013 as a creative outlet, producing surfboards, hard goods, and later a small clothing line.",
+    "date": "2025",
+    "startDate": null,
+    "summary": "Awesome Surfboards is a brand started in 2013 as a creative outlet, producing surfboards, hard goods, and later a small clothing line.",
+    "description": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Awesome Surfboards is a brand started in 2013 as a creative outlet, producing surfboards, hard goods, and later a small clothing line."
+          }
+        ]
+      }
+    ],
+    "cover": {
+      "src": "/fpo/fpo-16x9.svg",
+      "alt": "Awesome Surfboards cover image (placeholder)"
+    },
+    "images": [
+      {
+        "src": "/fpo/fpo-16x9.svg",
+        "alt": "Awesome Surfboards image 1 (placeholder)"
+      },
+      {
+        "src": "/fpo/fpo-4x3.svg",
+        "alt": "Awesome Surfboards image 2 (placeholder)"
+      },
+      {
+        "src": "/fpo/fpo-4x3.svg",
+        "alt": "Awesome Surfboards image 3 (placeholder)"
+      },
+      {
+        "src": "/fpo/fpo-3x4.svg",
+        "alt": "Awesome Surfboards image 4 (placeholder)"
+      }
+    ],
+    "liveUrl": null,
+    "status": null,
+    "collaborators": [],
+    "tools": [],
     "oldUrl": "http://iamb4.com/projects/awesome-surfboards/"
   },
   {
     "project": "Onset Ventures",
     "slug": "onset-ventures",
     "role": ["Front-end Developer"],
+    "categories": ["development"],
     "client": "Onset Ventures",
-    "description": "Front-end development work for the Onset Ventures website.",
+    "date": "2024",
+    "startDate": null,
+    "summary": "Front-end development work for the Onset Ventures website.",
+    "description": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Front-end development work for the Onset Ventures website."
+          }
+        ]
+      }
+    ],
+    "cover": {
+      "src": "/fpo/fpo-16x9.svg",
+      "alt": "Onset Ventures cover image (placeholder)"
+    },
+    "images": [
+      {
+        "src": "/fpo/fpo-16x9.svg",
+        "alt": "Onset Ventures image 1 (placeholder)"
+      },
+      {
+        "src": "/fpo/fpo-4x3.svg",
+        "alt": "Onset Ventures image 2 (placeholder)"
+      },
+      {
+        "src": "/fpo/fpo-4x3.svg",
+        "alt": "Onset Ventures image 3 (placeholder)"
+      },
+      {
+        "src": "/fpo/fpo-3x4.svg",
+        "alt": "Onset Ventures image 4 (placeholder)"
+      }
+    ],
+    "liveUrl": null,
+    "status": null,
+    "collaborators": [],
+    "tools": [],
     "oldUrl": "http://iamb4.com/projects/onset-ventures/"
   },
   {
     "project": "Homeschool Outerwear",
     "slug": "homeschool-outerwear",
     "role": ["Front-end Developer"],
+    "categories": ["development"],
     "client": "Landonsea / Homeschool Outerwear",
-    "description": "Front-end development of a fully responsive WordPress-based site for a high-end outerwear company.",
+    "date": "2023",
+    "startDate": null,
+    "summary": "Front-end development of a fully responsive WordPress-based site for a high-end outerwear company.",
+    "description": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Front-end development of a fully responsive WordPress-based site for a high-end outerwear company."
+          }
+        ]
+      }
+    ],
+    "cover": {
+      "src": "/fpo/fpo-16x9.svg",
+      "alt": "Homeschool Outerwear cover image (placeholder)"
+    },
+    "images": [
+      {
+        "src": "/fpo/fpo-16x9.svg",
+        "alt": "Homeschool Outerwear image 1 (placeholder)"
+      },
+      {
+        "src": "/fpo/fpo-4x3.svg",
+        "alt": "Homeschool Outerwear image 2 (placeholder)"
+      },
+      {
+        "src": "/fpo/fpo-4x3.svg",
+        "alt": "Homeschool Outerwear image 3 (placeholder)"
+      },
+      {
+        "src": "/fpo/fpo-3x4.svg",
+        "alt": "Homeschool Outerwear image 4 (placeholder)"
+      }
+    ],
+    "liveUrl": null,
+    "status": null,
+    "collaborators": [],
+    "tools": [],
     "oldUrl": "http://iamb4.com/projects/homeschool-outerwear/"
   },
   {
     "project": "Moniker",
     "slug": "moniker",
     "role": ["Front-end Developer"],
+    "categories": ["development"],
     "client": "Upperquad",
-    "description": "Responsive WordPress site featuring custom grid layouts and subtle animations for a branding studio.",
+    "date": "2022",
+    "startDate": null,
+    "summary": "Responsive WordPress site featuring custom grid layouts and subtle animations for a branding studio.",
+    "description": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Responsive WordPress site featuring custom grid layouts and subtle animations for a branding studio."
+          }
+        ]
+      }
+    ],
+    "cover": {
+      "src": "/fpo/fpo-16x9.svg",
+      "alt": "Moniker cover image (placeholder)"
+    },
+    "images": [
+      {
+        "src": "/fpo/fpo-16x9.svg",
+        "alt": "Moniker image 1 (placeholder)"
+      },
+      {
+        "src": "/fpo/fpo-4x3.svg",
+        "alt": "Moniker image 2 (placeholder)"
+      },
+      {
+        "src": "/fpo/fpo-4x3.svg",
+        "alt": "Moniker image 3 (placeholder)"
+      },
+      {
+        "src": "/fpo/fpo-3x4.svg",
+        "alt": "Moniker image 4 (placeholder)"
+      }
+    ],
+    "liveUrl": null,
+    "status": null,
+    "collaborators": [],
+    "tools": [],
     "oldUrl": "http://iamb4.com/projects/moniker/"
-  },
-  {
-    "project": "The Information",
-    "slug": "the-information",
-    "role": [],
-    "client": "",
-    "description": "",
-    "oldUrl": "http://iamb4.com/projects/the-information/"
-  },
-  {
-    "project": "Hunters Alley",
-    "slug": "hunters-alley",
-    "role": [],
-    "client": "",
-    "description": "",
-    "oldUrl": "http://iamb4.com/projects/hunters-alley/"
-  },
-  {
-    "project": "Google Maps for Business",
-    "slug": "google-maps-for-business",
-    "role": [],
-    "client": "Google",
-    "description": "",
-    "oldUrl": "http://iamb4.com/projects/google-maps-for-business/"
-  },
-  {
-    "project": "Leckerlee",
-    "slug": "leckerlee",
-    "role": [],
-    "client": "Leckerlee",
-    "description": "",
-    "oldUrl": "http://iamb4.com/projects/leckerlee/"
   },
   {
     "project": "Arno Surfboards",
     "slug": "arno-surfboards",
     "role": ["Designer"],
+    "categories": ["design"],
     "client": "Arno Surfboards",
-    "description": "Logo design for a San Francisco surfboard brand, including retro and dynamic logo directions.",
+    "date": "2021",
+    "startDate": null,
+    "summary": "Logo design for a San Francisco surfboard brand, including retro and dynamic logo directions.",
+    "description": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Logo design for a San Francisco surfboard brand, including retro and dynamic logo directions."
+          }
+        ]
+      }
+    ],
+    "cover": {
+      "src": "/fpo/fpo-16x9.svg",
+      "alt": "Arno Surfboards cover image (placeholder)"
+    },
+    "images": [
+      {
+        "src": "/fpo/fpo-16x9.svg",
+        "alt": "Arno Surfboards image 1 (placeholder)"
+      },
+      {
+        "src": "/fpo/fpo-4x3.svg",
+        "alt": "Arno Surfboards image 2 (placeholder)"
+      },
+      {
+        "src": "/fpo/fpo-4x3.svg",
+        "alt": "Arno Surfboards image 3 (placeholder)"
+      },
+      {
+        "src": "/fpo/fpo-3x4.svg",
+        "alt": "Arno Surfboards image 4 (placeholder)"
+      }
+    ],
+    "liveUrl": null,
+    "status": null,
+    "collaborators": [],
+    "tools": [],
     "oldUrl": "http://iamb4.com/projects/arno-surfboards/"
-  },
-  {
-    "project": "Dakota Shy Wines",
-    "slug": "dakota-shy-wines",
-    "role": [],
-    "client": "Dakota Shy Wines",
-    "description": "",
-    "oldUrl": "http://iamb4.com/projects/dakota-shy-wines/"
   },
   {
     "project": "Public Barber Salon",
     "slug": "public-barber-salon",
     "role": ["Creative Director", "Designer", "Developer"],
+    "categories": ["design", "development"],
     "client": "Public Barber Salon",
-    "description": "Brand identity, print collateral, and website design for a San Francisco barbershop.",
+    "date": "2020",
+    "startDate": null,
+    "summary": "Brand identity, print collateral, and website design for a San Francisco barbershop.",
+    "description": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Brand identity, print collateral, and website design for a San Francisco barbershop."
+          }
+        ]
+      }
+    ],
+    "cover": {
+      "src": "/fpo/fpo-16x9.svg",
+      "alt": "Public Barber Salon cover image (placeholder)"
+    },
+    "images": [
+      {
+        "src": "/fpo/fpo-16x9.svg",
+        "alt": "Public Barber Salon image 1 (placeholder)"
+      },
+      {
+        "src": "/fpo/fpo-4x3.svg",
+        "alt": "Public Barber Salon image 2 (placeholder)"
+      },
+      {
+        "src": "/fpo/fpo-4x3.svg",
+        "alt": "Public Barber Salon image 3 (placeholder)"
+      },
+      {
+        "src": "/fpo/fpo-3x4.svg",
+        "alt": "Public Barber Salon image 4 (placeholder)"
+      }
+    ],
+    "liveUrl": null,
+    "status": null,
+    "collaborators": [],
+    "tools": [],
     "oldUrl": "http://iamb4.com/projects/public-barber-salon-2/"
-  },
-  {
-    "project": "Tower 15 Winery",
-    "slug": "tower-15-winery",
-    "role": [],
-    "client": "Tower 15 Winery",
-    "description": "",
-    "oldUrl": "http://iamb4.com/projects/tower-15-winery/"
-  },
-  {
-    "project": "Downtown Wine SF",
-    "slug": "downtown-wine-sf",
-    "role": [],
-    "client": "Downtown Wine SF",
-    "description": "",
-    "oldUrl": "http://iamb4.com/projects/downtown-wine-sf/"
-  },
-  {
-    "project": "Radog Wines",
-    "slug": "radog-wines",
-    "role": [],
-    "client": "Radog Wines",
-    "description": "",
-    "oldUrl": "http://iamb4.com/projects/radog-wines/"
   },
   {
     "project": "PMuck Artist/Studio",
     "slug": "pmuck-artist-studio",
     "role": ["Creative Director", "Designer", "Developer"],
+    "categories": ["design", "development"],
     "client": "Philipp Muckenfuss",
-    "description": "Website and identity design for a German music producer and sound engineer.",
+    "date": "2019",
+    "startDate": null,
+    "summary": "Website and identity design for a German music producer and sound engineer.",
+    "description": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Website and identity design for a German music producer and sound engineer."
+          }
+        ]
+      }
+    ],
+    "cover": {
+      "src": "/fpo/fpo-16x9.svg",
+      "alt": "PMuck Artist/Studio cover image (placeholder)"
+    },
+    "images": [
+      {
+        "src": "/fpo/fpo-16x9.svg",
+        "alt": "PMuck Artist/Studio image 1 (placeholder)"
+      },
+      {
+        "src": "/fpo/fpo-4x3.svg",
+        "alt": "PMuck Artist/Studio image 2 (placeholder)"
+      },
+      {
+        "src": "/fpo/fpo-4x3.svg",
+        "alt": "PMuck Artist/Studio image 3 (placeholder)"
+      },
+      {
+        "src": "/fpo/fpo-3x4.svg",
+        "alt": "PMuck Artist/Studio image 4 (placeholder)"
+      }
+    ],
+    "liveUrl": null,
+    "status": null,
+    "collaborators": [],
+    "tools": [],
     "oldUrl": "http://iamb4.com/projects/pmuck-artiststudio/"
   },
   {
     "project": "Tonal Clothing",
     "slug": "tonal-clothing",
     "role": ["Creative Director", "Designer", "Developer"],
+    "categories": ["design", "development"],
     "client": "Tonal Clothing / Agility Graphics",
-    "description": "Independent clothing brand project involving product development, marketing, and ecommerce.",
+    "date": "2018",
+    "startDate": null,
+    "summary": "Independent clothing brand project involving product development, marketing, and ecommerce.",
+    "description": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Independent clothing brand project involving product development, marketing, and ecommerce."
+          }
+        ]
+      }
+    ],
+    "cover": {
+      "src": "/fpo/fpo-16x9.svg",
+      "alt": "Tonal Clothing cover image (placeholder)"
+    },
+    "images": [
+      {
+        "src": "/fpo/fpo-16x9.svg",
+        "alt": "Tonal Clothing image 1 (placeholder)"
+      },
+      {
+        "src": "/fpo/fpo-4x3.svg",
+        "alt": "Tonal Clothing image 2 (placeholder)"
+      },
+      {
+        "src": "/fpo/fpo-4x3.svg",
+        "alt": "Tonal Clothing image 3 (placeholder)"
+      },
+      {
+        "src": "/fpo/fpo-3x4.svg",
+        "alt": "Tonal Clothing image 4 (placeholder)"
+      }
+    ],
+    "liveUrl": null,
+    "status": null,
+    "collaborators": [],
+    "tools": [],
     "oldUrl": "http://iamb4.com/projects/tonal-clothing/"
+  },
+  {
+    "project": "Mansfield-Dunne Wines",
+    "slug": "mansfield-dunne-wines",
+    "role": ["Creative Director", "Designer", "Developer"],
+    "categories": ["design", "development"],
+    "client": "Bronze Creative",
+    "date": "2017",
+    "startDate": null,
+    "summary": "Website redesign to position the winery as a boutique premium Pinot Noir producer.",
+    "description": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Website redesign to position the winery as a boutique premium Pinot Noir producer."
+          }
+        ]
+      }
+    ],
+    "cover": {
+      "src": "/fpo/fpo-16x9.svg",
+      "alt": "Mansfield-Dunne Wines cover image (placeholder)"
+    },
+    "images": [
+      {
+        "src": "/fpo/fpo-16x9.svg",
+        "alt": "Mansfield-Dunne Wines image 1 (placeholder)"
+      },
+      {
+        "src": "/fpo/fpo-4x3.svg",
+        "alt": "Mansfield-Dunne Wines image 2 (placeholder)"
+      },
+      {
+        "src": "/fpo/fpo-4x3.svg",
+        "alt": "Mansfield-Dunne Wines image 3 (placeholder)"
+      },
+      {
+        "src": "/fpo/fpo-3x4.svg",
+        "alt": "Mansfield-Dunne Wines image 4 (placeholder)"
+      }
+    ],
+    "liveUrl": null,
+    "status": null,
+    "collaborators": [],
+    "tools": [],
+    "oldUrl": "http://iamb4.com/projects/mansfield-dunne-wines/"
+  },
+  {
+    "project": "The Information",
+    "slug": "the-information",
+    "role": [],
+    "categories": [],
+    "client": "",
+    "date": null,
+    "startDate": null,
+    "summary": "",
+    "description": [],
+    "cover": {
+      "src": "/fpo/fpo-16x9.svg",
+      "alt": "The Information cover image (placeholder)"
+    },
+    "images": [
+      {
+        "src": "/fpo/fpo-16x9.svg",
+        "alt": "The Information image 1 (placeholder)"
+      },
+      {
+        "src": "/fpo/fpo-4x3.svg",
+        "alt": "The Information image 2 (placeholder)"
+      },
+      {
+        "src": "/fpo/fpo-4x3.svg",
+        "alt": "The Information image 3 (placeholder)"
+      },
+      {
+        "src": "/fpo/fpo-3x4.svg",
+        "alt": "The Information image 4 (placeholder)"
+      }
+    ],
+    "liveUrl": null,
+    "status": null,
+    "collaborators": [],
+    "tools": [],
+    "oldUrl": "http://iamb4.com/projects/the-information/"
+  },
+  {
+    "project": "Hunters Alley",
+    "slug": "hunters-alley",
+    "role": [],
+    "categories": [],
+    "client": "",
+    "date": null,
+    "startDate": null,
+    "summary": "",
+    "description": [],
+    "cover": {
+      "src": "/fpo/fpo-16x9.svg",
+      "alt": "Hunters Alley cover image (placeholder)"
+    },
+    "images": [
+      {
+        "src": "/fpo/fpo-16x9.svg",
+        "alt": "Hunters Alley image 1 (placeholder)"
+      },
+      {
+        "src": "/fpo/fpo-4x3.svg",
+        "alt": "Hunters Alley image 2 (placeholder)"
+      },
+      {
+        "src": "/fpo/fpo-4x3.svg",
+        "alt": "Hunters Alley image 3 (placeholder)"
+      },
+      {
+        "src": "/fpo/fpo-3x4.svg",
+        "alt": "Hunters Alley image 4 (placeholder)"
+      }
+    ],
+    "liveUrl": null,
+    "status": null,
+    "collaborators": [],
+    "tools": [],
+    "oldUrl": "http://iamb4.com/projects/hunters-alley/"
+  },
+  {
+    "project": "Google Maps for Business",
+    "slug": "google-maps-for-business",
+    "role": [],
+    "categories": [],
+    "client": "Google",
+    "date": null,
+    "startDate": null,
+    "summary": "",
+    "description": [],
+    "cover": {
+      "src": "/fpo/fpo-16x9.svg",
+      "alt": "Google Maps for Business cover image (placeholder)"
+    },
+    "images": [
+      {
+        "src": "/fpo/fpo-16x9.svg",
+        "alt": "Google Maps for Business image 1 (placeholder)"
+      },
+      {
+        "src": "/fpo/fpo-4x3.svg",
+        "alt": "Google Maps for Business image 2 (placeholder)"
+      },
+      {
+        "src": "/fpo/fpo-4x3.svg",
+        "alt": "Google Maps for Business image 3 (placeholder)"
+      },
+      {
+        "src": "/fpo/fpo-3x4.svg",
+        "alt": "Google Maps for Business image 4 (placeholder)"
+      }
+    ],
+    "liveUrl": null,
+    "status": null,
+    "collaborators": [],
+    "tools": [],
+    "oldUrl": "http://iamb4.com/projects/google-maps-for-business/"
+  },
+  {
+    "project": "Leckerlee",
+    "slug": "leckerlee",
+    "role": [],
+    "categories": [],
+    "client": "Leckerlee",
+    "date": null,
+    "startDate": null,
+    "summary": "",
+    "description": [],
+    "cover": {
+      "src": "/fpo/fpo-16x9.svg",
+      "alt": "Leckerlee cover image (placeholder)"
+    },
+    "images": [
+      {
+        "src": "/fpo/fpo-16x9.svg",
+        "alt": "Leckerlee image 1 (placeholder)"
+      },
+      {
+        "src": "/fpo/fpo-4x3.svg",
+        "alt": "Leckerlee image 2 (placeholder)"
+      },
+      {
+        "src": "/fpo/fpo-4x3.svg",
+        "alt": "Leckerlee image 3 (placeholder)"
+      },
+      {
+        "src": "/fpo/fpo-3x4.svg",
+        "alt": "Leckerlee image 4 (placeholder)"
+      }
+    ],
+    "liveUrl": null,
+    "status": null,
+    "collaborators": [],
+    "tools": [],
+    "oldUrl": "http://iamb4.com/projects/leckerlee/"
+  },
+  {
+    "project": "Dakota Shy Wines",
+    "slug": "dakota-shy-wines",
+    "role": [],
+    "categories": [],
+    "client": "Dakota Shy Wines",
+    "date": null,
+    "startDate": null,
+    "summary": "",
+    "description": [],
+    "cover": {
+      "src": "/fpo/fpo-16x9.svg",
+      "alt": "Dakota Shy Wines cover image (placeholder)"
+    },
+    "images": [
+      {
+        "src": "/fpo/fpo-16x9.svg",
+        "alt": "Dakota Shy Wines image 1 (placeholder)"
+      },
+      {
+        "src": "/fpo/fpo-4x3.svg",
+        "alt": "Dakota Shy Wines image 2 (placeholder)"
+      },
+      {
+        "src": "/fpo/fpo-4x3.svg",
+        "alt": "Dakota Shy Wines image 3 (placeholder)"
+      },
+      {
+        "src": "/fpo/fpo-3x4.svg",
+        "alt": "Dakota Shy Wines image 4 (placeholder)"
+      }
+    ],
+    "liveUrl": null,
+    "status": null,
+    "collaborators": [],
+    "tools": [],
+    "oldUrl": "http://iamb4.com/projects/dakota-shy-wines/"
+  },
+  {
+    "project": "Tower 15 Winery",
+    "slug": "tower-15-winery",
+    "role": [],
+    "categories": [],
+    "client": "Tower 15 Winery",
+    "date": null,
+    "startDate": null,
+    "summary": "",
+    "description": [],
+    "cover": {
+      "src": "/fpo/fpo-16x9.svg",
+      "alt": "Tower 15 Winery cover image (placeholder)"
+    },
+    "images": [
+      {
+        "src": "/fpo/fpo-16x9.svg",
+        "alt": "Tower 15 Winery image 1 (placeholder)"
+      },
+      {
+        "src": "/fpo/fpo-4x3.svg",
+        "alt": "Tower 15 Winery image 2 (placeholder)"
+      },
+      {
+        "src": "/fpo/fpo-4x3.svg",
+        "alt": "Tower 15 Winery image 3 (placeholder)"
+      },
+      {
+        "src": "/fpo/fpo-3x4.svg",
+        "alt": "Tower 15 Winery image 4 (placeholder)"
+      }
+    ],
+    "liveUrl": null,
+    "status": null,
+    "collaborators": [],
+    "tools": [],
+    "oldUrl": "http://iamb4.com/projects/tower-15-winery/"
+  },
+  {
+    "project": "Downtown Wine SF",
+    "slug": "downtown-wine-sf",
+    "role": [],
+    "categories": [],
+    "client": "Downtown Wine SF",
+    "date": null,
+    "startDate": null,
+    "summary": "",
+    "description": [],
+    "cover": {
+      "src": "/fpo/fpo-16x9.svg",
+      "alt": "Downtown Wine SF cover image (placeholder)"
+    },
+    "images": [
+      {
+        "src": "/fpo/fpo-16x9.svg",
+        "alt": "Downtown Wine SF image 1 (placeholder)"
+      },
+      {
+        "src": "/fpo/fpo-4x3.svg",
+        "alt": "Downtown Wine SF image 2 (placeholder)"
+      },
+      {
+        "src": "/fpo/fpo-4x3.svg",
+        "alt": "Downtown Wine SF image 3 (placeholder)"
+      },
+      {
+        "src": "/fpo/fpo-3x4.svg",
+        "alt": "Downtown Wine SF image 4 (placeholder)"
+      }
+    ],
+    "liveUrl": null,
+    "status": null,
+    "collaborators": [],
+    "tools": [],
+    "oldUrl": "http://iamb4.com/projects/downtown-wine-sf/"
+  },
+  {
+    "project": "Radog Wines",
+    "slug": "radog-wines",
+    "role": [],
+    "categories": [],
+    "client": "Radog Wines",
+    "date": null,
+    "startDate": null,
+    "summary": "",
+    "description": [],
+    "cover": {
+      "src": "/fpo/fpo-16x9.svg",
+      "alt": "Radog Wines cover image (placeholder)"
+    },
+    "images": [
+      {
+        "src": "/fpo/fpo-16x9.svg",
+        "alt": "Radog Wines image 1 (placeholder)"
+      },
+      {
+        "src": "/fpo/fpo-4x3.svg",
+        "alt": "Radog Wines image 2 (placeholder)"
+      },
+      {
+        "src": "/fpo/fpo-4x3.svg",
+        "alt": "Radog Wines image 3 (placeholder)"
+      },
+      {
+        "src": "/fpo/fpo-3x4.svg",
+        "alt": "Radog Wines image 4 (placeholder)"
+      }
+    ],
+    "liveUrl": null,
+    "status": null,
+    "collaborators": [],
+    "tools": [],
+    "oldUrl": "http://iamb4.com/projects/radog-wines/"
   },
   {
     "project": "Team Columbia Highroad",
     "slug": "team-columbia-highroad",
     "role": [],
+    "categories": [],
     "client": "Team Columbia Highroad",
-    "description": "",
+    "date": null,
+    "startDate": null,
+    "summary": "",
+    "description": [],
+    "cover": {
+      "src": "/fpo/fpo-16x9.svg",
+      "alt": "Team Columbia Highroad cover image (placeholder)"
+    },
+    "images": [
+      {
+        "src": "/fpo/fpo-16x9.svg",
+        "alt": "Team Columbia Highroad image 1 (placeholder)"
+      },
+      {
+        "src": "/fpo/fpo-4x3.svg",
+        "alt": "Team Columbia Highroad image 2 (placeholder)"
+      },
+      {
+        "src": "/fpo/fpo-4x3.svg",
+        "alt": "Team Columbia Highroad image 3 (placeholder)"
+      },
+      {
+        "src": "/fpo/fpo-3x4.svg",
+        "alt": "Team Columbia Highroad image 4 (placeholder)"
+      }
+    ],
+    "liveUrl": null,
+    "status": null,
+    "collaborators": [],
+    "tools": [],
     "oldUrl": "http://iamb4.com/projects/team-columbia-highroad/"
   },
   {
     "project": "WNZL",
     "slug": "wnzl",
     "role": [],
+    "categories": [],
     "client": "WNZL",
-    "description": "",
+    "date": null,
+    "startDate": null,
+    "summary": "",
+    "description": [],
+    "cover": {
+      "src": "/fpo/fpo-16x9.svg",
+      "alt": "WNZL cover image (placeholder)"
+    },
+    "images": [
+      {
+        "src": "/fpo/fpo-16x9.svg",
+        "alt": "WNZL image 1 (placeholder)"
+      },
+      {
+        "src": "/fpo/fpo-4x3.svg",
+        "alt": "WNZL image 2 (placeholder)"
+      },
+      {
+        "src": "/fpo/fpo-4x3.svg",
+        "alt": "WNZL image 3 (placeholder)"
+      },
+      {
+        "src": "/fpo/fpo-3x4.svg",
+        "alt": "WNZL image 4 (placeholder)"
+      }
+    ],
+    "liveUrl": null,
+    "status": null,
+    "collaborators": [],
+    "tools": [],
     "oldUrl": "http://iamb4.com/projects/wnzl/"
-  },
-  {
-    "project": "Mansfield-Dunne Wines",
-    "slug": "mansfield-dunne-wines",
-    "role": ["Creative Director", "Designer", "Developer"],
-    "client": "Bronze Creative",
-    "description": "Website redesign to position the winery as a boutique premium Pinot Noir producer.",
-    "oldUrl": "http://iamb4.com/projects/mansfield-dunne-wines/"
   },
   {
     "project": "Chai Consulting",
     "slug": "chai-consulting",
     "role": [],
+    "categories": [],
     "client": "Chai Consulting",
-    "description": "",
+    "date": null,
+    "startDate": null,
+    "summary": "",
+    "description": [],
+    "cover": {
+      "src": "/fpo/fpo-16x9.svg",
+      "alt": "Chai Consulting cover image (placeholder)"
+    },
+    "images": [
+      {
+        "src": "/fpo/fpo-16x9.svg",
+        "alt": "Chai Consulting image 1 (placeholder)"
+      },
+      {
+        "src": "/fpo/fpo-4x3.svg",
+        "alt": "Chai Consulting image 2 (placeholder)"
+      },
+      {
+        "src": "/fpo/fpo-4x3.svg",
+        "alt": "Chai Consulting image 3 (placeholder)"
+      },
+      {
+        "src": "/fpo/fpo-3x4.svg",
+        "alt": "Chai Consulting image 4 (placeholder)"
+      }
+    ],
+    "liveUrl": null,
+    "status": null,
+    "collaborators": [],
+    "tools": [],
     "oldUrl": "http://iamb4.com/projects/chai-consulting/"
   }
 ]
