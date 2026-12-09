@@ -26,6 +26,10 @@ audit and decisions: `docs/design-sync/` (`audit.md`, `figma-state.json` for nod
 | --- | --- | --- |
 | `Home` (`448:53`) on Final | `/` (`app/page.tsx`) | The work section will change. |
 | `Work list states` (`448:278`) on Final | `/` work list | All-shown, no-results (`Work list empty`) and thumb-hover states. |
+| `Project page — Editorial` (`481:263`) on Final | `/work/[slug]` | Full page: cover, overview, details, image sequence (spread, pair, full width), More work grid. |
+| `Project page — Editorial, 1 image` (`523:436`), `…, 2 images` (`523:491`) on Final | `/work/[slug]` | Short pages: cover only; cover plus one full-width image. |
+| `Home cards — Editorial` (`481:338`) on Final | `/` work list | Alternating cards (image right, then left) that replace `Work card`; each links to `/work/[slug]`. |
+| `More work — no other matches` (`525:425`) on Final | `/work/[slug]` More work | Fallback when no other project matches the home filters: newest work. |
 
 ### Component map
 
@@ -35,7 +39,8 @@ Code Connect isn't available on the Pro plan. Property ↔ prop details live in
 | Figma component | Code |
 | --- | --- |
 | `headline-text-block` | `components/sections/HeadlineCopy.tsx` (via `ContentSection`) |
-| `Work card` | `components/sections/WorkCard.tsx` (shadcn `Card`) |
+| `Home cards — Editorial` (frame) | `components/sections/ProjectCard.tsx` (replaces `Work card`, now unused) |
+| `Project page — Editorial` (frame) | `app/work/[slug]/page.tsx` with `components/project/*` |
 | `Year range slider` | `components/sections/YearRangeSlider.tsx` (shadcn `Slider`) |
 | `Work list empty` | `components/sections/WorkListEmpty.tsx` (shadcn `Empty`) |
 | `Tooltip` | `components/ui/tooltip.tsx` (shadcn `Tooltip`, via `Slider`'s `thumbLabel`) |
@@ -68,9 +73,16 @@ Code Connect isn't available on the Pro plan. Property ↔ prop details live in
   `spacing/N` is Tailwind's `N` step (`spacing/7` = `gap-7` = 28px).
 - Font: **Inter** everywhere.
 - Text styles are Tailwind utilities (`text-heading-section`, `text-body-copy`, `text-card-title`,
-  `text-card-tagline`, `text-card-description`, `text-label`, `text-caption`). Each sets size,
+  `text-card-tagline`, `text-card-description`, `text-label`, `text-caption`, `text-display-large`,
+  `text-display-medium`, `text-display-small`). Each sets size,
   line height, tracking and weight, so don't add `font-*`, `leading-*` or `tracking-*` next to one.
   `pnpm tokens` also writes `lib/text-styles.generated.ts` so `cn` merges them correctly.
+
+### Content
+
+Projects are Markdown files in `content/work/` (see `content/README.md`), read only through
+`lib/projects.ts`. Images live in `public/work/<slug>/`. A project without a `date` is a draft:
+no page, not listed. `lib/projects.test.ts` checks every file.
 
 ### Figma read limits
 

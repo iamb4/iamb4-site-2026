@@ -39,6 +39,7 @@
     "spacing/22": "VariableID:439:77",
     "radius/none": "VariableID:439:79",
     "radius/full": "VariableID:439:80",
+    "spacing/1": "VariableID:527:432",
     "spacing/2": "VariableID:440:50",
     "spacing/3": "VariableID:440:51",
     "spacing/8": "VariableID:440:52"
@@ -50,7 +51,10 @@
     "Card/Tagline": "S:a0e2556ed53a571fda2a671b4179453363d84450,",
     "Card/Description": "S:5ad8b268f82ae08f7de776be15b1991decd36d92,",
     "Label": "S:d05ea8f317b6a4e82d7b862460a4907118b2a620,",
-    "Caption": "S:1df860382520de7050488294fccff194fb3a359f,"
+    "Caption": "S:1df860382520de7050488294fccff194fb3a359f,",
+    "Display/Large": "S:1833e54000ab62e32f9d330da29d4fbd079e8a12,",
+    "Display/Medium": "S:37874291146d2f56615766d14fcc30d24664eb53,",
+    "Display/Small": "S:288022e7890d3d3f7679ca4993b627c390b6aa0e,"
   },
   "completedSteps": [
     "pages",
@@ -90,7 +94,12 @@
   },
   "finalPage": {
     "Home (page frame for /)": "448:53",
-    "Work list states": "448:278"
+    "Work list states": "448:278",
+    "Project page — Editorial (page frame for /work/[slug])": "481:263",
+    "Project page — Editorial, 1 image": "523:436",
+    "Project page — Editorial, 2 images": "523:491",
+    "More work — no other matches": "525:425",
+    "Home cards — Editorial (replaces Work card in the home work list)": "481:338"
   },
   "proposedFromCode": {},
   "wipPage": {

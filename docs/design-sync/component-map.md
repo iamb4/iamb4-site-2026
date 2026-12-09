@@ -21,20 +21,41 @@ Code: `components/sections/HeadlineCopy.tsx`, used through `components/sections/
 | gap 28 (`spacing/7`) | `mb-7` on the heading |
 | — | `as` (`h1`–`h6`): code only, for document outline |
 
-### `Work card` (`442:113`) → `WorkCard`
+### `Home cards — Editorial` (`481:338`, frame on Final) → `ProjectCard`
 
-Code: `components/sections/WorkCard.tsx` (shadcn `Card`). Replaces `portfolio-item-1`, now deleted.
+Code: `components/sections/ProjectCard.tsx`, listed by `WorkList.tsx`. Replaces `Work card`
+(`442:113`), which the home page no longer uses (the `Home` frame still shows it).
 
-| Figma property (`Work card`) | Code prop |
+| Figma layer | Code |
 | --- | --- |
-| `Tagline` (text) | `tagline` |
-| `Title` (text) | `title` |
-| `Description` (text) | `description` |
-| `Years` (text) | `years`, formatted by `formatYears` (`lib/work.ts`) |
-| `Icon 1`–`Icon 4` (instance swap) + `Show icon 2`–`4` | `categories`: one icon per category, in order |
+| `Image` (680 × 440) | `project.cover`, cropped with `cover.focus`; right on odd cards, left on even |
+| `Title block` (`color/primary`, padding `spacing/11`, gap `spacing/3`) | `bg-primary p-11 gap-3 w-110`, centred vertically over the image |
+| `Number` (`Caption`) | `number` (list position) · `formatYears(years)` |
+| Title (`Display/Small`) | `project.project` |
+| `Tagline` (`Card/Tagline`) | `project.role`, joined |
+| `Summary` (`Card/Description`) | `project.summary` |
 
-Icon per category: `design` → `Icon/Paintbrush`, `development` → `Icon/Code`,
-`identity` → `Icon/Fingerprint`, `apparel` → `Icon/Shirt`.
+### `Project page — Editorial` (`481:263`, frame on Final) → `app/work/[slug]/page.tsx`
+
+| Figma layer | Code |
+| --- | --- |
+| `Back link` | `BackLink` (`components/project/MoreWork.tsx`): home work list with the same filters |
+| `Cover` (image 16:9 + `Title block`, `Display/Large`) | `ProjectCover` |
+| `Overview` (`Card/Title` heading, `Body/Copy` lead, `Card/Description` text) | `ProjectOverview`: `summary` as the lead, the Markdown body below |
+| `Details` (Client, Role, Year, With) | `ProjectDetails` |
+| `Spread 01.` / `Spread 02.` (608 × 456 + note, `Display/Medium` number) | `ImageSequence`, row kind `spread`: an image with a `note` |
+| `Pair` (2 × 494 × 659) | row kind `pair`: two tall images in a row |
+| `Full width` (+ `Caption`) | row kind `full`: wide images, shown uncropped (see below) |
+| `More work` (tiles 251, gap `spacing/1`, label 2/3 wide, `color/primary`) | `MoreWorkGrid`, filled by `MoreWork` from the URL filters |
+| `More work — no other matches` (`525:425`) | `MoreWorkGrid` with `matched` false |
+
+Row kinds come from each image's shape (`lib/project-layout.ts`); an image's `layout` field
+overrides it. Differences from Figma, pending a Figma update:
+
+- Full-width and leftover tall images are shown uncropped at their own aspect ratio, and never
+  wider than their pixel width; Figma shows a 16:9 placeholder.
+- A tall image without a partner sits alone, centred at the pair width (`single`); no Figma frame.
+- Below `md`, the cover, cards, spreads and details stack; no mobile frames yet.
 
 ### `Year range slider` (`442:104`) → `YearRangeSlider`
 

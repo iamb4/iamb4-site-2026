@@ -5,6 +5,8 @@ import type { ContentBlock } from "@/types/content";
 
 type ContentSectionProps = {
   title: string;
+  /** Anchor for links to the section, e.g. "work" for /#work. */
+  id?: string;
   as?: "h1" | "h2" | "h3" | "h4" | "h5" | "h6";
   blocks: ContentBlock[];
   children?: ReactNode;
@@ -12,12 +14,13 @@ type ContentSectionProps = {
 
 export function ContentSection({
   title,
+  id,
   as = "h2",
   blocks,
   children,
 }: ContentSectionProps) {
   return (
-    <section>
+    <section id={id} className="scroll-mt-6">
       <HeadlineAndCopy title={title} as={as}>
         <div>
           <ContentBlocks blocks={blocks} />

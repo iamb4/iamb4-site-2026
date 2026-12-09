@@ -1,59 +1,37 @@
 "use client";
 
 import { Plus } from "lucide-react";
-import { useMemo, useState } from "react";
+import { useState } from "react";
 import { CategoryFilter } from "@/components/sections/CategoryFilter";
-import { WorkCard } from "@/components/sections/WorkCard";
+import { ProjectCard } from "@/components/sections/ProjectCard";
 import { WorkListEmpty } from "@/components/sections/WorkListEmpty";
 import { YearRangeSlider } from "@/components/sections/YearRangeSlider";
 import { Button } from "@/components/ui/button";
-import {
-  ALL_WORK_CATEGORIES,
-  type WorkItem,
-  type WorkItemCategory,
-} from "@/data/work";
-import {
-  filterWork,
-  getDefaultYearRange,
-  getYearBounds,
-  type YearRange,
-} from "@/lib/work";
+import { ALL_WORK_CATEGORIES, type WorkItemCategory } from "@/data/work";
+import { useWorkFilters } from "@/hooks/use-work-filters";
+import { filterWork, type YearRange } from "@/lib/work";
+import { defaultFilters, withQuery } from "@/lib/work-filters";
+import type { ProjectSummary } from "@/types/project";
 
 const PAGE_SIZE = 3;
-const DEFAULT_RANGE_YEARS = 5;
 
-export function WorkList({ items }: { items: WorkItem[] }) {
-  const bounds = getYearBounds(items);
+type WorkListProps = { items: ProjectSummary[]; bounds: YearRange };
+
+/**
+ * The home work list. Filters live in the URL (see useWorkFilters), so the
+ * project pages and the back button keep them. Wrap in <Suspense>.
+ */
+export function WorkList({ items, bounds }: WorkListProps) {
   const [minYear, maxYear] = bounds;
-
-  const [range, setRange] = useState<YearRange>(() =>
-    getDefaultYearRange(bounds, DEFAULT_RANGE_YEARS),
-  );
-  const [selectedCategories, setSelectedCategories] =
-    useState<WorkItemCategory[]>(ALL_WORK_CATEGORIES);
+  const { filters, query, setFilters } = useWorkFilters(bounds);
   const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
 
-  const filteredItems = useMemo(
-    () => filterWork(items, range, selectedCategories),
-    [items, range, selectedCategories],
-  );
-
+  const filteredItems = filterWork(items, filters.range, filters.categories);
   const visibleItems = filteredItems.slice(0, visibleCount);
   const hasMore = visibleCount < filteredItems.length;
 
-  function handleRangeChange(next: YearRange) {
-    setRange(next);
-    setVisibleCount(PAGE_SIZE);
-  }
-
-  function handleCategoryChange(next: WorkItemCategory[]) {
-    setSelectedCategories(next);
-    setVisibleCount(PAGE_SIZE);
-  }
-
-  function resetFilters() {
-    setRange(getDefaultYearRange(bounds, DEFAULT_RANGE_YEARS));
-    setSelectedCategories(ALL_WORK_CATEGORIES);
+  function update(next: Partial<typeof filters>) {
+    setFilters({ ...filters, ...next });
     setVisibleCount(PAGE_SIZE);
   }
 
@@ -62,26 +40,26 @@ export function WorkList({ items }: { items: WorkItem[] }) {
       <YearRangeSlider
         min={minYear}
         max={maxYear}
-        value={range}
-        onValueChange={handleRangeChange}
+        value={filters.range}
+        onValueChange={(range: YearRange) => update({ range })}
       />
       <CategoryFilter
         categories={ALL_WORK_CATEGORIES}
-        value={selectedCategories}
-        onValueChange={handleCategoryChange}
+        value={filters.categories}
+        onValueChange={(categories: WorkItemCategory[]) =>
+          update({ categories })
+        }
       />
       {filteredItems.length === 0 ? (
-        <WorkListEmpty onReset={resetFilters} />
+        <WorkListEmpty onReset={() => update(defaultFilters(bounds))} />
       ) : (
-        <div className="flex flex-col gap-9">
-          {visibleItems.map((item) => (
-            <WorkCard
-              key={item.workInfo.title}
-              tagline={item.workInfo.tagline}
-              title={item.workInfo.title}
-              description={item.workInfo.description}
-              categories={item.categories}
-              years={item.years}
+        <div className="flex flex-col gap-16">
+          {visibleItems.map((item, i) => (
+            <ProjectCard
+              key={item.slug}
+              project={item}
+              number={i + 1}
+              href={withQuery(`/work/${item.slug}`, query)}
             />
           ))}
           <div className="flex items-center gap-2.5">

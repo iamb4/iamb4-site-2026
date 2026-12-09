@@ -1,4 +1,7 @@
-import type { WorkItem, WorkItemCategory } from "@/data/work";
+import type { WorkItemCategory } from "@/data/work";
+
+/** Anything the work filters can sort through: a project or a summary of one. */
+export type Filterable = { years: number[]; categories: WorkItemCategory[] };
 
 export type YearRange = [start: number, end: number];
 
@@ -12,7 +15,7 @@ export function formatYears(years: number[]): string {
 }
 
 /** The earliest and latest year across all items. */
-export function getYearBounds(items: WorkItem[]): YearRange {
+export function getYearBounds(items: Filterable[]): YearRange {
   const years = items.flatMap((item) => item.years);
   return [Math.min(...years), Math.max(...years)];
 }
@@ -29,11 +32,11 @@ export function getDefaultYearRange(
  * Keeps items with at least one year inside the range (inclusive) and at least
  * one selected category. Selecting no categories shows every category.
  */
-export function filterWork(
-  items: WorkItem[],
+export function filterWork<T extends Filterable>(
+  items: T[],
   [start, end]: YearRange,
   categories: WorkItemCategory[],
-): WorkItem[] {
+): T[] {
   return items.filter((item) => {
     const inRange = item.years.some((year) => year >= start && year <= end);
     const inCategory =
