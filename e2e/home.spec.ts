@@ -1,17 +1,18 @@
 import { expect, type Page, test } from "@playwright/test";
-import { ALL_WORK_CATEGORIES, work } from "@/data/work";
+import { ALL_WORK_CATEGORIES } from "@/data/work";
+import { getProjects } from "@/lib/projects";
 import { filterWork, getDefaultYearRange, getYearBounds } from "@/lib/work";
 
 // Expectations come from the real content and the same filter logic the page
-// uses, so adding or editing work items doesn't break these tests.
+// uses, so adding or editing projects doesn't break these tests.
+const work = getProjects();
 const PAGE_SIZE = 3;
 const bounds = getYearBounds(work);
 const defaultRange = getDefaultYearRange(bounds, 5);
 
-const titlesOf = (items: typeof work) => items.map((i) => i.workInfo.title);
+const titlesOf = (items: typeof work) => items.map((i) => i.project);
 
-const cardTitles = (page: Page) =>
-  page.locator('[data-slot="card-title"]').allTextContents();
+const cardTitles = (page: Page) => page.locator("#work a h3").allTextContents();
 const counter = (page: Page) => page.getByText(/^\d+ \/ \d+$/);
 const loadMore = (page: Page) =>
   page.getByRole("button", { name: "Load more work" });

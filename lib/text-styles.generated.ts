@@ -8,4 +8,7 @@ export const TEXT_STYLES = [
   "card-description",
   "label",
   "caption",
+  "display-large",
+  "display-medium",
+  "display-small",
 ];

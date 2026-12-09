@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import type { WorkItem, WorkItemCategory } from "@/data/work";
+import type { WorkItemCategory } from "@/data/work";
 import {
   filterWork,
   formatYears,
@@ -7,18 +7,14 @@ import {
   getYearBounds,
 } from "@/lib/work";
 
+type Item = { title: string; years: number[]; categories: WorkItemCategory[] };
+
 function item(
   title: string,
   years: number[],
   categories: WorkItemCategory[],
-): WorkItem {
-  return {
-    workInfo: { tagline: "", title, description: "" },
-    categories,
-    years,
-    image: "",
-    link: "",
-  };
+): Item {
+  return { title, categories, years };
 }
 
 const items = [
@@ -28,7 +24,7 @@ const items = [
   item("D", [2015, 2018], ["apparel"]),
 ];
 
-const titles = (list: WorkItem[]) => list.map((i) => i.workInfo.title);
+const titles = (list: Item[]) => list.map((i) => i.title);
 
 describe("formatYears", () => {
   it("shows a single year", () => {

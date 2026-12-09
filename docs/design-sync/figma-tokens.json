@@ -1,6 +1,6 @@
 {
   "$comment": "Exported from Figma file FfniG3sIMLyGUlQ6LCmUSc (local variables and text styles). Re-export from Figma when variables change, then run `pnpm tokens`.",
-  "exported": "2026-12-07",
+  "exported": "2026-12-09",
   "collections": [
     {
       "name": "Color",
@@ -175,6 +175,12 @@
       "modes": ["Value"],
       "variables": [
         {
+          "name": "spacing/1",
+          "type": "FLOAT",
+          "web": "calc(var(--spacing) * 1)",
+          "values": { "Value": 4 }
+        },
+        {
           "name": "spacing/2",
           "type": "FLOAT",
           "web": "calc(var(--spacing) * 2)",
@@ -299,6 +305,30 @@
       "size": 14,
       "lineHeight": 20,
       "letterSpacing": 0
+    },
+    {
+      "name": "Display/Large",
+      "family": "Inter",
+      "style": "Bold",
+      "size": 56,
+      "lineHeight": 56,
+      "letterSpacing": -1.68
+    },
+    {
+      "name": "Display/Medium",
+      "family": "Inter",
+      "style": "Bold",
+      "size": 40,
+      "lineHeight": 40,
+      "letterSpacing": -1.2
+    },
+    {
+      "name": "Display/Small",
+      "family": "Inter",
+      "style": "Bold",
+      "size": 32,
+      "lineHeight": 32,
+      "letterSpacing": -0.96
     }
   ]
 }

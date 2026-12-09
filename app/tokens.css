@@ -75,4 +75,16 @@
   --text-caption--line-height: 20px;
   --text-caption--letter-spacing: 0px;
   --text-caption--font-weight: 400;
+  --text-display-large: 3.5rem;
+  --text-display-large--line-height: 56px;
+  --text-display-large--letter-spacing: -1.68px;
+  --text-display-large--font-weight: 700;
+  --text-display-medium: 2.5rem;
+  --text-display-medium--line-height: 40px;
+  --text-display-medium--letter-spacing: -1.2px;
+  --text-display-medium--font-weight: 700;
+  --text-display-small: 2rem;
+  --text-display-small--line-height: 32px;
+  --text-display-small--letter-spacing: -0.96px;
+  --text-display-small--font-weight: 700;
 }

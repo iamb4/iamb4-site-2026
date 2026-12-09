@@ -2,20 +2,13 @@
 
 import { Code2, Fingerprint, Paintbrush, Shirt } from "lucide-react";
 import { ToggleGroup, ToggleGroupItem } from "@/components/ui/toggle-group";
-import type { WorkItemCategory } from "@/data/work";
+import { WORK_CATEGORY_LABELS, type WorkItemCategory } from "@/data/work";
 
 const categoryIcons: Record<WorkItemCategory, typeof Paintbrush> = {
   design: Paintbrush,
   development: Code2,
   identity: Fingerprint,
   apparel: Shirt,
-};
-
-const categoryLabels: Record<WorkItemCategory, string> = {
-  design: "Design",
-  development: "Development",
-  identity: "Identity",
-  apparel: "Apparel",
 };
 
 type CategoryFilterProps = {
@@ -46,11 +39,11 @@ export function CategoryFilter({
           <ToggleGroupItem
             key={category}
             value={category}
-            aria-label={categoryLabels[category]}
+            aria-label={WORK_CATEGORY_LABELS[category]}
             className="gap-2 rounded-full"
           >
             <Icon className="size-4" />
-            {categoryLabels[category]}
+            {WORK_CATEGORY_LABELS[category]}
           </ToggleGroupItem>
         );
       })}
