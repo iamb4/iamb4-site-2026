@@ -25,7 +25,7 @@ audit and decisions: `docs/design-sync/` (`audit.md`, `figma-state.json` for nod
 | Figma frame | Route | Notes |
 | --- | --- | --- |
 | `Home` (`448:53`) on Final | `/` (`app/page.tsx`) | The work section will change. |
-| `Work list states` (`448:278`) on Final | `/` work list | All-shown, no-results and thumb-hover states. |
+| `Work list states` (`448:278`) on Final | `/` work list | All-shown, no-results (`Work list empty`) and thumb-hover states. |
 
 ### Component map
 
@@ -37,6 +37,7 @@ Code Connect isn't available on the Pro plan. Property ↔ prop details live in
 | `headline-text-block` | `components/sections/HeadlineCopy.tsx` (via `ContentSection`) |
 | `Work card` | `components/sections/WorkCard.tsx` (shadcn `Card`) |
 | `Year range slider` | `components/sections/YearRangeSlider.tsx` (shadcn `Slider`) |
+| `Work list empty` | `components/sections/WorkListEmpty.tsx` (shadcn `Empty`) |
 | `Tooltip` | `components/ui/tooltip.tsx` (shadcn `Tooltip`, via `Slider`'s `thumbLabel`) |
 | `Category filter`, `Category toggle` | `components/sections/CategoryFilter.tsx` (shadcn `ToggleGroup`) |
 | `Footer` | `components/layout/footer.tsx` |

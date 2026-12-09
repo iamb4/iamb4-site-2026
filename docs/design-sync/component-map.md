@@ -85,3 +85,16 @@ Code: `components/providers/theme-toggle.tsx`, `components/ui/switch.tsx`.
 | library `button` (round, 40px, plus icon) | shadcn `Button` `variant="outline" size="icon"` in `WorkList.tsx` (load more) |
 | `Icon/*` (`440:58`…`440:95`) | `lucide-react`: `Paintbrush`, `Code2`, `Fingerprint`, `Shirt`, `Sun`, `Moon`, `Plus` |
 | logo frame `Frame 4` (`161:92`, on Final) | `public/b4-logo.svg` via `next/image` in `app/page.tsx` |
+
+### `Work list empty` (`473:231`) → `WorkListEmpty`
+
+Code: `components/sections/WorkListEmpty.tsx` (shadcn `Empty`, restyled left-aligned). Shown by
+`WorkList.tsx` in place of the cards when no work matches; load more and the counter are hidden.
+
+| Figma | Code |
+| --- | --- |
+| fill `color/card`, padding `spacing/11`, gap `spacing/3` | `bg-card p-11 gap-3` |
+| `Title` (Card/Title, `color/card-foreground`) | `EmptyTitle` with `text-card-title text-card-foreground` |
+| `Description` (Card/Description, `color/muted-foreground`) | `EmptyDescription` with `text-card-description` |
+| library `button`, `type=outline`, label "Reset filters" | `Button variant="outline"` with `bg-card`, `onReset` |
+| — | `onReset`: restores the default year range (last 5 years) and all categories |

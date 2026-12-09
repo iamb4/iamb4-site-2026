@@ -63,9 +63,10 @@
     "phase4-component-map",
     "phase5-components",
     "phase6-route-/",
-    "year-slider-order-and-tooltip-applied"
+    "year-slider-order-and-tooltip-applied",
+    "no-results-state"
   ],
-  "next": "Nothing pending in Figma. Open: design an empty message for No results (or drop the note); merge design-sync into main",
+  "next": "Nothing pending in Figma",
   "componentsPage": {
     "headline-text-block": "157:53",
     "icons": {
@@ -84,7 +85,8 @@
     "Footer": "441:128",
     "Year range slider": "442:104",
     "Work card": "442:113",
-    "Tooltip": "469:234"
+    "Tooltip": "469:234",
+    "Work list empty": "473:231"
   },
   "finalPage": {
     "Home (page frame for /)": "448:53",

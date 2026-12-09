@@ -78,3 +78,34 @@ test("year slider widens the range to all years", async ({ page }) => {
     `${Math.min(PAGE_SIZE, expected.length)} / ${expected.length}`,
   );
 });
+
+test("no results shows the empty state, and reset restores the defaults", async ({
+  page,
+}) => {
+  // Only Apparel selected. The test relies on that leaving no work in the
+  // default years; the precondition fails loudly if the content changes.
+  expect(filterWork(work, defaultRange, ["apparel"])).toHaveLength(0);
+  for (const name of ["Design", "Development", "Identity"]) {
+    await page.getByRole("button", { name }).click();
+  }
+
+  await expect(page.getByText("No work matches these filters")).toBeVisible();
+  await expect(counter(page)).toHaveCount(0);
+  await expect(loadMore(page)).toHaveCount(0);
+  expect(await cardTitles(page)).toEqual([]);
+
+  await page.getByRole("button", { name: "Reset filters" }).click();
+
+  const expected = titlesOf(
+    filterWork(work, defaultRange, ALL_WORK_CATEGORIES),
+  );
+  await expect(counter(page)).toHaveText(
+    `${Math.min(PAGE_SIZE, expected.length)} / ${expected.length}`,
+  );
+  for (const name of ["Design", "Development", "Identity", "Apparel"]) {
+    await expect(page.getByRole("button", { name })).toHaveAttribute(
+      "aria-pressed",
+      "true",
+    );
+  }
+});
