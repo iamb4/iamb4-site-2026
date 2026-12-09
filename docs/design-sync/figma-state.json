@@ -1,0 +1,98 @@
+{
+  "fileKey": "FfniG3sIMLyGUlQ6LCmUSc",
+  "updated": "2026-12-08",
+  "checkpoint": "Versions saved manually by the user before design-sync setup and before Phase 3 Figma bindings",
+  "pages": {
+    "Final": "0:1",
+    "Components": "439:50",
+    "WIP": "439:51",
+    "Proposed from code": "439:52"
+  },
+  "collections": {
+    "Color": "VariableCollectionId:439:53",
+    "Spacing": "VariableCollectionId:439:72",
+    "Radius": "VariableCollectionId:439:78"
+  },
+  "variables": {
+    "color/background": "VariableID:439:54",
+    "color/foreground": "VariableID:439:55",
+    "color/card": "VariableID:439:56",
+    "color/card-foreground": "VariableID:439:57",
+    "color/popover": "VariableID:439:58",
+    "color/popover-foreground": "VariableID:439:59",
+    "color/primary": "VariableID:439:60",
+    "color/primary-foreground": "VariableID:439:61",
+    "color/secondary": "VariableID:439:62",
+    "color/secondary-foreground": "VariableID:439:63",
+    "color/muted": "VariableID:439:64",
+    "color/muted-foreground": "VariableID:439:65",
+    "color/accent": "VariableID:439:66",
+    "color/accent-foreground": "VariableID:439:67",
+    "color/destructive": "VariableID:439:68",
+    "color/border": "VariableID:439:69",
+    "color/input": "VariableID:439:70",
+    "color/ring": "VariableID:439:71",
+    "spacing/7": "VariableID:439:73",
+    "spacing/9": "VariableID:439:74",
+    "spacing/11": "VariableID:439:75",
+    "spacing/16": "VariableID:439:76",
+    "spacing/22": "VariableID:439:77",
+    "radius/none": "VariableID:439:79",
+    "radius/full": "VariableID:439:80",
+    "spacing/2": "VariableID:440:50",
+    "spacing/3": "VariableID:440:51",
+    "spacing/8": "VariableID:440:52"
+  },
+  "textStyles": {
+    "Heading/Section": "S:33e736ea1597518846a0fa9b9de38062bfac41ee,",
+    "Body/Copy": "S:6a695a3a54806f6b7e00012d3f7df4accb8d66f1,",
+    "Card/Title": "S:c7c1b1c504cb4564c5324c35b4611a851a754d61,",
+    "Card/Tagline": "S:a0e2556ed53a571fda2a671b4179453363d84450,",
+    "Card/Description": "S:5ad8b268f82ae08f7de776be15b1991decd36d92,",
+    "Label": "S:d05ea8f317b6a4e82d7b862460a4907118b2a620,",
+    "Caption": "S:1df860382520de7050488294fccff194fb3a359f,"
+  },
+  "completedSteps": [
+    "pages",
+    "variables",
+    "text-styles",
+    "proposed-components",
+    "move-components-to-components-page",
+    "proposals-approved-and-moved",
+    "phase3-figma-bindings",
+    "phase4-component-map",
+    "phase5-components",
+    "phase6-route-/",
+    "year-slider-order-and-tooltip-applied"
+  ],
+  "next": "Nothing pending in Figma. Open: design an empty message for No results (or drop the note); merge design-sync into main",
+  "componentsPage": {
+    "headline-text-block": "157:53",
+    "icons": {
+      "Icon/Paintbrush": "440:58",
+      "Icon/Code": "440:63",
+      "Icon/Fingerprint": "440:74",
+      "Icon/Shirt": "440:77",
+      "Icon/Sun": "440:88",
+      "Icon/Moon": "440:91",
+      "Icon/Plus": "440:95"
+    },
+    "Category toggle": "441:62",
+    "Category filter": "441:63",
+    "Switch": "441:108",
+    "Theme toggle": "441:127",
+    "Footer": "441:128",
+    "Year range slider": "442:104",
+    "Work card": "442:113",
+    "Tooltip": "469:234"
+  },
+  "finalPage": {
+    "Home (page frame for /)": "448:53",
+    "Work list states": "448:278"
+  },
+  "proposedFromCode": {},
+  "wipPage": {
+    "Frame 1 (old prototype placeholder)": "112:3",
+    "Frame 3 (old logo)": "161:68"
+  }
+}

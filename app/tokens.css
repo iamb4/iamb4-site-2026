@@ -1,0 +1,78 @@
+/*
+ * GENERATED FILE: do not hand-edit.
+ * Source: Figma variables and text styles, exported to docs/design-sync/figma-tokens.json.
+ * Change the value in Figma, re-export, then run `pnpm tokens`.
+ */
+
+:root {
+  --background: #f0f0f0;
+  --foreground: #000000;
+  --card: #ffffff;
+  --card-foreground: #000000;
+  --popover: #ffffff;
+  --popover-foreground: #000000;
+  --primary: #101828;
+  --primary-foreground: #f9fafb;
+  --secondary: #f3f4f6;
+  --secondary-foreground: #101828;
+  --muted: #f3f4f6;
+  --muted-foreground: rgb(0 0 0 / 80%);
+  --accent: #f3f4f6;
+  --accent-foreground: #101828;
+  --destructive: #e7000b;
+  --border: #ebe6e7;
+  --input: #ebe6e7;
+  --ring: #99a1af;
+}
+
+.dark {
+  --background: #030712;
+  --foreground: #f9fafb;
+  --card: #101828;
+  --card-foreground: #f9fafb;
+  --popover: #101828;
+  --popover-foreground: #f9fafb;
+  --primary: #e5e7eb;
+  --primary-foreground: #101828;
+  --secondary: #1e2939;
+  --secondary-foreground: #f9fafb;
+  --muted: #1e2939;
+  --muted-foreground: #99a1af;
+  --accent: #1e2939;
+  --accent-foreground: #f9fafb;
+  --destructive: #ff6467;
+  --border: rgb(255 255 255 / 10%);
+  --input: rgb(255 255 255 / 15%);
+  --ring: #6a7282;
+}
+
+@theme {
+  --text-heading-section: 3rem;
+  --text-heading-section--line-height: 60px;
+  --text-heading-section--letter-spacing: -0.528px;
+  --text-heading-section--font-weight: 700;
+  --text-body-copy: 1.25rem;
+  --text-body-copy--line-height: 34px;
+  --text-body-copy--letter-spacing: -0.34px;
+  --text-body-copy--font-weight: 500;
+  --text-card-title: 1.5rem;
+  --text-card-title--line-height: 22px;
+  --text-card-title--letter-spacing: -0.408px;
+  --text-card-title--font-weight: 700;
+  --text-card-tagline: 0.875rem;
+  --text-card-tagline--line-height: 22px;
+  --text-card-tagline--letter-spacing: -0.238px;
+  --text-card-tagline--font-weight: 400;
+  --text-card-description: 0.875rem;
+  --text-card-description--line-height: 22px;
+  --text-card-description--letter-spacing: -0.084px;
+  --text-card-description--font-weight: 400;
+  --text-label: 0.875rem;
+  --text-label--line-height: 22px;
+  --text-label--letter-spacing: -0.238px;
+  --text-label--font-weight: 500;
+  --text-caption: 0.875rem;
+  --text-caption--line-height: 20px;
+  --text-caption--letter-spacing: 0px;
+  --text-caption--font-weight: 400;
+}

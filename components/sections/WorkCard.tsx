@@ -34,23 +34,25 @@ export function WorkCard({
   years,
 }: WorkCardProps) {
   return (
-    <Card className="h-95 overflow-hidden rounded-none shadow-none">
-      <CardHeader>
-        <CardDescription>{tagline}</CardDescription>
-        <CardTitle className="text-3xl">{title}</CardTitle>
-        <CardAction className="text-sm text-muted-foreground">
+    <Card className="h-95 justify-between gap-0 overflow-hidden rounded-none border-0 px-11 pt-11 pb-9.5 shadow-none">
+      <CardHeader className="gap-2 px-0">
+        <CardDescription className="text-card-tagline text-card-foreground">
+          {tagline}
+        </CardDescription>
+        <CardTitle className="text-card-title">{title}</CardTitle>
+        <CardAction className="text-caption text-muted-foreground">
           {formatYears(years)}
         </CardAction>
       </CardHeader>
-      <CardContent>
-        <div className="mb-4 flex gap-3 text-muted-foreground">
+      <CardContent className="flex max-w-125 flex-col gap-4.75 px-0">
+        <div className="flex gap-3">
           {categories.map((category) => {
             const Icon = categoryIcons[category];
-            return <Icon key={category} className="size-5" />;
+            return <Icon key={category} className="size-6" />;
           })}
         </div>
-        <Separator className="mb-6" />
-        <p className="max-w-xl leading-relaxed text-muted-foreground">
+        <Separator className="w-45.5" />
+        <p className="text-card-description text-muted-foreground">
           {description}
         </p>
       </CardContent>

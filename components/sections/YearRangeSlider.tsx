@@ -16,16 +16,16 @@ export function YearRangeSlider({
   onValueChange,
 }: YearRangeSliderProps) {
   return (
-    <div className="mb-10">
+    <div>
       <div className="mb-3 flex justify-between text-sm text-muted-foreground">
-        <span>{value[1]}</span>
         <span>{value[0]}</span>
+        <span>{value[1]}</span>
       </div>
       <Slider
-        dir="rtl"
         min={min}
         max={max}
         step={1}
+        thumbLabel={(year) => year}
         value={value}
         onValueChange={(next) => onValueChange([next[0], next[1]])}
       />

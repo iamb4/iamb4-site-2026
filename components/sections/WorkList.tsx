@@ -51,7 +51,7 @@ export function WorkList({ items }: { items: WorkItem[] }) {
   }
 
   return (
-    <div>
+    <div className="mt-11 flex flex-col gap-11">
       <YearRangeSlider
         min={minYear}
         max={maxYear}
@@ -63,7 +63,7 @@ export function WorkList({ items }: { items: WorkItem[] }) {
         value={selectedCategories}
         onValueChange={handleCategoryChange}
       />
-      <div className="flex flex-col gap-4">
+      <div className="flex flex-col gap-9">
         {visibleItems.map((item) => (
           <WorkCard
             key={item.workInfo.title}
@@ -74,25 +74,25 @@ export function WorkList({ items }: { items: WorkItem[] }) {
             years={item.years}
           />
         ))}
-      </div>
-      <div className="flex items-center gap-4 pt-4">
-        <Button
-          variant="outline"
-          size="icon"
-          className="size-14 rounded-full bg-card hover:bg-card/90"
-          disabled={!hasMore}
-          onClick={() =>
-            setVisibleCount((count) =>
-              Math.min(count + PAGE_SIZE, filteredItems.length),
-            )
-          }
-          aria-label="Load more work"
-        >
-          <Plus className="size-5" />
-        </Button>
-        <span className="text-sm text-muted-foreground">
-          {visibleItems.length} / {filteredItems.length}
-        </span>
+        <div className="flex items-center gap-2.5">
+          <Button
+            variant="outline"
+            size="icon-lg"
+            className="rounded-full bg-card shadow-none hover:bg-card/90"
+            disabled={!hasMore}
+            onClick={() =>
+              setVisibleCount((count) =>
+                Math.min(count + PAGE_SIZE, filteredItems.length),
+              )
+            }
+            aria-label="Load more work"
+          >
+            <Plus className="size-4" />
+          </Button>
+          <span className="text-label text-foreground">
+            {visibleItems.length} / {filteredItems.length}
+          </span>
+        </div>
       </div>
     </div>
   );
