@@ -17,7 +17,7 @@ audit and decisions: `docs/design-sync/` (`audit.md`, `figma-state.json` for nod
 | --- | --- |
 | **Final** (`0:1`) | Ready designs. Implement only from here. |
 | **Components** (`439:50`) | Library components. Don't edit from code. |
-| **WIP** (`439:51`) | Work in progress and reference (old `Frame 1` and `Frame 3`). Guidance only. |
+| **WIP** (`439:51`) | Work in progress and reference: old `Frame 1`, and an archive section with the unused project page directions and the old `Home`. Guidance only. |
 | **Proposed from code** (`439:52`) | Code-originated changes waiting for review. Empty when nothing is pending. |
 
 ### Frame → route map
