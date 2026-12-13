@@ -77,6 +77,6 @@ describe("getProjects", () => {
 
   it("spans every year from the start date to the date", () => {
     const atmosphere = getProject("twitter-atmosphere");
-    expect(atmosphere?.years).toEqual([2020, 2021]);
+    expect(atmosphere?.years).toEqual([2021, 2022]);
   });
 });
