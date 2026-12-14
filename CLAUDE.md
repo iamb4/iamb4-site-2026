@@ -12,6 +12,20 @@
 
 Work on a branch from `main` and open a PR; never merge it yourself.
 
+## Agent setup
+
+Shared in `.claude/` (personal overrides go in `.claude/settings.local.json`):
+
+- **Hooks:** files are formatted with Biome after each edit; when the tree has changes,
+  `pnpm check` runs before the agent finishes, and failures go back to it.
+- **Skills:** `/add-project` (content), `/figma-implement` (Workflow A), `/figma-propose`
+  (Workflow B), `/open-pr` (branch, commit, PR, never merge), plus the Vercel React and
+  web design guideline skills linked from `.agents/skills/`.
+- **Subagents** (`.claude/agents/`): `figma-scout` (finds nodes, saves reads), `verifier`
+  (runs checks and e2e, reports only failures), `design-qa` (Figma vs running page),
+  `content-editor` (one project, parallel in worktrees), `reviewer` (diff vs these rules).
+  The main session builds; the skills say when to call each one. Skip them for small changes.
+
 ## Design sync
 
 The site's design lives in Figma, and Figma is the source of truth for the UI. Background,
