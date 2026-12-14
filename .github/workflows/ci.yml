@@ -30,7 +30,7 @@ jobs:
           require-lockfile: true
 
       - run: pnpm lint
-      - run: pnpm exec tsc --noEmit
+      - run: pnpm typecheck
       - run: pnpm test:run
       - run: pnpm build
 

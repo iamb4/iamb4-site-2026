@@ -1,7 +1,8 @@
 # Project content
 
 One Markdown file per project in `content/work/`. The file name is the URL:
-`clarity.md` → `/work/clarity`. Images go in `public/work/<slug>/`.
+`clarity.md` → `/work/clarity`. Images go in `public/work/<slug>/`:
+`pnpm images <slug> <file…>` converts them to WebP there and prints an `images:` list to paste in.
 
 Run `pnpm test:run` after editing: it checks every file (dates, categories, that images exist,
 and so on) and says which one is wrong.

@@ -1,5 +1,7 @@
 # Figma ↔ Next.js Design Sync — Setup Plan
 
+> **Archived (2026-12-14).** The setup this plan describes is done. `CLAUDE.md` holds the current workflow.
+
 > **For Claude Code.** This plan sets up a two-way workflow between our Figma design file and this Next.js app. Work through the phases in order. **Stop at every 🛑 checkpoint** and wait for my approval before continuing. Keep changes small, and tell me if anything in this plan doesn't match what you find.
 
 ## Context
