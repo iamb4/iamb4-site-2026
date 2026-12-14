@@ -1,0 +1,64 @@
+name: Content change
+description: Add or change a work project. Claude reads this issue and opens a PR.
+title: "Content: "
+labels: [content, claude]
+body:
+  - type: markdown
+    attributes:
+      value: >-
+        Claude picks this up automatically (the `claude` label) and follows the
+        `add-project` skill. It opens a PR; nothing is merged without you.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of change?
+      options:
+        - New project
+        - Edit a project
+        - Split a project
+        - Merge projects
+    validations:
+      required: true
+  - type: input
+    id: project
+    attributes:
+      label: Project
+      description: Name, or the slug of an existing project (for example `twitter-atmosphere`).
+    validations:
+      required: true
+  - type: input
+    id: dates
+    attributes:
+      label: Dates
+      description: For example "2023 – 2025" or "May 2019". Leave empty to keep it a draft.
+  - type: input
+    id: client
+    attributes:
+      label: Client and role
+      description: For example "Twitter, Engineer".
+  - type: dropdown
+    id: categories
+    attributes:
+      label: Categories
+      multiple: true
+      options:
+        - design
+        - engineering
+        - identity
+        - apparel
+  - type: textarea
+    id: copy
+    attributes:
+      label: Copy
+      description: Rough copy is fine (LinkedIn text, notes). Claude rewrites it in the site's voice and keeps your facts.
+    validations:
+      required: true
+  - type: textarea
+    id: images
+    attributes:
+      label: Images
+      description: Drag images here. Say which one should be the cover, if you care.
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else
