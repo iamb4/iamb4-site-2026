@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { Suspense } from "react";
+import { ContactForm } from "@/components/sections/ContactForm";
 import { ContentSection } from "@/components/sections/ContentSection";
 import { ProjectCard } from "@/components/sections/ProjectCard";
 import { WorkList } from "@/components/sections/WorkList";
@@ -47,7 +48,9 @@ export default function Home() {
           </Suspense>
         </ContentSection>
         <ContentSection title="about" blocks={about} />
-        <ContentSection title="contact" blocks={contact} />
+        <ContentSection title="contact" id="contact" blocks={contact}>
+          <ContactForm />
+        </ContentSection>
       </section>
     </div>
   );

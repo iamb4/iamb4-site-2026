@@ -1,0 +1,46 @@
+import { expect, test } from "@playwright/test";
+
+test.beforeEach(async ({ page }) => {
+  await page.goto("/#contact");
+});
+
+test("the contact form explains what's missing before sending", async ({
+  page,
+}) => {
+  const form = page.getByRole("form", { name: "Contact" });
+  await form.getByRole("button", { name: "Send message" }).click();
+
+  await expect(form.getByLabel("From")).toHaveAttribute("aria-invalid", "true");
+  await expect(form.getByText("Enter your email address.")).toBeVisible();
+  await expect(form.getByText("Enter a subject.")).toBeVisible();
+  await expect(
+    form.getByText("Write a message of at least 10 characters."),
+  ).toBeVisible();
+
+  // Fixing a field clears its error.
+  await form.getByLabel("From").fill("ada@example.com");
+  await form.getByRole("button", { name: "Send message" }).click();
+  await expect(form.getByText("Enter your email address.")).toBeHidden();
+});
+
+test("a failed send keeps what was typed", async ({ page }) => {
+  // The e2e server has no Resend key, so sending fails on the server.
+  const form = page.getByRole("form", { name: "Contact" });
+  await form.getByLabel("From").fill("ada@example.com");
+  await form.getByLabel("Subject").fill("Hello");
+  await form.getByLabel("Message").fill("A message that is long enough.");
+  await form.getByRole("button", { name: "Send message" }).click();
+
+  await expect(form.getByRole("alert")).toContainText(
+    "Your message couldn't be sent.",
+  );
+  await expect(form.getByLabel("Message")).toHaveValue(
+    "A message that is long enough.",
+  );
+});
+
+test("the honeypot is hidden from people", async ({ page }) => {
+  const honeypot = page.locator("#contact-website");
+  await expect(honeypot).toHaveAttribute("tabindex", "-1");
+  await expect(honeypot).not.toBeInViewport();
+});
