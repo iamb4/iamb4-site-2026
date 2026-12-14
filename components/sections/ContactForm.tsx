@@ -86,40 +86,16 @@ export function ContactForm() {
     <form
       noValidate
       onSubmit={form.handleSubmit(onSubmit)}
-      className="relative mt-11 flex max-w-170 flex-col gap-6"
+      className="relative mt-11 flex flex-col gap-6"
       aria-label="Contact"
     >
-      <FieldGroup>
-        {textFields.map(({ name, label, type, autoComplete }) => (
-          <Controller
-            key={name}
-            name={name}
-            control={form.control}
-            render={({ field, fieldState }) => (
-              <Field data-invalid={fieldState.invalid}>
-                <FieldLabel htmlFor={`contact-${name}`} className="text-label">
-                  {label}
-                </FieldLabel>
-                <Input
-                  {...field}
-                  id={`contact-${name}`}
-                  type={type}
-                  autoComplete={autoComplete}
-                  aria-invalid={fieldState.invalid}
-                  className={control}
-                />
-                {fieldState.invalid && (
-                  <FieldError errors={[fieldState.error]} />
-                )}
-              </Field>
-            )}
-          />
-        ))}
+      {/* Two columns from md: Message on the left, the short fields on the right. */}
+      <div className="grid gap-7 md:grid-cols-2">
         <Controller
           name="message"
           control={form.control}
           render={({ field, fieldState }) => (
-            <Field data-invalid={fieldState.invalid}>
+            <Field data-invalid={fieldState.invalid} className="h-full">
               <FieldLabel htmlFor="contact-message" className="text-label">
                 Message
               </FieldLabel>
@@ -128,13 +104,43 @@ export function ContactForm() {
                 id="contact-message"
                 rows={6}
                 aria-invalid={fieldState.invalid}
-                className={cn("min-h-40", control)}
+                className={cn("min-h-40 flex-1", control)}
               />
               {fieldState.invalid && <FieldError errors={[fieldState.error]} />}
             </Field>
           )}
         />
-      </FieldGroup>
+        <FieldGroup>
+          {textFields.map(({ name, label, type, autoComplete }) => (
+            <Controller
+              key={name}
+              name={name}
+              control={form.control}
+              render={({ field, fieldState }) => (
+                <Field data-invalid={fieldState.invalid}>
+                  <FieldLabel
+                    htmlFor={`contact-${name}`}
+                    className="text-label"
+                  >
+                    {label}
+                  </FieldLabel>
+                  <Input
+                    {...field}
+                    id={`contact-${name}`}
+                    type={type}
+                    autoComplete={autoComplete}
+                    aria-invalid={fieldState.invalid}
+                    className={control}
+                  />
+                  {fieldState.invalid && (
+                    <FieldError errors={[fieldState.error]} />
+                  )}
+                </Field>
+              )}
+            />
+          ))}
+        </FieldGroup>
+      </div>
 
       {/* Honeypot: off-screen and out of the tab order; bots fill it in. */}
       <div
