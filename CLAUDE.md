@@ -2,6 +2,16 @@
 
 @AGENTS.md
 
+## Commands
+
+- `pnpm check`: lint, typecheck and unit tests. Run it before saying a change is done.
+- `pnpm test:e2e`: Playwright against a production build (slow; CI runs it on every PR).
+- `pnpm images <slug> <file…>`: convert images to WebP in `public/work/<slug>/` and print an
+  `images:` stub. Write real alt text for each one.
+- `pnpm tokens`: regenerate `app/tokens.css` from Figma variables.
+
+Work on a branch from `main` and open a PR; never merge it yourself.
+
 ## Design sync
 
 The site's design lives in Figma, and Figma is the source of truth for the UI. Background,
