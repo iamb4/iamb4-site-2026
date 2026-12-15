@@ -18,7 +18,7 @@ Code: `components/sections/HeadlineCopy.tsx`, used through `components/sections/
 | text property `copy` | `text`, or rich `blocks` through `ContentBlocks` |
 | heading style `Heading/Section` | `text-heading-section` |
 | copy style `Body/Copy`, `color/muted-foreground` | `text-body-copy text-muted-foreground` |
-| gap 28 (`spacing/7`) | `mb-7` on the heading |
+| gap 20 (`spacing/5`) | `mb-5` on the heading |
 | — | `as` (`h1`–`h6`): code only, for document outline |
 | `padding-top` 64 (`spacing/16`) on sections after Welcome | `not-first:mt-16` on `ContentSection` |
 
