@@ -6,7 +6,7 @@ export const workCopy: ContentBlock[] = [
     content: [
       {
         type: "text",
-        text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla id sollicitudin nisl. Nullam quam ante, rhoncus eget malesuada in, facilisis eget urna. Duis vel sollicitudin urna. In non neque in sem maximus scelerisque. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla id sollicitudin nisl.",
+        text: "Product platforms, design systems and websites for in-house teams, startups and my own clients, plus brand and design work from earlier in my career. Use the timeline and categories to explore.",
       },
     ],
   },

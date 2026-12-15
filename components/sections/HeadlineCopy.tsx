@@ -17,7 +17,7 @@ export function HeadlineAndCopy({
 
   return (
     <div className="mb-11">
-      <Tag className="mb-7 text-heading-section text-foreground">{title}</Tag>
+      <Tag className="mb-5 text-heading-section text-foreground">{title}</Tag>
       {text && <p className="text-body-copy text-muted-foreground">{text}</p>}
       {children}
     </div>

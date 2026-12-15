@@ -6,7 +6,7 @@ export const welcome: ContentBlock[] = [
     content: [
       {
         type: "text",
-        text: "This is the portfolio of Brian Forstat.",
+        text: "Hi, I'm Brian Forstat, a software engineer in San Francisco. Here you'll find my recent engineering work, along with design projects from earlier in my career.",
       },
     ],
   },
