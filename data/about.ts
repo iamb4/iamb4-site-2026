@@ -20,11 +20,11 @@ export const about: ContentBlock[] = [
     ],
   },
   {
-    type: "paragraph",
+    type: "h3",
     content: [
       {
         type: "text",
-        text: "Key Achievements & Expertise:",
+        text: "Key Achievements & Expertise",
       },
     ],
   },
