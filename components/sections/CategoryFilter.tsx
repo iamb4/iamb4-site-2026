@@ -40,7 +40,7 @@ export function CategoryFilter({
             key={category}
             value={category}
             aria-label={WORK_CATEGORY_LABELS[category]}
-            className="gap-2 rounded-full"
+            className="gap-2 rounded-full border-foreground/20 text-muted-foreground data-[state=on]:border-primary data-[state=on]:bg-primary data-[state=on]:text-primary-foreground data-[state=on]:hover:bg-primary/90 data-[state=on]:hover:text-primary-foreground"
           >
             <Icon className="size-4" />
             {WORK_CATEGORY_LABELS[category]}
