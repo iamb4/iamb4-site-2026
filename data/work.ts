@@ -6,7 +6,7 @@ export const workCopy: ContentBlock[] = [
     content: [
       {
         type: "text",
-        text: "These projects range from in-house work at Twitter to startups and my own clients: product platforms, design systems and websites, plus brand and design work from earlier in my career. Recent work comes first. Drag the timeline back or pick a category to explore more.",
+        text: "Product platforms, design systems and websites for in-house teams, startups and my own clients, plus brand and design work from earlier in my career. Use the timeline and categories to explore.",
       },
     ],
   },
