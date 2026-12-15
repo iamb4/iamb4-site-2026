@@ -20,7 +20,7 @@ export function ContentSection({
   children,
 }: ContentSectionProps) {
   return (
-    <section id={id} className="scroll-mt-6">
+    <section id={id} className="scroll-mt-6 not-first:mt-8">
       <HeadlineAndCopy title={title} as={as}>
         <div>
           <ContentBlocks blocks={blocks} />
