@@ -1,6 +1,6 @@
 {
   "fileKey": "FfniG3sIMLyGUlQ6LCmUSc",
-  "updated": "2026-12-08",
+  "updated": "2026-12-15",
   "checkpoint": "Versions saved manually by the user before design-sync setup and before Phase 3 Figma bindings",
   "pages": {
     "Final": "0:1",
@@ -68,7 +68,8 @@
     "phase5-components",
     "phase6-route-/",
     "year-slider-order-and-tooltip-applied",
-    "no-results-state"
+    "no-results-state",
+    "pr64-toggle-slider-about-applied"
   ],
   "next": "Nothing pending in Figma",
   "componentsPage": {
@@ -100,7 +101,8 @@
     "Project page — Editorial, 1 image": "523:436",
     "Project page — Editorial, 2 images": "523:491",
     "More work — no other matches": "525:425",
-    "Home cards — Editorial (replaces Work card in the home work list)": "481:338"
+    "Home cards — Editorial (replaces Work card in the home work list)": "481:338",
+    "Home about section (frame, not an instance)": "562:312"
   },
   "proposedFromCode": {},
   "wipPage": {

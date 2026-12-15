@@ -20,6 +20,12 @@ Code: `components/sections/HeadlineCopy.tsx`, used through `components/sections/
 | copy style `Body/Copy`, `color/muted-foreground` | `text-body-copy text-muted-foreground` |
 | gap 28 (`spacing/7`) | `mb-7` on the heading |
 | — | `as` (`h1`–`h6`): code only, for document outline |
+| `padding-top` 64 (`spacing/16`) on sections after Welcome | `not-first:mt-16` on `ContentSection` |
+
+On `Home` the about section is a plain `about` frame (`562:312`), not an instance: its copy has
+a sub-headline (`Card/Title`, an `h3` in code) and three paragraphs, which the component's single
+copy field can't hold. Content headings in `ContentBlocks` use `Card/Title`; paragraphs are 24px
+apart (`mb-6`, no `spacing/6` variable yet).
 
 ### `Home cards — Editorial` (`481:338`, frame on Final) → `ProjectCard`
 
@@ -68,6 +74,8 @@ Code: `components/sections/YearRangeSlider.tsx` (shadcn `Slider`). Years run old
 | — | `min`, `max`, `onValueChange`: behavior, code only |
 | `Tooltip` (`469:234`) on a thumb, shown in `Work list states` → `Thumb hover` | `thumbLabel` on `Slider`: the thumb's year on hover or keyboard focus |
 
+`Track` is `color/foreground` at 20% layer opacity (`bg-foreground/20` in `components/ui/slider.tsx`); `Range` and thumbs are `color/primary`.
+
 Replaces `Timeline`, now deleted.
 
 ### `Tooltip` (`469:234`) → shadcn `Tooltip`
@@ -84,6 +92,11 @@ Code: `components/sections/CategoryFilter.tsx` (shadcn `ToggleGroup` / `ToggleGr
 | `Category toggle` `Label` | `categoryLabels[category]` |
 | `Category toggle` `Icon` | `categoryIcons[category]` |
 | `Category filter` (four toggles) | `categories={ALL_WORK_CATEGORIES}` |
+| `State=On`: fill and border `color/primary`, label and icon `color/primary-foreground` | `data-[state=on]:bg-primary …` |
+| `State=Off`: no fill, border `color/foreground` at 20%, label and icon `color/muted-foreground` | `border-foreground/20 text-muted-foreground` |
+
+Swapping the `Icon` keeps the icon component's own `color/foreground` stroke, so a toggle whose
+icon was swapped needs its icon strokes overridden to the state's color (done on Final).
 
 ### `Footer` (`441:128`) → `Footer`
 

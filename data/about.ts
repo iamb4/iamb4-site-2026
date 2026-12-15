@@ -1,52 +1,27 @@
 import type { ContentBlock } from "@/types/content";
 
+const paragraph = (text: string): ContentBlock => ({
+  type: "paragraph",
+  content: [{ type: "text", text }],
+});
+
 export const about: ContentBlock[] = [
   {
-    type: "h1",
+    type: "h3",
     content: [
       {
         type: "text",
-        text: "Senior Frontend Engineer | Building Scalable Web Applications & Beautiful UI",
+        text: "Senior Frontend Engineer | Modern Product Engineering with Agentic Workflows",
       },
     ],
   },
-  {
-    type: "paragraph",
-    content: [
-      {
-        type: "text",
-        text: "Experienced frontend engineer with over a decade in the industry, specializing in web applications, component libraries, and design systems. My recent technical focus is on React/TypeScript applications and UI development. I excel at fostering productive, collaborative team environments. In the years ahead, I aim to deepen my expertise in software engineering, particularly in application and system design, while leveraging AI to enhance productivity, reliability, and consistency in workflows.",
-      },
-    ],
-  },
-  {
-    type: "paragraph",
-    content: [
-      {
-        type: "text",
-        text: "Key Achievements & Expertise:",
-      },
-    ],
-  },
-  {
-    type: "ul",
-    content: [
-      {
-        type: "li",
-        text: "Design Systems & Component Libraries – Contributed to building a design system and component library used by over 100 million users monthly, localized in 40+ languages, enabling stakeholders worldwide to create and manage content efficiently.",
-      },
-      {
-        type: "li",
-        text: "Technology Adoption & Leadership – Led the adoption of modern frontend libraries across my team, driving efficiency and maintainability.",
-      },
-      {
-        type: "li",
-        text: "Diverse Work Experience – Worked in both small startups and large engineering organizations, adapting to various workflows and development environments.",
-      },
-      {
-        type: "li",
-        text: "Brand & Product Development – As a co-founder, played a key role in brand execution, product development, and management, guiding the brand’s evolution from 0 to 1.",
-      },
-    ],
-  },
+  paragraph(
+    "I'm a frontend-leaning software engineer in San Francisco, building full-stack products, prototypes, and scalable systems. I have more than ten years of experience working where design meets engineering, including helping build a design system from the ground up that served over 100 million people monthly. I've worked in-house and as a contractor for large companies, as well as on my own, building brands from zero to one.",
+  ),
+  paragraph(
+    "Agentic engineering is now central to my day-to-day. It lets me move much faster, and shifts my focus from writing every line to making architectural and product decisions, while holding a high bar for quality.",
+  ),
+  paragraph(
+    "Most recently, I've been building a greenfield Next.js and TypeScript platform for a healthcare billing company. Colleagues know me for simplifying complex problems and communicating clearly, and many I've worked with have become long-term collaborators. On the side, I'm always working on something new.",
+  ),
 ];

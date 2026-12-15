@@ -4,11 +4,12 @@ const components: Components = {
   p: ({ children }) => (
     <p className="text-card-description text-muted-foreground">{children}</p>
   ),
+  // The body sits under the "Overview" h2, so ## renders as h3 and ### as h4.
   h2: ({ children }) => (
-    <h2 className="mt-4 text-card-title text-foreground">{children}</h2>
+    <h3 className="mt-4 text-card-title text-foreground">{children}</h3>
   ),
   h3: ({ children }) => (
-    <h3 className="mt-4 text-label text-foreground">{children}</h3>
+    <h4 className="mt-4 text-label text-foreground">{children}</h4>
   ),
   ul: ({ children }) => (
     <ul className="list-disc space-y-1 pl-5 text-card-description text-muted-foreground">
