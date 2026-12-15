@@ -6,6 +6,15 @@ const paragraph = (text: string): ContentBlock => ({
 });
 
 export const about: ContentBlock[] = [
+  {
+    type: "h3",
+    content: [
+      {
+        type: "text",
+        text: "Senior Frontend Engineer | Modern Product Engineering with Agentic Workflows",
+      },
+    ],
+  },
   paragraph(
     "I'm a frontend-leaning software engineer in San Francisco, building full-stack products, prototypes, and scalable systems. I have more than ten years of experience working where design meets engineering, including helping build a design system from the ground up that served over 100 million people monthly. I've worked in-house and as a contractor for large companies, as well as on my own, building brands from zero to one.",
   ),
