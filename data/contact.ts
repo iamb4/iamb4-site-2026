@@ -6,7 +6,7 @@ export const contact: ContentBlock[] = [
     content: [
       {
         type: "text",
-        text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla id sollicitudin nisl. Nullam quam ante, rhoncus eget malesuada in, facilisis eget urna. Duis vel sollicitudin urna. In non neque in sem maximus scelerisque. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla id sollicitudin nisl.",
+        text: "Thanks for stopping by! I'm open to new roles, contract work and collaborations, and always happy to talk shop. Send me a note below and I'll get back to you soon.",
       },
     ],
   },
