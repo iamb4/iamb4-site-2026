@@ -29,6 +29,9 @@ images:
     alt: >-
       Mentor profile with ranking badges, a mentor page summary and the
       workshops they host
+  - src: /work/talentsky/top-mentors-modal.webp
+    alt: >-
+      Top 20 Mentors leaderboard open in a modal over a dimmed profile page
   - src: /work/talentsky/top-mentors.webp
     alt: >-
       Top 20 Mentors leaderboard ranking members by posts, followers and points
