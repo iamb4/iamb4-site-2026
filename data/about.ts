@@ -2,7 +2,7 @@ import type { ContentBlock } from "@/types/content";
 
 export const about: ContentBlock[] = [
   {
-    type: "h1",
+    type: "h3",
     content: [
       {
         type: "text",

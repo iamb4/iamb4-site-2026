@@ -26,10 +26,7 @@ export function ContentBlocks({ blocks }: { blocks: ContentBlock[] }) {
       );
     const HTag = block.type as "h1" | "h2" | "h3" | "h4" | "h5" | "h6";
     return (
-      <HTag
-        key={i}
-        className="mb-6 text-4xl font-bold tracking-tight text-foreground"
-      >
+      <HTag key={i} className="mb-6 text-body-copy text-foreground">
         {blockText}
       </HTag>
     );
