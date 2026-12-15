@@ -1,6 +1,6 @@
 {
   "fileKey": "FfniG3sIMLyGUlQ6LCmUSc",
-  "updated": "2026-12-08",
+  "updated": "2026-12-15",
   "checkpoint": "Versions saved manually by the user before design-sync setup and before Phase 3 Figma bindings",
   "pages": {
     "Final": "0:1",
@@ -70,7 +70,7 @@
     "year-slider-order-and-tooltip-applied",
     "no-results-state"
   ],
-  "next": "Nothing pending in Figma",
+  "next": "Review the PR #64 proposals on Proposed from code",
   "componentsPage": {
     "FPO image (image slot; real images are instance fills)": "479:231",
     "headline-text-block": "157:53",
@@ -102,7 +102,11 @@
     "More work — no other matches": "525:425",
     "Home cards — Editorial (replaces Work card in the home work list)": "481:338"
   },
-  "proposedFromCode": {},
+  "proposedFromCode": {
+    "Proposed: Category toggle states (PR #64)": "558:255",
+    "Proposed: Home about copy and section spacing (PR #64)": "558:300",
+    "Proposed: Year range slider track (PR #64)": "558:287"
+  },
   "wipPage": {
     "Frame 1 (old prototype placeholder)": "112:3",
     "Archive — project page directions (Mosaic, Index, Clarity copies, old Home)": "536:437"
