@@ -1,30 +1,29 @@
-// Captures pages for a pull request and publishes them to the `pr-screenshots`
-// branch, so the PR can show them inline. Run with
+// Captures pages for a pull request and publishes them to the iamb4/pr-screenshots
+// repo, so the PR can show them inline. Run with
 // `pnpm screenshots <pr> <label> <base-url> <path…> [--full]`.
 //
 //   pnpm screenshots 67 before https://iamb4.vercel.app / /work/talentsky
 //   pnpm screenshots 67 after http://localhost:3300 / /work/talentsky
 //
 // Each path is captured at phone (390px) and desktop (1440px) widths: the first
-// screen by default, the whole page with --full. Images go to pr-<n>/ on the
-// `pr-screenshots` branch (images only, never merged), committed and pushed
-// through a temporary git worktree, so the current checkout is untouched.
+// screen by default, the whole page with --full. Images go to pr-<n>/ in a
+// separate repo (not this one, so pushes don't start Vercel deploys or "Compare &
+// pull request" prompts), through a temporary shallow clone.
 // Prints Markdown with the image links, ready for the PR body or a comment.
 import { execFileSync } from "node:child_process";
 import { existsSync, mkdirSync, mkdtempSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
-import { dirname, join } from "node:path";
-import { fileURLToPath } from "node:url";
+import { join } from "node:path";
 import { chromium } from "@playwright/test";
 
-const BRANCH = "pr-screenshots";
-const REPO = "iamb4/iamb4-site-2026";
+// Images live in their own public repo; pushed over SSH like this one.
+const REPO = "iamb4/pr-screenshots";
+const BRANCH = "main";
 const WIDTHS = [
   { name: "phone", width: 390, height: 844 },
   { name: "desktop", width: 1440, height: 900 },
 ];
 
-const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const args = process.argv.slice(2);
 const full = args.includes("--full");
 const [pr, label, base, ...paths] = args.filter((a) => a !== "--full");
@@ -44,17 +43,19 @@ const slug = (path) =>
     ? "home"
     : path.replace(/^\/|\/$/g, "").replace(/[^a-z0-9]+/gi, "-");
 
-// Check out the screenshots branch in a temporary worktree.
+// Shallow-clone the screenshots repo into a temporary folder.
 const work = mkdtempSync(join(tmpdir(), "pr-screenshots-"));
-const remoteHasBranch =
-  git(root, "ls-remote", "--heads", "origin", BRANCH) !== "";
-if (remoteHasBranch) {
-  git(root, "fetch", "-q", "origin", BRANCH);
-  git(root, "worktree", "add", "-q", "--detach", work, `origin/${BRANCH}`);
-} else {
-  git(root, "worktree", "add", "-q", "--detach", work);
-  git(work, "switch", "-q", "--orphan", BRANCH);
-}
+git(
+  tmpdir(),
+  "clone",
+  "-q",
+  "--depth",
+  "1",
+  "--branch",
+  BRANCH,
+  `git@github.com:${REPO}.git`,
+  work,
+);
 
 try {
   const dir = join(work, `pr-${pr}`);
@@ -90,7 +91,7 @@ try {
   const staged = git(work, "diff", "--cached", "--name-only");
   if (staged) {
     git(work, "commit", "-q", "-m", `Screenshots for PR #${pr} (${label}).`);
-    git(work, "push", "-q", "origin", `HEAD:refs/heads/${BRANCH}`);
+    git(work, "push", "-q", "origin", BRANCH);
   }
 
   const url = (file) =>
@@ -129,8 +130,5 @@ try {
   }
   console.log(lines.join("\n"));
 } finally {
-  git(root, "worktree", "remove", "--force", work);
-  if (existsSync(work)) rmSync(work, { recursive: true, force: true });
-  // The first run creates the branch locally; it only needs to exist on GitHub.
-  if (!remoteHasBranch) git(root, "branch", "-D", "-q", BRANCH);
+  rmSync(work, { recursive: true, force: true });
 }

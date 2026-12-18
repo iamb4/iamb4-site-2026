@@ -27,7 +27,7 @@ pnpm dev                     # http://localhost:3000
 | `pnpm test:e2e` | Playwright against a production build on port 3100 |
 | `pnpm build` | Production build |
 | `pnpm images <slug> <file…>` | Convert images to WebP in `public/work/<slug>/` and print an `images:` stub |
-| `pnpm screenshots <pr> <label> <base-url> <path…>` | Capture pages at phone and desktop widths for a PR, publish them to the `pr-screenshots` branch and print Markdown |
+| `pnpm screenshots <pr> <label> <base-url> <path…>` | Capture pages at phone and desktop widths for a PR, publish them to the [pr-screenshots](https://github.com/iamb4/pr-screenshots) repo and print Markdown |
 | `pnpm tokens` | Regenerate `app/tokens.css` from the Figma variable export |
 
 CI (`.github/workflows/ci.yml`) runs lint, typecheck, unit tests, build and e2e on every PR.
