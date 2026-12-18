@@ -32,7 +32,7 @@ export function ProjectCard({ project, number, href }: ProjectCardProps) {
       />
       <div
         className={cn(
-          "relative flex flex-col gap-3 bg-primary p-11 text-primary-foreground md:absolute md:top-1/2 md:w-110 md:-translate-y-1/2",
+          "relative flex flex-col gap-3 bg-primary p-6 text-primary-foreground md:absolute md:p-11 md:top-1/2 md:w-110 md:-translate-y-1/2",
           flip ? "md:right-0" : "md:left-0",
         )}
       >
