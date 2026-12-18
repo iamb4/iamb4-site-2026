@@ -9,6 +9,8 @@
 - `pnpm images <slug> <file…>`: convert images to WebP in `public/work/<slug>/` and print an
   `images:` stub. Write real alt text for each one.
 - `pnpm tokens`: regenerate `app/tokens.css` from Figma variables.
+- `pnpm screenshots <pr> <before|after> <base-url> <path…> [--full]`: capture pages at 390px and
+  1440px, push them to the `pr-screenshots` branch and print Markdown for the PR (see `/open-pr`).
 
 Work on a branch from `main` and open a PR; never merge it yourself.
 
