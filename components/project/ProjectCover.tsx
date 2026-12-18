@@ -18,7 +18,7 @@ export function ProjectCover({
         sizes="(min-width: 1232px) 1016px, 100vw"
         preload
       />
-      <div className="relative -mt-25.5 flex w-full max-w-140 flex-col gap-3 bg-primary p-11 text-primary-foreground">
+      <div className="relative flex w-full max-w-140 flex-col gap-3 bg-primary p-6 text-primary-foreground md:-mt-25.5 md:p-11">
         <p className="text-caption">
           {String(number).padStart(2, "0")} · {formatYears(project.years)}
         </p>

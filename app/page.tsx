@@ -21,10 +21,16 @@ export default function Home() {
   const firstCards = filterWork(items, range, categories).slice(0, 3);
 
   return (
-    <div className="flex min-h-screen gap-16 py-22">
-      <aside className="sticky top-6 w-30 shrink-0 self-start">
-        {/* left column */}
-        <Image src="/b4-logo.svg" alt="logo image" width={120} height={120} />
+    <div className="flex min-h-screen flex-col gap-8 py-8 md:flex-row md:gap-16 md:py-22">
+      <aside className="w-16 shrink-0 self-start md:sticky md:top-6 md:w-30">
+        {/* left column; above the content on small screens */}
+        <Image
+          src="/b4-logo.svg"
+          alt="logo image"
+          width={120}
+          height={120}
+          className="size-16 md:size-30"
+        />
       </aside>
       <section className="min-w-0 flex-1">
         {/* right column */}

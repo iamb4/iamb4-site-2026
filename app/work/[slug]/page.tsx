@@ -51,13 +51,13 @@ export default async function ProjectPage({ params }: Props) {
   const fallback = pickMoreWork(summaries, slug, defaults);
 
   return (
-    <div className="flex min-h-screen gap-16 py-22">
+    <div className="flex min-h-screen gap-16 py-8 md:py-22">
       <aside className="sticky top-6 hidden w-30 shrink-0 self-start md:block">
         <Link href="/" aria-label="Home">
           <Image src="/b4-logo.svg" alt="" width={120} height={120} />
         </Link>
       </aside>
-      <article className="flex min-w-0 flex-1 flex-col gap-22">
+      <article className="flex min-w-0 flex-1 flex-col gap-11 md:gap-22">
         <Suspense fallback={<BackLinkView href="/#work" />}>
           <BackLink bounds={bounds} />
         </Suspense>
