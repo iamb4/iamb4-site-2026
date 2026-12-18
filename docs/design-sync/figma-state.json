@@ -37,6 +37,7 @@
     "spacing/1": "VariableID:527:432",
     "spacing/2": "VariableID:440:50",
     "spacing/3": "VariableID:440:51",
+    "spacing/4": "VariableID:578:295",
     "spacing/5": "VariableID:565:290",
     "spacing/7": "VariableID:439:73",
     "spacing/8": "VariableID:440:52",
@@ -76,7 +77,7 @@
     "pr65-copy-and-heading-gap-applied",
     "tokens-spacing-5-6-slider-track-and-home-cards-current"
   ],
-  "next": "Review the mobile proposals on Proposed from code (open questions in the note frame)",
+  "next": "Review the mobile proposals on Proposed from code, then move them to Final",
   "componentsPage": {
     "FPO image (image slot; real images are instance fills)": "479:231",
     "headline-text-block": "157:53",

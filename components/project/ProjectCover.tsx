@@ -22,7 +22,9 @@ export function ProjectCover({
         <p className="text-caption">
           {String(number).padStart(2, "0")} · {formatYears(project.years)}
         </p>
-        <h1 className="text-display-large">{project.project}</h1>
+        <h1 className="text-display-medium md:text-display-large">
+          {project.project}
+        </h1>
         {project.role.length > 0 && (
           <p className="text-card-tagline">{project.role.join(", ")}</p>
         )}

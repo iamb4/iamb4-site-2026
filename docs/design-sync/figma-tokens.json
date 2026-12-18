@@ -211,6 +211,12 @@
           "values": { "Value": 12 }
         },
         {
+          "name": "spacing/4",
+          "type": "FLOAT",
+          "web": "calc(var(--spacing) * 4)",
+          "values": { "Value": 16 }
+        },
+        {
           "name": "spacing/5",
           "type": "FLOAT",
           "web": "calc(var(--spacing) * 5)",
