@@ -76,7 +76,7 @@
     "pr65-copy-and-heading-gap-applied",
     "tokens-spacing-5-6-slider-track-and-home-cards-current"
   ],
-  "next": "Nothing pending in Figma",
+  "next": "Review the mobile proposals on Proposed from code (open questions in the note frame)",
   "componentsPage": {
     "FPO image (image slot; real images are instance fills)": "479:231",
     "headline-text-block": "157:53",
@@ -109,7 +109,11 @@
     "Home cards — Editorial (replaces Work card in the home work list)": "481:338",
     "Home about section (frame, not an instance)": "562:312"
   },
-  "proposedFromCode": {},
+  "proposedFromCode": {
+    "Proposed: Home — mobile 390 (PR #67)": "575:253",
+    "Proposed: Project page — mobile 390 (PR #67)": "575:361",
+    "Note: mobile layouts (PR #67)": "576:343"
+  },
   "wipPage": {
     "Frame 1 (old prototype placeholder)": "112:3",
     "Archive — project page directions (Mosaic, Index, Clarity copies, old Home)": "536:437"
