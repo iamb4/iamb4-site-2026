@@ -35,6 +35,7 @@ so new values can't silently go missing.
 | `color/input` | `--input` | `#ebe6e7` | `rgb(255 255 255 / 15%)` | design / code |
 | `color/ring` | `--ring` | `#99a1af` | `#6a7282` | code (no design source) |
 | `color/card-muted` | `--card-muted` | `#f8f8f8` | `#0a101d` | design (home work cards) |
+| `color/slider-track` | `--slider-track` | `rgb(0 0 0 / 20%)` | `rgb(249 250 251 / 20%)` | code (year slider track; foreground at 20%) |
 
 ### shadcn variables with no Figma source
 
@@ -63,6 +64,8 @@ These map onto Tailwind's built-in scale, so they generate no CSS.
 | --- | --- | --- |
 | `spacing/2` | `*-2` | 8 |
 | `spacing/3` | `*-3` | 12 |
+| `spacing/5` | `*-5` | 20 |
+| `spacing/6` | `*-6` | 24 |
 | `spacing/7` | `*-7` | 28 |
 | `spacing/8` | `*-8` | 32 |
 | `spacing/9` | `*-9` | 36 |

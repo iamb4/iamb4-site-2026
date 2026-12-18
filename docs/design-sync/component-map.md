@@ -25,7 +25,7 @@ Code: `components/sections/HeadlineCopy.tsx`, used through `components/sections/
 On `Home` the about section is a plain `about` frame (`562:312`), not an instance: its copy has
 a sub-headline (`Card/Title`, an `h3` in code) and three paragraphs, which the component's single
 copy field can't hold. Content headings in `ContentBlocks` use `Card/Title`; paragraphs are 24px
-apart (`mb-6`, no `spacing/6` variable yet).
+apart (`mb-6`, `spacing/6`).
 
 ### `Home cards — Editorial` (`481:338`, frame on Final) → `ProjectCard`
 
@@ -74,7 +74,7 @@ Code: `components/sections/YearRangeSlider.tsx` (shadcn `Slider`). Years run old
 | — | `min`, `max`, `onValueChange`: behavior, code only |
 | `Tooltip` (`469:234`) on a thumb, shown in `Work list states` → `Thumb hover` | `thumbLabel` on `Slider`: the thumb's year on hover or keyboard focus |
 
-`Track` is `color/foreground` at 20% layer opacity (`bg-foreground/20` in `components/ui/slider.tsx`); `Range` and thumbs are `color/primary`.
+`Track` is `color/slider-track` (`bg-slider-track` in `components/ui/slider.tsx`); `Range` and thumbs are `color/primary`.
 
 Replaces `Timeline`, now deleted.
 

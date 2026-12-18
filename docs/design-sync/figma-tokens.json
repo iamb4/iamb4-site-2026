@@ -1,6 +1,6 @@
 {
   "$comment": "Exported from Figma file FfniG3sIMLyGUlQ6LCmUSc (local variables and text styles). Re-export from Figma when variables change, then run `pnpm tokens`.",
-  "exported": "2026-12-09",
+  "exported": "2026-12-18",
   "collections": [
     {
       "name": "Color",
@@ -176,6 +176,15 @@
             "Light": { "r": 0.9725, "g": 0.9725, "b": 0.9725, "a": 1 },
             "Dark": { "r": 0.0392, "g": 0.0627, "b": 0.1137, "a": 1 }
           }
+        },
+        {
+          "name": "color/slider-track",
+          "type": "COLOR",
+          "web": "var(--slider-track)",
+          "values": {
+            "Light": { "r": 0, "g": 0, "b": 0, "a": 0.2 },
+            "Dark": { "r": 0.9764, "g": 0.981, "b": 0.9856, "a": 0.2 }
+          }
         }
       ]
     },
@@ -200,6 +209,18 @@
           "type": "FLOAT",
           "web": "calc(var(--spacing) * 3)",
           "values": { "Value": 12 }
+        },
+        {
+          "name": "spacing/5",
+          "type": "FLOAT",
+          "web": "calc(var(--spacing) * 5)",
+          "values": { "Value": 20 }
+        },
+        {
+          "name": "spacing/6",
+          "type": "FLOAT",
+          "web": "calc(var(--spacing) * 6)",
+          "values": { "Value": 24 }
         },
         {
           "name": "spacing/7",

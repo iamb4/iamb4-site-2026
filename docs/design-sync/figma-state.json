@@ -1,6 +1,6 @@
 {
   "fileKey": "FfniG3sIMLyGUlQ6LCmUSc",
-  "updated": "2026-12-15",
+  "updated": "2026-12-18",
   "checkpoint": "Versions saved manually by the user before design-sync setup and before Phase 3 Figma bindings",
   "pages": {
     "Final": "0:1",
@@ -43,7 +43,9 @@
     "spacing/9": "VariableID:439:74",
     "spacing/11": "VariableID:439:75",
     "spacing/16": "VariableID:439:76",
-    "spacing/22": "VariableID:439:77"
+    "spacing/22": "VariableID:439:77",
+    "spacing/6": "VariableID:568:258",
+    "color/slider-track": "VariableID:568:259"
   },
   "textStyles": {
     "Heading/Section": "S:33e736ea1597518846a0fa9b9de38062bfac41ee,",

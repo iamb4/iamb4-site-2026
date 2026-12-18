@@ -24,6 +24,7 @@
   --input: #ebe6e7;
   --ring: #99a1af;
   --card-muted: #f8f8f8;
+  --slider-track: rgb(0 0 0 / 20%);
 }
 
 .dark {
@@ -46,6 +47,7 @@
   --input: rgb(255 255 255 / 15%);
   --ring: #6a7282;
   --card-muted: #0a101d;
+  --slider-track: rgb(249 250 251 / 20%);
 }
 
 @theme {
