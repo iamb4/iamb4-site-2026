@@ -30,6 +30,6 @@ Agents open PRs; the user merges. Never run `gh pr merge` or push to `main`.
    - after: run the branch (`pnpm build && pnpm start -p 3300`), then
      `pnpm screenshots <pr> after http://localhost:3300 <path…>`.
    Add `--full` when the change is below the first screen. The script pushes the images to the
-   `pr-screenshots` branch (images only, never merged) and prints Markdown; put it under
+   [iamb4/pr-screenshots](https://github.com/iamb4/pr-screenshots) repo (images only) and prints Markdown; put it under
    **Screenshots** in the PR body (`gh pr edit <pr> --body-file`).
 8. **Report** the PR link and anything left uncommitted.
