@@ -64,6 +64,7 @@ These map onto Tailwind's built-in scale, so they generate no CSS.
 | --- | --- | --- |
 | `spacing/2` | `*-2` | 8 |
 | `spacing/3` | `*-3` | 12 |
+| `spacing/4` | `*-4` | 16 |
 | `spacing/5` | `*-5` | 20 |
 | `spacing/6` | `*-6` | 24 |
 | `spacing/7` | `*-7` | 28 |

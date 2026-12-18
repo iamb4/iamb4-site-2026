@@ -74,7 +74,7 @@ Code: `components/sections/YearRangeSlider.tsx` (shadcn `Slider`). Years run old
 | — | `min`, `max`, `onValueChange`: behavior, code only |
 | `Tooltip` (`469:234`) on a thumb, shown in `Work list states` → `Thumb hover` | `thumbLabel` on `Slider`: the thumb's year on hover or keyboard focus |
 
-`Track` is `color/slider-track` (`bg-slider-track` in `components/ui/slider.tsx`); `Range` and thumbs are `color/primary`.
+`Track` is `color/slider-track` (`bg-slider-track` in `components/ui/slider.tsx`); `Range` and thumbs are `color/primary`. `Range` and both thumbs sit in a `Selection` frame (Scale constraint) with the thumbs pinned to its ends, so instances resize to any width.
 
 Replaces `Timeline`, now deleted.
 
