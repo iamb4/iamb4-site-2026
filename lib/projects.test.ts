@@ -66,7 +66,8 @@ describe("getProjects", () => {
     expect(list.every((p) => p.date !== null)).toBe(true);
     const dates = list.map((p) => p.date as string);
     expect(dates).toEqual([...dates].sort().reverse());
-    expect(list.length).toBeLessThan(projects.length);
+    const dated = projects.filter((p) => p.date !== null);
+    expect(list).toHaveLength(dated.length);
   });
 
   it("finds a published project by slug, but not a draft", () => {

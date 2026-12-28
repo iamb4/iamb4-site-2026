@@ -39,7 +39,7 @@ export type ProjectFrontMatter = {
   project: string;
   /** Job titles on the project, shown as the tagline, e.g. "Creative Director". */
   role: string[];
-  /** Kinds of work. Drives the category filter. */
+  /** Kinds of work. Not shown on the site at the moment. */
   categories: WorkItemCategory[];
   client: string;
   /**

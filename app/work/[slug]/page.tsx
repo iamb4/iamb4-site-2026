@@ -2,13 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { Suspense } from "react";
 import { ImageSequence } from "@/components/project/ImageSequence";
-import {
-  BackLink,
-  BackLinkView,
-  MoreWork,
-} from "@/components/project/MoreWork";
 import { MoreWorkGrid } from "@/components/project/MoreWorkGrid";
 import { ProjectCover } from "@/components/project/ProjectCover";
 import {
@@ -16,8 +10,7 @@ import {
   ProjectOverview,
 } from "@/components/project/ProjectOverview";
 import { getProject, getProjects, toSummary } from "@/lib/projects";
-import { getYearBounds } from "@/lib/work";
-import { defaultFilters, pickMoreWork } from "@/lib/work-filters";
+import { pickMoreWork } from "@/lib/work";
 
 // Figma: "Project page — Editorial" (and its 1- and 2-image versions) on Final.
 
@@ -44,11 +37,7 @@ export default async function ProjectPage({ params }: Props) {
   const project = getProject(slug);
   if (!project) notFound();
 
-  const summaries = projects.map(toSummary);
-  const bounds = getYearBounds(projects);
-  // Shown until the browser has read the filters from the URL.
-  const defaults = defaultFilters(bounds);
-  const fallback = pickMoreWork(summaries, slug, defaults);
+  const moreWork = pickMoreWork(projects.map(toSummary), slug);
 
   return (
     <div className="flex min-h-screen gap-16 py-8 md:py-22">
@@ -58,25 +47,17 @@ export default async function ProjectPage({ params }: Props) {
         </Link>
       </aside>
       <article className="flex min-w-0 flex-1 flex-col gap-11 md:gap-22">
-        <Suspense fallback={<BackLinkView href="/#work" />}>
-          <BackLink bounds={bounds} />
-        </Suspense>
+        <Link
+          href="/#work"
+          className="self-start text-label text-muted-foreground"
+        >
+          ← All work
+        </Link>
         <ProjectCover project={project} number={index + 1} />
         <ProjectOverview project={project} />
         <ProjectDetails project={project} />
         <ImageSequence images={project.images} />
-        <Suspense
-          fallback={
-            <MoreWorkGrid
-              {...fallback}
-              filters={defaults}
-              query=""
-              bounds={bounds}
-            />
-          }
-        >
-          <MoreWork projects={summaries} current={slug} bounds={bounds} />
-        </Suspense>
+        <MoreWorkGrid items={moreWork} />
       </article>
     </div>
   );

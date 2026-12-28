@@ -1,10 +1,3 @@
-import type { WorkItemCategory } from "@/data/work";
-
-/** Anything the work filters can sort through: a project or a summary of one. */
-export type Filterable = { years: number[]; categories: WorkItemCategory[] };
-
-export type YearRange = [start: number, end: number];
-
 /** Formats a project's years as "2021" or "2019–2023". Returns "" for no years. */
 export function formatYears(years: number[]): string {
   if (years.length === 0) return "";
@@ -14,34 +7,13 @@ export function formatYears(years: number[]): string {
   return first === last ? String(first) : `${first}–${last}`;
 }
 
-/** The earliest and latest year across all items. */
-export function getYearBounds(items: Filterable[]): YearRange {
-  const years = items.flatMap((item) => item.years);
-  return [Math.min(...years), Math.max(...years)];
-}
+/** How many projects the More work grid shows, before its All work tile. */
+export const MORE_WORK_LIMIT = 7;
 
-/** The most recent `span` years within the bounds, clamped to the earliest year. */
-export function getDefaultYearRange(
-  [min, max]: YearRange,
-  span: number,
-): YearRange {
-  return [Math.max(min, max - (span - 1)), max];
-}
-
-/**
- * Keeps items with at least one year inside the range (inclusive) and at least
- * one selected category. Selecting no categories shows every category.
- */
-export function filterWork<T extends Filterable>(
-  items: T[],
-  [start, end]: YearRange,
-  categories: WorkItemCategory[],
+/** The projects for a project page's More work grid: the newest, without the current one. */
+export function pickMoreWork<T extends { slug: string }>(
+  projects: T[],
+  current: string,
 ): T[] {
-  return items.filter((item) => {
-    const inRange = item.years.some((year) => year >= start && year <= end);
-    const inCategory =
-      categories.length === 0 ||
-      item.categories.some((category) => categories.includes(category));
-    return inRange && inCategory;
-  });
+  return projects.filter((p) => p.slug !== current).slice(0, MORE_WORK_LIMIT);
 }
