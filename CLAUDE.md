@@ -54,6 +54,7 @@ audit and decisions: `docs/design-sync/` (`audit.md`, `figma-state.json` for nod
 | `Work list states` (`448:278`) on Final | `/` work list | All-shown, no-results (`Work list empty`) and thumb-hover states. |
 | `Project page — Editorial` (`481:263`) on Final | `/work/[slug]` | Full page: cover, overview, details, image sequence (spread, pair, full width), More work grid. |
 | `Project page — Editorial, 1 image` (`523:436`), `…, 2 images` (`523:491`) on Final | `/work/[slug]` | Short pages: cover only; cover plus one full-width image. |
+| `Home — mobile` (`575:253`), `Project page — Editorial, mobile` (`575:361`) on Final | `/`, `/work/[slug]` | 390px layouts, below the `md` breakpoint (768px). |
 | `Home cards — Editorial` (`481:338`) on Final | `/` work list | Alternating cards (image right, then left) that replace `Work card`; each links to `/work/[slug]`. |
 | `More work — no other matches` (`525:425`) on Final | `/work/[slug]` More work | Fallback when no other project matches the home filters: newest work. |
 
