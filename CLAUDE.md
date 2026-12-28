@@ -109,7 +109,8 @@ Code Connect isn't available on the Pro plan. Property ↔ prop details live in
 
 Projects are Markdown files in `content/work/` (see `content/README.md`), read only through
 `lib/projects.ts`. Images live in `public/work/<slug>/`. A project without a `date` is a draft:
-no page, not listed. `lib/projects.test.ts` checks every file.
+no page, not listed. `lib/projects.test.ts` checks every file there. Projects left off the site
+are parked in `content/drafts/`, which nothing reads; move a file back to `content/work/` to use it.
 
 ### Figma read limits
 
