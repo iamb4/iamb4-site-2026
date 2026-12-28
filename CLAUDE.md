@@ -21,8 +21,9 @@ Shared in `.claude/` (personal overrides go in `.claude/settings.local.json`):
 - **Hooks:** files are formatted with Biome after each edit; when the tree has changes,
   `pnpm check` runs before the agent finishes, and failures go back to it.
 - **Skills:** `/add-project` (content), `/figma-implement` (Workflow A), `/figma-propose`
-  (Workflow B), `/open-pr` (branch, commit, PR, never merge), plus the Vercel React and
-  web design guideline skills linked from `.agents/skills/`.
+  (Workflow B), `/open-pr` (branch, commit, PR, never merge), plus third-party skills linked
+  from `.agents/skills/`: Vercel's React and web design guidelines, and the design refinement
+  set from `jakubkrehel/skills` (see **Refining the design**).
 - **Subagents** (`.claude/agents/`): `figma-scout` (finds nodes, saves reads), `verifier`
   (runs checks and e2e, reports only failures), `design-qa` (Figma vs running page),
   `content-editor` (one project, parallel in worktrees), `reviewer` (diff vs these rules).
@@ -122,6 +123,19 @@ Trigger: the user shares a frame link and says "implement this" or "sync this fr
 2. Implement with mapped components and tokens only. A missing component starts from shadcn (principle 7).
 3. Compare with the running app (`pnpm dev`, http://localhost:3000) and report remaining differences.
 4. List small fixes made in code (breakpoints, overflow, hover states) under **Needs Figma sync**.
+
+### Refining the design
+
+`/better-interface` reviews a page and ranks what to fix. The other `better-*` skills cover one area
+each (layout, typography, colors, ui, motion, writing, accessibility). `/variant` builds three
+versions of one component in the running page to choose from.
+
+- This file wins over those skills. Use the existing tokens, text styles and components, even where
+  a skill gives its own values. A finding that needs a new or changed token is a proposal for the
+  Figma variable, never a hard-coded value.
+- Show the findings and let the user choose before editing.
+- Remove the `/variant` picker and the versions not chosen before committing.
+- List every approved change under **Needs Figma sync**, then follow Workflow B.
 
 ### Workflow B: code → Figma
 
