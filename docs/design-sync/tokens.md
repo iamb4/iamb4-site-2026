@@ -30,10 +30,10 @@ so new values can't silently go missing.
 | `color/muted-foreground` | `--muted-foreground` | `rgb(0 0 0 / 80%)` | `#99a1af` | design (body copy) / code |
 | `color/accent` | `--accent` | `#f3f4f6` | `#1e2939` | code (no design source) |
 | `color/accent-foreground` | `--accent-foreground` | `#101828` | `#f9fafb` | code (no design source) |
-| `color/destructive` | `--destructive` | `#e7000b` | `#ff6467` | code (no design source) |
+| `color/destructive` | `--destructive` | `#c10007` | `#ff6467` | contrast fix (4.5:1 text) / code |
 | `color/border` | `--border` | `#ebe6e7` | `rgb(255 255 255 / 10%)` | design (button border) / code |
-| `color/input` | `--input` | `#ebe6e7` | `rgb(255 255 255 / 15%)` | design / code |
-| `color/ring` | `--ring` | `#99a1af` | `#6a7282` | code (no design source) |
+| `color/input` | `--input` | `#808896` | `rgb(255 255 255 / 35%)` | contrast fix (3:1 borders) |
+| `color/ring` | `--ring` | `#6a7282` | `#6a7282` | contrast fix (3:1 focus ring) / code |
 | `color/card-muted` | `--card-muted` | `#f8f8f8` | `#0a101d` | design (home work cards) |
 | `color/slider-track` | `--slider-track` | `rgb(0 0 0 / 20%)` | `rgb(249 250 251 / 20%)` | code (year slider track; foreground at 20%) |
 
