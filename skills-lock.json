@@ -1,11 +1,65 @@
 {
   "version": 1,
   "skills": {
+    "better-accessibility": {
+      "source": "jakubkrehel/skills",
+      "sourceType": "github",
+      "skillPath": "skills/better-accessibility/SKILL.md",
+      "computedHash": "e70abf4407277ce02f73527d9fb412cc6c07a9ed6b0d8c2f77003aaf616b108d"
+    },
+    "better-colors": {
+      "source": "jakubkrehel/skills",
+      "sourceType": "github",
+      "skillPath": "skills/better-colors/SKILL.md",
+      "computedHash": "09440b5b4faa3ea341b9ffcdc44aac537efb48d319a7eecc468c8bcb72750d51"
+    },
+    "better-interface": {
+      "source": "jakubkrehel/skills",
+      "sourceType": "github",
+      "skillPath": "skills/better-interface/SKILL.md",
+      "computedHash": "af3cc7a2046f3b196254e6cda14121d530a02699a964549cf4e52e4b06f03e8d"
+    },
+    "better-layout": {
+      "source": "jakubkrehel/skills",
+      "sourceType": "github",
+      "skillPath": "skills/better-layout/SKILL.md",
+      "computedHash": "bfbe4ff58414bd2814513d6095e531617231640ec49e22e8526a62cd11702125"
+    },
+    "better-motion": {
+      "source": "jakubkrehel/skills",
+      "sourceType": "github",
+      "skillPath": "skills/better-motion/SKILL.md",
+      "computedHash": "08a9025565a5000b23649c033fd57731bcbe2e3a4dcf6e130371fe6879af1c26"
+    },
+    "better-typography": {
+      "source": "jakubkrehel/skills",
+      "sourceType": "github",
+      "skillPath": "skills/better-typography/SKILL.md",
+      "computedHash": "d245004bf94480261cf676f4744a08ed6b112db80a71aacde5befee582b802f4"
+    },
+    "better-ui": {
+      "source": "jakubkrehel/skills",
+      "sourceType": "github",
+      "skillPath": "skills/better-ui/SKILL.md",
+      "computedHash": "c706733b4bab0cec31c8d5910613d8db4dd613e8f8a0b96731b00e2b9ce2b3b6"
+    },
+    "better-writing": {
+      "source": "jakubkrehel/skills",
+      "sourceType": "github",
+      "skillPath": "skills/better-writing/SKILL.md",
+      "computedHash": "c872bd13770c35f8102c54800a279e747c12c9247c9acce6fee9dcf8fe1b9a84"
+    },
     "deploy-to-vercel": {
       "source": "vercel-labs/agent-skills",
       "sourceType": "github",
       "skillPath": "skills/deploy-to-vercel/SKILL.md",
       "computedHash": "03e0eaaa9bf13ba1e7ffa387f5893de6f324c0868c627001f179395a8feaa7c9"
+    },
+    "variant": {
+      "source": "jakubkrehel/skills",
+      "sourceType": "github",
+      "skillPath": "skills/variant/SKILL.md",
+      "computedHash": "89d0583351640f86146fd78331c6e87419089a9045e1a7586959a57fb5cbb902"
     },
     "vercel-cli-with-tokens": {
       "source": "vercel-labs/agent-skills",

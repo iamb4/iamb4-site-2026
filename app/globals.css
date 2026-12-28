@@ -2,6 +2,10 @@
 @import "tw-animate-css";
 @import "./tokens.css";
 
+/* Agent skills contain example class names; keep them out of the site's CSS. */
+@source not "../.agents";
+@source not "../.claude";
+
 @custom-variant dark (&:is(.dark *));
 
 @theme inline {
