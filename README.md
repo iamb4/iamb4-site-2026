@@ -1,6 +1,6 @@
 # iamb4.com
 
-Portfolio site for iamb4: a home page with a filterable work list, a page per project, and a
+Portfolio site for iamb4: a home page with a work list, a page per project, and a
 contact form. Built with Next.js (App Router), Tailwind CSS v4, shadcn/ui and Inter.
 
 ## Getting started

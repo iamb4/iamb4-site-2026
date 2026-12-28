@@ -6,6 +6,11 @@ date when a component, prop or Figma property changes.
 
 All components live on the **Components** page (`439:50`) of file `FfniG3sIMLyGUlQ6LCmUSc`.
 
+**Filters removed from the code for now.** The home work list shows every project, newest first,
+five to start and three more per click. The sections below for `Year range slider`, `Category filter`, `Category toggle`
+and `Work list empty` describe the old code, so it can be restored from git history. Their shadcn
+primitives are still in `components/ui/`.
+
 ## Section components
 
 ### `headline-text-block` (`157:53`) → `HeadlineAndCopy` / `ContentSection`
@@ -45,15 +50,15 @@ Code: `components/sections/ProjectCard.tsx`, listed by `WorkList.tsx`. Replaces 
 
 | Figma layer | Code |
 | --- | --- |
-| `Back link` | `BackLink` (`components/project/MoreWork.tsx`): home work list with the same filters |
+| `Back link` | a link to `/#work` in `app/work/[slug]/page.tsx` |
 | `Cover` (image 16:9 + `Title block`, `Display/Large`) | `ProjectCover` |
 | `Overview` (`Card/Title` heading, `Body/Copy` lead, `Card/Description` text) | `ProjectOverview`: `summary` as the lead, the Markdown body below |
 | `Details` (Client, Role, Year, With) | `ProjectDetails` |
 | `Spread 01.` / `Spread 02.` (608 × 456 + note, `Display/Medium` number) | `ImageSequence`, row kind `spread`: an image with a `note` |
 | `Pair` (2 × 494 × 659) | row kind `pair`: two tall images in a row |
 | `Full width` (+ `Caption`) | row kind `full`: wide images, shown uncropped (see below) |
-| `More work` (tiles 251, gap `spacing/1`, label 2/3 wide, `color/primary`) | `MoreWorkGrid`, filled by `MoreWork` from the URL filters |
-| `More work — no other matches` (`525:425`) | `MoreWorkGrid` with `matched` false |
+| `More work` (tiles 251, gap `spacing/1`, label 2/3 wide, `color/primary`) | `MoreWorkGrid`: the newest other projects (`pickMoreWork`); no filter text or "Change filters" link for now |
+| `More work — no other matches` (`525:425`) | not in code for now (filters removed) |
 
 Row kinds come from each image's shape (`lib/project-layout.ts`); an image's `layout` field
 overrides it. Differences from Figma, pending a Figma update:

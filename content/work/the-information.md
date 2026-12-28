@@ -5,7 +5,7 @@ role:
 categories:
   - engineering
 client: The Information
-date: null
+date: '2013'
 summary: >-
   A responsive tech news site that keeps its content readable and well displayed
   at every screen size.

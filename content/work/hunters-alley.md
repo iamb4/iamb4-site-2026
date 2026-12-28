@@ -5,7 +5,7 @@ role:
 categories:
   - engineering
 client: Hunters Alley
-date: null
+date: '2013'
 summary: >-
   Front-end development of a large e-commerce site, built style guide first from
   reusable components.

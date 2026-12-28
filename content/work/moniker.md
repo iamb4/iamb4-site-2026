@@ -5,7 +5,7 @@ role:
 categories:
   - engineering
 client: Moniker
-date: '2022'
+date: '2014'
 summary: >-
   Responsive WordPress site featuring custom grid layouts and subtle animations
   for a branding studio.

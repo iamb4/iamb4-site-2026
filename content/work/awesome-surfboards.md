@@ -8,7 +8,7 @@ categories:
   - design
   - engineering
 client: Awesome Surfboards
-date: '2025'
+date: '2019'
 summary: >-
   Awesome Surfboards is a brand started in 2013 as a creative outlet, producing
   surfboards, hard goods, and later a small clothing line.

@@ -39,7 +39,7 @@ export type ProjectFrontMatter = {
   project: string;
   /** Job titles on the project, shown as the tagline, e.g. "Creative Director". */
   role: string[];
-  /** Kinds of work. Drives the category filter. */
+  /** Kinds of work. Not shown on the site at the moment. */
   categories: WorkItemCategory[];
   client: string;
   /**
@@ -49,6 +49,8 @@ export type ProjectFrontMatter = {
   date: ProjectDate | null;
   /** Start of a multi-year project. Omit for a single date. */
   startDate?: ProjectDate | null;
+  /** Position among projects with the same date, lowest first; those without it come after. */
+  order?: number;
   /** One or two sentences for the home page card and the page lead. */
   summary: string;
   /** Image for the home page card, the More work grid and the page top. */
