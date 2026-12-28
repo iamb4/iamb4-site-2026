@@ -20,7 +20,7 @@ const CATEGORIES: Record<
 /**
  * What was done on a project, as icons. Their names fade in when the
  * surrounding `group` is hovered or focused, and are always there for screen
- * readers.
+ * readers. Phones show only the icons: four names don't fit on one line there.
  */
 export function WorkCategories({
   categories,
@@ -36,7 +36,7 @@ export function WorkCategories({
           <Icon key={category} aria-hidden="true" className="size-6 shrink-0" />
         );
       })}
-      <span className="text-label opacity-0 transition-opacity duration-500 group-hover:opacity-100 group-focus-visible:opacity-100">
+      <span className="sr-only text-label opacity-0 sm:not-sr-only sm:whitespace-nowrap transition-opacity duration-500 group-hover:opacity-100 group-focus-visible:opacity-100">
         {categories.map((category) => CATEGORIES[category].label).join(", ")}
       </span>
     </p>

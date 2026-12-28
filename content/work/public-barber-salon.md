@@ -7,8 +7,9 @@ role:
 categories:
   - design
   - engineering
+  - identity
 client: Public Barber Salon
-date: '2020'
+date: '2007'
 summary: >-
   Brand identity, print collateral, and website design for a San Francisco
   barbershop.
