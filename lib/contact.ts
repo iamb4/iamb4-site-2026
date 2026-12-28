@@ -34,6 +34,10 @@ export const emptyContact: ContactValues = {
   website: "",
 };
 
+/** Shown when a message fails to send, on the server or on the way to it. */
+export const SEND_FAILED =
+  "Your message couldn't be sent. Please try again in a moment.";
+
 export type ContactResult =
   | { status: "sent" }
   | {

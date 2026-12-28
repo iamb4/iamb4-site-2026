@@ -30,6 +30,7 @@ export function ThemeToggle() {
       </Label>
       <Switch
         id="theme-toggle"
+        aria-label="Dark mode"
         checked={isDark}
         onCheckedChange={(checked) => setTheme(checked ? "dark" : "light")}
       />
