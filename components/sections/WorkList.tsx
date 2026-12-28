@@ -6,11 +6,12 @@ import { ProjectCard } from "@/components/sections/ProjectCard";
 import { Button } from "@/components/ui/button";
 import type { ProjectSummary } from "@/types/project";
 
-const PAGE_SIZE = 3;
+const INITIAL_COUNT = 5;
+const LOAD_MORE_COUNT = 3;
 
 /** The home work list: every project, newest first, a few at a time. */
 export function WorkList({ items }: { items: ProjectSummary[] }) {
-  const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
+  const [visibleCount, setVisibleCount] = useState(INITIAL_COUNT);
   const visibleItems = items.slice(0, visibleCount);
 
   return (
@@ -29,7 +30,7 @@ export function WorkList({ items }: { items: ProjectSummary[] }) {
           size="icon-lg"
           className="rounded-full bg-card shadow-none hover:bg-card/90"
           disabled={visibleCount >= items.length}
-          onClick={() => setVisibleCount((count) => count + PAGE_SIZE)}
+          onClick={() => setVisibleCount((count) => count + LOAD_MORE_COUNT)}
           aria-label="Load more work"
         >
           <Plus className="size-4" />

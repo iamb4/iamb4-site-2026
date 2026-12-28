@@ -17,6 +17,7 @@ project: Clarity                 # the title
 client: Clarity RCM
 date: '2026'                     # 'YYYY', 'YYYY-MM' or 'YYYY-MM-DD', in quotes. No date = draft (hidden).
 startDate: '2025'                # optional, for work spanning several years
+order: 1                         # optional: position among projects with the same date, lowest first
 role:
   - Designer
   - Engineer

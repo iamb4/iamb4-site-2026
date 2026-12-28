@@ -7,7 +7,7 @@ date when a component, prop or Figma property changes.
 All components live on the **Components** page (`439:50`) of file `FfniG3sIMLyGUlQ6LCmUSc`.
 
 **Filters removed from the code for now.** The home work list shows every project, newest first,
-three at a time. The sections below for `Year range slider`, `Category filter`, `Category toggle`
+five to start and three more per click. The sections below for `Year range slider`, `Category filter`, `Category toggle`
 and `Work list empty` describe the old code, so it can be restored from git history. Their shadcn
 primitives are still in `components/ui/`.
 

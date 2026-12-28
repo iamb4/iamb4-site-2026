@@ -4,7 +4,8 @@ import { getProjects } from "@/lib/projects";
 // Expectations come from the real content, so adding or editing projects
 // doesn't break these tests.
 const titles = getProjects().map((p) => p.project);
-const PAGE_SIZE = 3;
+const INITIAL_COUNT = 5;
+const LOAD_MORE_COUNT = 3;
 const cardTitles = (page: Page) => page.locator("#work a h3").allTextContents();
 const counter = (page: Page) => page.getByText(/^\d+ \/ \d+$/);
 const loadMore = (page: Page) =>
@@ -25,12 +26,16 @@ test("renders every section", async ({ page }) => {
   }
 });
 
-test("load more shows every project in order, three at a time", async ({
+test("load more shows every project in order, five and then three at a time", async ({
   page,
 }) => {
-  expect(titles.length).toBeGreaterThan(PAGE_SIZE);
+  expect(titles.length).toBeGreaterThan(INITIAL_COUNT);
 
-  for (let shown = PAGE_SIZE; shown < titles.length; shown += PAGE_SIZE) {
+  for (
+    let shown = INITIAL_COUNT;
+    shown < titles.length;
+    shown += LOAD_MORE_COUNT
+  ) {
     await expect(counter(page)).toHaveText(`${shown} / ${titles.length}`);
     expect(await cardTitles(page)).toEqual(titles.slice(0, shown));
     await loadMore(page).click();

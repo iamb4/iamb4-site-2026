@@ -65,13 +65,16 @@ function readProject(file: string): Project {
   };
 }
 
-/** Newest first by date (and start date), drafts last, then by name. */
+/** Newest first by date, drafts last. Within a date: by order, start date, then name. */
 function compareProjects(a: Project, b: Project): number {
   if (a.date !== b.date) {
     if (a.date === null) return 1;
     if (b.date === null) return -1;
     return a.date < b.date ? 1 : -1;
   }
+  const aOrder = a.order ?? Number.MAX_SAFE_INTEGER;
+  const bOrder = b.order ?? Number.MAX_SAFE_INTEGER;
+  if (aOrder !== bOrder) return aOrder - bOrder;
   const aStart = a.startDate ?? a.date ?? "";
   const bStart = b.startDate ?? b.date ?? "";
   if (aStart !== bStart) return aStart < bStart ? 1 : -1;

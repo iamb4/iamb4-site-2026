@@ -30,6 +30,7 @@ describe("project content", () => {
       expect(ALL_WORK_CATEGORIES).toContain(category);
     }
     if (p.date !== null) expect(p.date).toMatch(DATE);
+    if (p.order !== undefined) expect(Number.isInteger(p.order)).toBe(true);
     if (p.startDate != null) {
       expect(p.startDate).toMatch(DATE);
       expect(p.date).not.toBeNull();
@@ -68,6 +69,14 @@ describe("getProjects", () => {
     expect(dates).toEqual([...dates].sort().reverse());
     const dated = projects.filter((p) => p.date !== null);
     expect(list).toHaveLength(dated.length);
+  });
+
+  it("puts projects with an order first among those with the same date", () => {
+    const slugs = getProjects().map((p) => p.slug);
+    expect(slugs.slice(0, 2)).toEqual(["clarity", "clarity-monthly-reports"]);
+    expect(slugs.indexOf("twitter")).toBe(
+      slugs.indexOf("twitter-atmosphere") - 1,
+    );
   });
 
   it("finds a published project by slug, but not a draft", () => {
