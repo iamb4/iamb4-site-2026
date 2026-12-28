@@ -50,7 +50,7 @@ layout starts at `lg` (1024px); below that, tablets included, cards stack as in 
 | `Tagline` (`Card/Tagline`) | `project.role`, joined |
 | `Summary` (`Card/Description`) | `project.summary` |
 
-### `Project page — Editorial` (`584:571`, frame on Final) → `app/work/[slug]/page.tsx`
+### `Project page — Editorial` (`596:472`, frame on Final) → `app/work/[slug]/page.tsx`
 
 | Figma layer | Code |
 | --- | --- |
