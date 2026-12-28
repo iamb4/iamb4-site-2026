@@ -25,6 +25,8 @@ through `lib/projects.ts`.
    and, if there's more, a few `- **Label.** sentence` bullets. Keep every claim the user gave
    (numbers, promotions); drop résumé filler ("leveraged", "spearheaded").
 4. **Draft or published.** No `date` = draft (hidden). Only publish when the user gave dates.
+   Projects left off the site are parked in `content/drafts/`; `git mv` one back to
+   `content/work/` to use it.
 5. **Check.** `pnpm check`. `lib/projects.test.ts` names the file and field that's wrong.
 
 ## Split or merge
