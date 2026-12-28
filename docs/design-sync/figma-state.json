@@ -1,6 +1,6 @@
 {
   "fileKey": "FfniG3sIMLyGUlQ6LCmUSc",
-  "updated": "2026-12-18",
+  "updated": "2026-12-28",
   "checkpoint": "Versions saved manually by the user before design-sync setup and before Phase 3 Figma bindings",
   "pages": {
     "Final": "0:1",
@@ -76,7 +76,8 @@
     "pr64-toggle-slider-about-applied",
     "pr65-copy-and-heading-gap-applied",
     "tokens-spacing-5-6-slider-track-and-home-cards-current",
-    "mobile-frames-on-final-spacing-4-slider-selection"
+    "mobile-frames-on-final-spacing-4-slider-selection",
+    "pr77-frames-without-filters-on-final"
   ],
   "next": "Nothing pending in Figma",
   "componentsPage": {
@@ -102,20 +103,19 @@
     "Work list empty": "473:231"
   },
   "finalPage": {
-    "Home (page frame for /)": "536:438",
-    "Work list states": "448:278",
-    "Project page — Editorial (page frame for /work/[slug])": "481:263",
+    "Home (page frame for /)": "584:347",
+    "Project page — Editorial (page frame for /work/[slug])": "584:571",
     "Project page — Editorial, 1 image": "523:436",
     "Project page — Editorial, 2 images": "523:491",
-    "More work — no other matches": "525:425",
     "Home cards — Editorial (replaces Work card in the home work list)": "481:338",
-    "Home about section (frame, not an instance)": "562:312",
-    "Home — mobile (390px, below md)": "575:253",
-    "Project page — Editorial, mobile (390px, below md)": "575:361"
+    "Home about section (frame, not an instance)": "584:383",
+    "Home — mobile (390px, below md)": "584:459",
+    "Project page — Editorial, mobile (390px, below md)": "584:708"
   },
   "proposedFromCode": {},
   "wipPage": {
     "Frame 1 (old prototype placeholder)": "112:3",
-    "Archive — project page directions (Mosaic, Index, Clarity copies, old Home)": "536:437"
+    "Archive — project page directions (Mosaic, Index, Clarity copies, old Home)": "536:437",
+    "Archive — work filters and year slider (Home, project page, Work list states, More work — no other matches)": "585:590"
   }
 }
