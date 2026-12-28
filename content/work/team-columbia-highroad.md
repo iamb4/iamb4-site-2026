@@ -7,7 +7,7 @@ categories:
   - design
   - engineering
 client: Team Columbia Highroad
-date: null
+date: '2009'
 summary: >-
   Redesign of a pro cycling team's website, with Flash elements and HTML/CSS
   templates for the in-house team.

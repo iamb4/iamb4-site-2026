@@ -8,7 +8,7 @@ categories:
   - design
   - engineering
 client: WNZL
-date: null
+date: '2009'
 summary: >-
   Redesign and modular development of the website for a maker of bags, messenger
   bags and laptop cases.

@@ -8,7 +8,7 @@ categories:
   - design
   - engineering
 client: Philipp Muckenfuss
-date: '2019'
+date: '2008'
 summary: Website and identity design for a German music producer and sound engineer.
 cover:
   src: /work/pmuck-artist-studio/pmuck-01.webp
