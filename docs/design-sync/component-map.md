@@ -42,7 +42,9 @@ layout starts at `lg` (1024px); below that, tablets included, cards stack as in 
 | Figma layer | Code |
 | --- | --- |
 | `Image` (680 × 440) | `project.cover`, cropped with `cover.focus`; right on odd cards, left on even |
-| `Title block` (`color/primary`, padding `spacing/11`, gap `spacing/3`) | `bg-primary p-11 gap-3 w-110`, centred vertically over the image |
+| `Title block` (`color/primary`, padding `spacing/11`, gap `spacing/3`) | `bg-primary px-11 py-6 gap-3 w-110` (shorter than Figma), 32px from the top of the card (centred in Figma) |
+| — (not in Figma yet) | `WorkCategories`: `project.categories` as 24px `Icon/*` icons at the top of the title block; the label shows on hover and focus |
+| — (not in Figma yet) | arrow at the end of the title block; on hover it moves right and the card background lightens; from `lg`, the title block also grows 12px toward the image and its text moves with it |
 | `Number` (`Caption`) | `number` (list position) · `formatYears(years)` |
 | Title (`Display/Small`) | `project.project` |
 | `Tagline` (`Card/Tagline`) | `project.role`, joined |
