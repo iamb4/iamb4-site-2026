@@ -77,7 +77,8 @@
     "pr65-copy-and-heading-gap-applied",
     "tokens-spacing-5-6-slider-track-and-home-cards-current",
     "mobile-frames-on-final-spacing-4-slider-selection",
-    "pr77-frames-without-filters-on-final"
+    "pr77-frames-without-filters-on-final",
+    "pr82-work-cards-on-final"
   ],
   "next": "Nothing pending in Figma",
   "componentsPage": {
@@ -90,7 +91,8 @@
       "Icon/Shirt": "440:77",
       "Icon/Sun": "440:88",
       "Icon/Moon": "440:91",
-      "Icon/Plus": "440:95"
+      "Icon/Plus": "440:95",
+      "Icon/Arrow right": "592:191"
     },
     "Category toggle": "441:62",
     "Category filter": "441:63",
@@ -103,19 +105,20 @@
     "Work list empty": "473:231"
   },
   "finalPage": {
-    "Home (page frame for /)": "584:347",
+    "Home (page frame for /)": "592:192",
     "Project page — Editorial (page frame for /work/[slug])": "584:571",
     "Project page — Editorial, 1 image": "523:436",
     "Project page — Editorial, 2 images": "523:491",
-    "Home cards — Editorial (replaces Work card in the home work list)": "481:338",
-    "Home about section (frame, not an instance)": "584:383",
-    "Home — mobile (390px, below md)": "584:459",
+    "Home cards — Editorial (replaces Work card in the home work list)": "592:432",
+    "Home about section (frame, not an instance)": "592:240",
+    "Home — mobile (390px, below md)": "592:249",
     "Project page — Editorial, mobile (390px, below md)": "584:708"
   },
   "proposedFromCode": {},
   "wipPage": {
     "Frame 1 (old prototype placeholder)": "112:3",
     "Archive — project page directions (Mosaic, Index, Clarity copies, old Home)": "536:437",
-    "Archive — work filters and year slider (Home, project page, Work list states, More work — no other matches)": "585:590"
+    "Archive — work filters and year slider (Home, project page, Work list states, More work — no other matches)": "585:590",
+    "Archive — work cards before role icons and hover (Home, Home — mobile, Home cards — Editorial)": "594:707"
   }
 }

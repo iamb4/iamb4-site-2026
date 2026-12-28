@@ -44,18 +44,18 @@ audit and decisions: `docs/design-sync/` (`audit.md`, `figma-state.json` for nod
 | --- | --- |
 | **Final** (`0:1`) | Ready designs. Implement only from here. |
 | **Components** (`439:50`) | Library components. Don't edit from code. |
-| **WIP** (`439:51`) | Work in progress and reference: old `Frame 1`, an archive section with the unused project page directions and the old `Home`, and another (`585:590`) with the frames that had work filters. Guidance only. |
+| **WIP** (`439:51`) | Work in progress and reference: old `Frame 1`, an archive section with the unused project page directions and the old `Home`, and two more with the frames that had work filters (`585:590`) and the work cards before role icons (`594:707`). Guidance only. |
 | **Proposed from code** (`439:52`) | Code-originated changes waiting for review. Empty when nothing is pending. |
 
 ### Frame → route map
 
 | Figma frame | Route | Notes |
 | --- | --- | --- |
-| `Home` (`584:347`) on Final | `/` (`app/page.tsx`) | Work list uses `Home cards — Editorial`: five projects, then three more per click. |
+| `Home` (`592:192`) on Final | `/` (`app/page.tsx`) | Work list uses `Home cards — Editorial`: five projects, then three more per click. |
 | `Project page — Editorial` (`584:571`) on Final | `/work/[slug]` | Full page: cover, overview, details, image sequence (spread, pair, full width), More work grid. |
 | `Project page — Editorial, 1 image` (`523:436`), `…, 2 images` (`523:491`) on Final | `/work/[slug]` | Short pages: cover only; cover plus one full-width image. |
-| `Home — mobile` (`584:459`), `Project page — Editorial, mobile` (`584:708`) on Final | `/`, `/work/[slug]` | 390px layouts, below the `md` breakpoint (768px). |
-| `Home cards — Editorial` (`481:338`) on Final | `/` work list | Alternating cards (image right, then left) that replace `Work card`; each links to `/work/[slug]`. |
+| `Home — mobile` (`592:249`), `Project page — Editorial, mobile` (`584:708`) on Final | `/`, `/work/[slug]` | 390px layouts, below the `md` breakpoint (768px). |
+| `Home cards — Editorial` (`592:432`) on Final | `/` work list | Alternating cards (image right, then left) that replace `Work card`, at rest and on hover; each links to `/work/[slug]`. |
 
 ### Component map
 

@@ -28,12 +28,12 @@ Code: `components/sections/HeadlineCopy.tsx`, used through `components/sections/
 | — | `as` (`h1`–`h6`): code only, for document outline |
 | `padding-top` 64 (`spacing/16`) on sections after Welcome | `not-first:mt-16` on `ContentSection` |
 
-On `Home` the about section is a plain `about` frame (`584:383`), not an instance: its copy has
+On `Home` the about section is a plain `about` frame (`592:240`), not an instance: its copy has
 a sub-headline (`Card/Title`, an `h3` in code) and three paragraphs, which the component's single
 copy field can't hold. Content headings in `ContentBlocks` use `Card/Title`; paragraphs are 24px
 apart (`mb-6`, `spacing/6`).
 
-### `Home cards — Editorial` (`481:338`, frame on Final) → `ProjectCard`
+### `Home cards — Editorial` (`592:432`, frame on Final) → `ProjectCard`
 
 Code: `components/sections/ProjectCard.tsx`, listed by `WorkList.tsx`. Replaces `Work card`
 (`442:113`), which neither the `Home` frame nor the code uses any more. The side-by-side
@@ -42,9 +42,9 @@ layout starts at `lg` (1024px); below that, tablets included, cards stack as in 
 | Figma layer | Code |
 | --- | --- |
 | `Image` (680 × 440) | `project.cover`, cropped with `cover.focus`; right on odd cards, left on even |
-| `Title block` (`color/primary`, padding `spacing/11`, gap `spacing/3`) | `bg-primary px-11 py-6 gap-3 w-110` (shorter than Figma), 32px from the top of the card (centred in Figma) |
-| — (not in Figma yet) | `WorkCategories`: `project.categories` as 24px `Icon/*` icons at the top of the title block; the label shows on hover and focus |
-| — (not in Figma yet) | arrow at the end of the title block; on hover it moves right and the card background lightens; from `lg`, the title block also grows 12px toward the image and its text moves with it |
+| `Title block` (`color/primary`, padding `spacing/6` and `spacing/11`, gap `spacing/3`) | `bg-primary px-11 py-6 gap-3 w-110`, 32px from the top of the card |
+| `Role icons` (24px `Icon/*`, `Label` text) | `WorkCategories`: `project.categories`; the label shows on hover and focus, and never below `sm` (640px) |
+| `Arrow` (`Icon/Arrow right`, 20px) | `ArrowRight`; on hover it moves 4px right and the card goes from `card-muted` to `card`; from `lg`, the title block also grows 12px toward the image and its text moves with it (500ms) |
 | `Number` (`Caption`) | `number` (list position) · `formatYears(years)` |
 | Title (`Display/Small`) | `project.project` |
 | `Tagline` (`Card/Tagline`) | `project.role`, joined |
@@ -126,7 +126,7 @@ Code: `components/providers/theme-toggle.tsx`, `components/ui/switch.tsx`.
 | Figma | Code |
 | --- | --- |
 | library `button` (round, 40px, plus icon) | shadcn `Button` `variant="outline" size="icon"` in `WorkList.tsx` (load more) |
-| `Icon/*` (`440:58`…`440:95`) | `lucide-react`: `Paintbrush`, `Code2`, `Fingerprint`, `Shirt`, `Sun`, `Moon`, `Plus` |
+| `Icon/*` (`440:58`…`440:95`, `592:191`) | `lucide-react`: `Paintbrush`, `Code2`, `Fingerprint`, `Shirt`, `Sun`, `Moon`, `Plus`, `ArrowRight` |
 | logo frame `Frame 4` (`161:92`, on Final) | `public/b4-logo.svg` via `next/image` in `app/page.tsx` |
 
 ### `Work list empty` (`473:231`) → `WorkListEmpty`
