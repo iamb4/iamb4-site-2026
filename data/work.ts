@@ -13,10 +13,7 @@ export const workCopy: ContentBlock[] = [
 ];
 
 export type WorkItemCategory =
-  | "design"
-  | "engineering"
-  | "identity"
-  | "apparel";
+  "design" | "engineering" | "identity" | "apparel";
 
 export const ALL_WORK_CATEGORIES: WorkItemCategory[] = [
   "design",
