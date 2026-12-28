@@ -1,6 +1,6 @@
 {
   "$comment": "Exported from Figma file FfniG3sIMLyGUlQ6LCmUSc (local variables and text styles). Re-export from Figma when variables change, then run `pnpm tokens`.",
-  "exported": "2026-12-18",
+  "exported": "2026-12-28",
   "collections": [
     {
       "name": "Color",
@@ -137,7 +137,7 @@
           "type": "COLOR",
           "web": "var(--destructive)",
           "values": {
-            "Light": { "r": 0.9065, "g": 0, "b": 0.0422, "a": 1 },
+            "Light": { "r": 0.7569, "g": 0, "b": 0.0275, "a": 1 },
             "Dark": { "r": 1, "g": 0.3912, "b": 0.4039, "a": 1 }
           }
         },
@@ -155,8 +155,8 @@
           "type": "COLOR",
           "web": "var(--input)",
           "values": {
-            "Light": { "r": 0.9216, "g": 0.902, "b": 0.9059, "a": 1 },
-            "Dark": { "r": 1, "g": 1, "b": 1, "a": 0.15 }
+            "Light": { "r": 0.502, "g": 0.5333, "b": 0.5882, "a": 1 },
+            "Dark": { "r": 1, "g": 1, "b": 1, "a": 0.35 }
           }
         },
         {
@@ -164,7 +164,7 @@
           "type": "COLOR",
           "web": "var(--ring)",
           "values": {
-            "Light": { "r": 0.6, "g": 0.6314, "b": 0.6852, "a": 1 },
+            "Light": { "r": 0.4157, "g": 0.4471, "b": 0.5098, "a": 1 },
             "Dark": { "r": 0.4155, "g": 0.4471, "b": 0.5105, "a": 1 }
           }
         },
