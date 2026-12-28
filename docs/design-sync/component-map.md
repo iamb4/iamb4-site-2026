@@ -9,7 +9,8 @@ All components live on the **Components** page (`439:50`) of file `FfniG3sIMLyGU
 **Filters removed from the code for now.** The home work list shows every project, newest first,
 five to start and three more per click. The sections below for `Year range slider`, `Category filter`, `Category toggle`
 and `Work list empty` describe the old code, so it can be restored from git history. Their shadcn
-primitives are still in `components/ui/`.
+primitives are still in `components/ui/`. The frames that used them are in an archive section on
+WIP (`585:590`).
 
 ## Section components
 
@@ -27,7 +28,7 @@ Code: `components/sections/HeadlineCopy.tsx`, used through `components/sections/
 | — | `as` (`h1`–`h6`): code only, for document outline |
 | `padding-top` 64 (`spacing/16`) on sections after Welcome | `not-first:mt-16` on `ContentSection` |
 
-On `Home` the about section is a plain `about` frame (`562:312`), not an instance: its copy has
+On `Home` the about section is a plain `about` frame (`584:383`), not an instance: its copy has
 a sub-headline (`Card/Title`, an `h3` in code) and three paragraphs, which the component's single
 copy field can't hold. Content headings in `ContentBlocks` use `Card/Title`; paragraphs are 24px
 apart (`mb-6`, `spacing/6`).
@@ -46,7 +47,7 @@ Code: `components/sections/ProjectCard.tsx`, listed by `WorkList.tsx`. Replaces 
 | `Tagline` (`Card/Tagline`) | `project.role`, joined |
 | `Summary` (`Card/Description`) | `project.summary` |
 
-### `Project page — Editorial` (`481:263`, frame on Final) → `app/work/[slug]/page.tsx`
+### `Project page — Editorial` (`584:571`, frame on Final) → `app/work/[slug]/page.tsx`
 
 | Figma layer | Code |
 | --- | --- |
@@ -58,7 +59,7 @@ Code: `components/sections/ProjectCard.tsx`, listed by `WorkList.tsx`. Replaces 
 | `Pair` (2 × 494 × 659) | row kind `pair`: two tall images in a row |
 | `Full width` (+ `Caption`) | row kind `full`: wide images, shown uncropped (see below) |
 | `More work` (tiles 251, gap `spacing/1`, label 2/3 wide, `color/primary`) | `MoreWorkGrid`: the newest other projects (`pickMoreWork`); no filter text or "Change filters" link for now |
-| `More work — no other matches` (`525:425`) | not in code for now (filters removed) |
+| `More work — no other matches` (`525:425`, archived on WIP) | not in code for now (filters removed) |
 
 Row kinds come from each image's shape (`lib/project-layout.ts`); an image's `layout` field
 overrides it. Differences from Figma, pending a Figma update:
