@@ -1,6 +1,7 @@
 ---
 project: Twitter Atmosphere
-role: []
+role:
+  - Engineer
 categories:
   - engineering
 client: Twitter
@@ -11,6 +12,7 @@ summary: >-
   marketing websites.
 cover:
   src: /work/twitter-atmosphere/atmosphere-home.webp
+  focus: 50% 0%
   alt: 'Atmosphere documentation home page, "Design with Atmosphere"'
 images:
   - src: /work/twitter-atmosphere/design-language-deck.webp
@@ -43,4 +45,8 @@ collaborators: []
 tools: []
 oldUrl: null
 ---
-Atmosphere, Twitter's design system and AEM component library for its marketing websites.
+I was a front-end engineer on the growing team that built Atmosphere. It has component libraries in React and Adobe Experience Manager (AEM), and kept branding consistent across more than 50 [Twitter websites](/work/twitter).
+
+- **Foundations.** Shared rules for color, type, spacing and grid, with color tokens that follow one naming pattern and a linter to check them.
+- **Components.** Each component's Figma properties, such as size and color, match the options authors choose from in AEM.
+- **Results.** The sites built on it served more than 100 million users a month in over 40 languages, and it cut production time and cost by about half.

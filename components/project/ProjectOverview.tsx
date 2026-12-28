@@ -19,20 +19,19 @@ export function ProjectOverview({ project }: { project: Project }) {
   );
 }
 
-/** Figma: Project page — Editorial › Details. Client, role, year and collaborators. */
+/** Figma: Project page — Editorial › Details. Client, role, year and collaborators, leaving out any that are empty. */
 export function ProjectDetails({ project }: { project: Project }) {
   const details = [
-    { label: "Client", value: project.client || "—" },
-    { label: "Role", value: project.role.join(", ") || "—" },
+    { label: "Client", value: project.client },
+    { label: "Role", value: project.role.join(", ") },
     { label: "Year", value: formatYears(project.years) },
     {
       label: "With",
-      value:
-        project.collaborators
-          .map((c) => (c.role ? `${c.name} (${c.role})` : c.name))
-          .join(", ") || "—",
+      value: project.collaborators
+        .map((c) => (c.role ? `${c.name} (${c.role})` : c.name))
+        .join(", "),
     },
-  ];
+  ].filter(({ value }) => value);
   return (
     <dl className="grid grid-cols-2 gap-7 border-t border-border pt-7 md:grid-cols-4">
       {details.map(({ label, value }) => (

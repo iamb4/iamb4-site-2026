@@ -73,7 +73,8 @@ const textTokens = data.textStyles.flatMap((s) => {
   const t = `--text-${slug(s.name)}`;
   return [
     `  ${t}: ${s.size / 16}rem;`,
-    `  ${t}--line-height: ${s.lineHeight}px;`,
+    // Relative to the font size, so lines still fit when text is enlarged.
+    `  ${t}--line-height: calc(${s.lineHeight} / ${s.size});`,
     `  ${t}--letter-spacing: ${+s.letterSpacing.toFixed(3)}px;`,
     `  ${t}--font-weight: ${weight};`,
   ];

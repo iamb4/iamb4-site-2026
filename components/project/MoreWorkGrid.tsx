@@ -25,8 +25,8 @@ export function MoreWorkGrid({ items }: { items: ProjectSummary[] }) {
                 className="aspect-square w-full"
                 sizes="(min-width: 1232px) 251px, 50vw"
               />
-              <span className="absolute bottom-0 left-0 flex h-17 w-2/3 flex-col gap-0.5 bg-primary p-3 text-primary-foreground">
-                <span className="truncate text-label">{item.project}</span>
+              <span className="absolute bottom-0 left-0 flex min-h-17 w-2/3 min-w-min flex-col gap-0.5 bg-primary p-3 text-primary-foreground">
+                <span className="text-label">{item.project}</span>
                 <span className="text-caption text-primary-foreground/70">
                   {formatYears(item.years)}
                 </span>
