@@ -17,7 +17,7 @@ export default function Home() {
         {/* left column; above the content on small screens */}
         <Image
           src="/b4-logo.svg"
-          alt="logo image"
+          alt="B4 logo"
           width={120}
           height={120}
           className="size-16 md:size-30"

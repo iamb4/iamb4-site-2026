@@ -57,11 +57,11 @@ layout starts at `lg` (1024px); below that, tablets included, cards stack as in 
 | `Back link` | a link to `/#work` in `app/work/[slug]/page.tsx` |
 | `Cover` (image 16:9 + `Title block`, `Display/Large`) | `ProjectCover` |
 | `Overview` (`Card/Title` heading, `Body/Copy` lead, `Card/Description` text) | `ProjectOverview`: `summary` as the lead, the Markdown body below |
-| `Details` (Client, Role, Year, With) | `ProjectDetails` |
+| `Details` (Client, Role, Year, With) | `ProjectDetails`; empty ones are left out |
 | `Spread 01.` / `Spread 02.` (608 × 456 + note, `Display/Medium` number) | `ImageSequence`, row kind `spread`: an image with a `note` |
 | `Pair` (2 × 494 × 659) | row kind `pair`: two tall images in a row |
 | `Full width` (+ `Caption`) | row kind `full`: wide images, shown uncropped (see below) |
-| `More work` (tiles 251, gap `spacing/1`, label 2/3 wide, `color/primary`) | `MoreWorkGrid`: the newest other projects (`pickMoreWork`); no filter text or "Change filters" link for now |
+| `More work` (tiles 251, gap `spacing/1`, label 2/3 wide, growing when a title wraps, `color/primary`) | `MoreWorkGrid`: the newest other projects (`pickMoreWork`); no filter text or "Change filters" link for now |
 | `More work — no other matches` (`525:425`, archived on WIP) | not in code for now (filters removed) |
 
 Row kinds come from each image's shape (`lib/project-layout.ts`); an image's `layout` field
