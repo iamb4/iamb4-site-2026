@@ -7,8 +7,10 @@ role:
 categories:
   - design
   - engineering
+  - identity
+  - apparel
 client: Tonal Clothing
-date: '2018'
+date: '2007'
 summary: >-
   Independent clothing brand project involving product development, marketing,
   and ecommerce.

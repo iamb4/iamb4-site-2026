@@ -7,6 +7,7 @@ role:
 categories:
   - design
   - engineering
+  - apparel
 client: Awesome Surfboards
 date: '2019'
 summary: >-
