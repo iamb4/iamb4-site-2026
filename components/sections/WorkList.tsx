@@ -1,7 +1,8 @@
 "use client";
 
 import { Plus } from "lucide-react";
-import { useState } from "react";
+import { type MouseEvent, useRef, useState } from "react";
+import { flushSync } from "react-dom";
 import { ProjectCard } from "@/components/sections/ProjectCard";
 import { Button } from "@/components/ui/button";
 import type { ProjectSummary } from "@/types/project";
@@ -12,10 +13,20 @@ const LOAD_MORE_COUNT = 3;
 /** The home work list: every project, newest first, a few at a time. */
 export function WorkList({ items }: { items: ProjectSummary[] }) {
   const [visibleCount, setVisibleCount] = useState(INITIAL_COUNT);
+  const listRef = useRef<HTMLDivElement>(null);
   const visibleItems = items.slice(0, visibleCount);
 
+  const loadMore = (event: MouseEvent) => {
+    // Render first, so the new cards exist, then move focus to the first one:
+    // they appear above the button, which turns off after the last batch.
+    flushSync(() => setVisibleCount((count) => count + LOAD_MORE_COUNT));
+    const firstNew = listRef.current?.querySelectorAll("a")[visibleCount];
+    // Only a keyboard press (detail 0) scrolls the page to the card.
+    firstNew?.focus({ preventScroll: event.detail > 0 });
+  };
+
   return (
-    <div className="mt-11 flex flex-col gap-16">
+    <div ref={listRef} className="mt-11 flex flex-col gap-16">
       {visibleItems.map((item, i) => (
         <ProjectCard
           key={item.slug}
@@ -30,13 +41,16 @@ export function WorkList({ items }: { items: ProjectSummary[] }) {
           size="icon-lg"
           className="rounded-full bg-card shadow-none hover:bg-card/90"
           disabled={visibleCount >= items.length}
-          onClick={() => setVisibleCount((count) => count + LOAD_MORE_COUNT)}
+          onClick={loadMore}
           aria-label="Load more work"
         >
           <Plus className="size-4" />
         </Button>
-        <span className="text-label text-foreground">
+        <span aria-hidden="true" className="text-label text-foreground">
           {visibleItems.length} / {items.length}
+        </span>
+        <span role="status" className="sr-only">
+          {`Showing ${visibleItems.length} of ${items.length} projects`}
         </span>
       </div>
     </div>

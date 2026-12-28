@@ -36,7 +36,8 @@ apart (`mb-6`, `spacing/6`).
 ### `Home cards — Editorial` (`481:338`, frame on Final) → `ProjectCard`
 
 Code: `components/sections/ProjectCard.tsx`, listed by `WorkList.tsx`. Replaces `Work card`
-(`442:113`), which neither the `Home` frame nor the code uses any more.
+(`442:113`), which neither the `Home` frame nor the code uses any more. The side-by-side
+layout starts at `lg` (1024px); below that, tablets included, cards stack as in `Home — mobile`.
 
 | Figma layer | Code |
 | --- | --- |

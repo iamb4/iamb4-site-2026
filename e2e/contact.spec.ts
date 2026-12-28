@@ -17,6 +17,14 @@ test("the contact form explains what's missing before sending", async ({
     form.getByText("Write a message of at least 10 characters."),
   ).toBeVisible();
 
+  // Each error is tied to its field for screen readers.
+  await expect(form.getByLabel("From")).toHaveAccessibleDescription(
+    "Enter your email address.",
+  );
+  await expect(form.getByLabel("Message")).toHaveAccessibleDescription(
+    "Write a message of at least 10 characters.",
+  );
+
   // Fixing a field clears its error.
   await form.getByLabel("From").fill("ada@example.com");
   await form.getByRole("button", { name: "Send message" }).click();
@@ -29,6 +37,26 @@ test("a failed send keeps what was typed", async ({ page }) => {
   await form.getByLabel("From").fill("ada@example.com");
   await form.getByLabel("Subject").fill("Hello");
   await form.getByLabel("Message").fill("A message that is long enough.");
+  await form.getByRole("button", { name: "Send message" }).click();
+
+  await expect(form.getByRole("alert")).toContainText(
+    "Your message couldn't be sent.",
+  );
+  await expect(form.getByLabel("Message")).toHaveValue(
+    "A message that is long enough.",
+  );
+});
+
+test("losing the connection keeps the page and what was typed", async ({
+  page,
+}) => {
+  const form = page.getByRole("form", { name: "Contact" });
+  await form.getByLabel("From").fill("ada@example.com");
+  await form.getByLabel("Subject").fill("Hello");
+  await form.getByLabel("Message").fill("A message that is long enough.");
+  await page.route("**/*", (route) =>
+    route.request().method() === "POST" ? route.abort() : route.continue(),
+  );
   await form.getByRole("button", { name: "Send message" }).click();
 
   await expect(form.getByRole("alert")).toContainText(

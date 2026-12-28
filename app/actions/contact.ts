@@ -2,9 +2,7 @@
 
 import { Resend } from "resend";
 import { z } from "zod";
-import { type ContactResult, contactSchema } from "@/lib/contact";
-
-const FAILED = "Your message couldn't be sent. Please try again in a moment.";
+import { type ContactResult, contactSchema, SEND_FAILED } from "@/lib/contact";
 
 /**
  * Sends a contact form message to CONTACT_TO_EMAIL through Resend, with the
@@ -40,7 +38,7 @@ export async function sendContactMessage(
     console.error(
       "[contact] Set RESEND_API_KEY, CONTACT_TO_EMAIL and CONTACT_FROM_EMAIL.",
     );
-    return { status: "error", message: FAILED };
+    return { status: "error", message: SEND_FAILED };
   }
 
   // Characters that would break the "Name <address>" header form.
@@ -55,7 +53,7 @@ export async function sendContactMessage(
   });
   if (error) {
     console.error("[contact] Resend failed:", error);
-    return { status: "error", message: FAILED };
+    return { status: "error", message: SEND_FAILED };
   }
   return { status: "sent" };
 }

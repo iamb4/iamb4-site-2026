@@ -13,7 +13,13 @@ import {
 } from "@/components/ui/field";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
-import { type ContactValues, contactSchema, emptyContact } from "@/lib/contact";
+import {
+  type ContactResult,
+  type ContactValues,
+  contactSchema,
+  emptyContact,
+  SEND_FAILED,
+} from "@/lib/contact";
 import { cn } from "@/lib/utils";
 
 // Matches the site's other outline controls (load more, Reset filters).
@@ -48,7 +54,14 @@ export function ContactForm() {
   const onSubmit = (values: ContactValues) => {
     setFailure(null);
     startTransition(async () => {
-      const result = await sendContactMessage(values);
+      let result: ContactResult;
+      try {
+        result = await sendContactMessage(values);
+      } catch {
+        // The request itself failed (offline, for example). Uncaught, it would
+        // replace the page with an error screen and lose the message.
+        result = { status: "error", message: SEND_FAILED };
+      }
       if (result.status === "sent") {
         form.reset(emptyContact);
         setSent(true);
@@ -104,9 +117,17 @@ export function ContactForm() {
                 id="contact-message"
                 rows={6}
                 aria-invalid={fieldState.invalid}
+                aria-describedby={
+                  fieldState.invalid ? "contact-message-error" : undefined
+                }
                 className={cn("min-h-40 flex-1", control)}
               />
-              {fieldState.invalid && <FieldError errors={[fieldState.error]} />}
+              {fieldState.invalid && (
+                <FieldError
+                  id="contact-message-error"
+                  errors={[fieldState.error]}
+                />
+              )}
             </Field>
           )}
         />
@@ -130,10 +151,16 @@ export function ContactForm() {
                     type={type}
                     autoComplete={autoComplete}
                     aria-invalid={fieldState.invalid}
+                    aria-describedby={
+                      fieldState.invalid ? `contact-${name}-error` : undefined
+                    }
                     className={control}
                   />
                   {fieldState.invalid && (
-                    <FieldError errors={[fieldState.error]} />
+                    <FieldError
+                      id={`contact-${name}-error`}
+                      errors={[fieldState.error]}
+                    />
                   )}
                 </Field>
               )}

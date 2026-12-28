@@ -45,3 +45,42 @@ test("load more shows every project in order, five and then three at a time", as
   expect(await cardTitles(page)).toEqual(titles);
   await expect(loadMore(page)).toBeDisabled();
 });
+
+test("load more moves keyboard focus to the first new project", async ({
+  page,
+}) => {
+  const cards = page.locator("#work a");
+  for (
+    let shown = INITIAL_COUNT;
+    shown < titles.length;
+    shown += LOAD_MORE_COUNT
+  ) {
+    await loadMore(page).press("Enter");
+    await expect(cards.nth(shown)).toBeFocused();
+    await expect(page.locator("#work").getByRole("status")).toHaveText(
+      `Showing ${Math.min(shown + LOAD_MORE_COUNT, titles.length)} of ${titles.length} projects`,
+    );
+  }
+});
+
+for (const width of [320, 768, 820, 1023, 1024]) {
+  test(`fits the screen at ${width}px`, async ({ page }) => {
+    await page.setViewportSize({ width, height: 900 });
+    const scrollWidth = await page.evaluate(
+      () => document.documentElement.scrollWidth,
+    );
+    expect(scrollWidth).toBe(width);
+    // The cards stay clear of the logo column.
+    const card = await page.locator("#work a").first().boundingBox();
+    const image = await page.locator("#work a img").first().boundingBox();
+    expect(image?.x).toBeGreaterThanOrEqual(card?.x ?? 0);
+  });
+}
+
+test("the theme switch has a name and changes the theme", async ({ page }) => {
+  const toggle = page.getByRole("switch", { name: "Dark mode" });
+  await expect(toggle).not.toBeChecked();
+  await toggle.click();
+  await expect(toggle).toBeChecked();
+  await expect(page.locator("html")).toHaveClass(/dark/);
+});
