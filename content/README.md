@@ -47,7 +47,8 @@ status: null                     # live, offline or null
 collaborators:
   - name: Upperquad
     role: Agency
-tools: []
+tools:                           # shown under the project's details; [] hides the entry
+  - React
 oldUrl: null                     # the old iamb4.com page, if there was one
 ---
 
