@@ -33,6 +33,12 @@ export function WorkList({ items }: { items: ProjectSummary[] }) {
           project={item}
           number={i + 1}
           href={`/work/${item.slug}`}
+          // Cards added by the button fade in; the first ones are just there.
+          className={
+            i >= INITIAL_COUNT
+              ? "motion-safe:animate-in motion-safe:fade-in motion-safe:animation-duration-1000"
+              : undefined
+          }
         />
       ))}
       <div className="flex items-center gap-2.5">

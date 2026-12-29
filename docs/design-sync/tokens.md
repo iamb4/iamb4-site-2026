@@ -49,7 +49,7 @@ Each style sets size, line height, letter spacing and weight. Font: Inter (`--fo
 | Figma text style | Utility | Size / line height | Tracking | Weight |
 | --- | --- | --- | --- | --- |
 | `Heading/Section` | `text-heading-section` | 48 / 60 | −0.528px | 700 |
-| `Body/Copy` | `text-body-copy` | 20 / 34 | −0.34px | 500 |
+| `Body/Copy` | `text-body-copy` | 20 / 32 | −0.34px | 500 |
 | `Card/Title` | `text-card-title` | 24 / 30 | −0.408px | 700 |
 | `Card/Tagline` | `text-card-tagline` | 14 / 22 | −0.238px | 400 |
 | `Card/Description` | `text-card-description` | 14 / 22 | −0.084px | 400 |

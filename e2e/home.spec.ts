@@ -63,6 +63,23 @@ test("load more moves keyboard focus to the first new project", async ({
   }
 });
 
+test("newly loaded cards fade in, unless reduced motion is on", async ({
+  page,
+}) => {
+  const animation = (index: number) =>
+    page
+      .locator("#work a")
+      .nth(index)
+      .evaluate((card) => getComputedStyle(card).animationName);
+
+  await loadMore(page).click();
+  expect(await animation(INITIAL_COUNT - 1)).toBe("none");
+  expect(await animation(INITIAL_COUNT)).toBe("enter");
+
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  expect(await animation(INITIAL_COUNT)).toBe("none");
+});
+
 for (const width of [320, 768, 820, 1023, 1024]) {
   test(`fits the screen at ${width}px`, async ({ page }) => {
     await page.setViewportSize({ width, height: 900 });
