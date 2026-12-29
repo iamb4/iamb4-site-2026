@@ -26,7 +26,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const project = getProject(slug);
   return project
-    ? { title: `${project.project} · iamb4`, description: project.summary }
+    ? {
+        title: project.project,
+        description: project.summary,
+        alternates: { canonical: `/work/${slug}` },
+      }
     : {};
 }
 

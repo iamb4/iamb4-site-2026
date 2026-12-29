@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Image from "next/image";
 import { ContactForm } from "@/components/sections/ContactForm";
 import { ContentSection } from "@/components/sections/ContentSection";
@@ -7,6 +8,8 @@ import { contact } from "@/data/contact";
 import { welcome } from "@/data/welcome";
 import { workCopy } from "@/data/work";
 import { getProjects, toSummary } from "@/lib/projects";
+
+export const metadata: Metadata = { alternates: { canonical: "/" } };
 
 export default function Home() {
   const items = getProjects().map(toSummary);
