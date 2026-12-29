@@ -56,6 +56,7 @@ audit and decisions: `docs/design-sync/` (`audit.md`, `figma-state.json` for nod
 | `Project page — Editorial, 1 image` (`596:660`), `…, 2 images` (`596:734`) on Final | `/work/[slug]` | Short pages: cover only; cover plus one full-width image. |
 | `Home — mobile` (`599:446`), `Project page — Editorial, mobile` (`599:744`) on Final | `/`, `/work/[slug]` | 390px layouts, below the `md` breakpoint (768px). |
 | `Home cards — Editorial` (`599:548`) on Final | `/` work list | Alternating cards (image right, then left) that replace `Work card`, at rest and on hover; each links to `/work/[slug]`. |
+| `Link preview — Home` (`603:257`), `Link preview — Project` (`603:265`) on Final | `app/opengraph-image.tsx`, `app/work/[slug]/opengraph-image.tsx` | 1200 × 630 images shown when a link is shared, built with `lib/preview-image.ts`. |
 
 ### Component map
 

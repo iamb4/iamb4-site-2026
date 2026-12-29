@@ -72,6 +72,18 @@ overrides it. Differences from Figma, pending a Figma update:
 - A tall image without a partner sits alone, centred at the pair width (`single`); no Figma frame.
 - Below `md`, the cover, cards, spreads and details stack; no mobile frames yet.
 
+### `Link preview — Home` (`603:257`) and `Link preview — Project` (`603:265`), frames on Final → `opengraph-image.tsx`
+
+Code: `app/opengraph-image.tsx` and `app/work/[slug]/opengraph-image.tsx`, with colors, fonts and
+the cover crop from `lib/preview-image.ts`. Colors are the light theme's. The text sizes are set
+for a 1200 × 630 image and have no text styles.
+
+| Figma layer | Code |
+| --- | --- |
+| `Logo`, `Name`, `Role` | `public/b4-logo.svg`, `SITE_NAME`, a fixed line |
+| `Cover` | `project.cover`, cropped with `cover.focus` |
+| `Title block` (`color/primary`, 720 wide) | `SITE_NAME`, `project.project`, `formatYears(years)` · `role` |
+
 ### `Year range slider` (`442:104`) → `YearRangeSlider`
 
 Code: `components/sections/YearRangeSlider.tsx` (shadcn `Slider`). Years run oldest on the left to newest on the right.
