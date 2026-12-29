@@ -20,8 +20,9 @@ liveUrl: null
 status: null
 collaborators:
   - name: Upperquad
-    role: Agency
-tools: []
+    role: Agency, design
+tools:
+  - Maia
 oldUrl: 'http://iamb4.com/projects/google-maps-for-business/'
 ---
-While working at Upperquad I had the opportunity to work on this project for Google, it was developing a site for their maps api, highlighting its capabilities for businesses. The site was built utilizing their responsive css/js framework maia.
+I worked on this site for Google while I was at Upperquad. It shows businesses what they can do with Google Maps and its API. Our design team designed it, and I built the whole frontend with Maia, Google's own responsive CSS and JavaScript framework.

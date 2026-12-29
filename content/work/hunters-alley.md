@@ -7,8 +7,8 @@ categories:
 client: Hunters Alley
 date: '2013'
 summary: >-
-  Front-end development of a large e-commerce site, built style guide first from
-  reusable components.
+  A large online marketplace for furniture and home goods, built from a library
+  of reusable components.
 cover:
   src: /work/hunters-alley/ha-01.webp
   alt: Hunters Alley home page with a furniture product grid
@@ -24,10 +24,13 @@ liveUrl: null
 status: null
 collaborators:
   - name: Upperquad
-    role: Agency
+    role: Agency, design
   - name: Aranja
     role: Development
-tools: []
+tools:
+  - Sass
 oldUrl: 'http://iamb4.com/projects/hunters-alley/'
 ---
-On this project I was fortunate enough to work with Eiríkur Nilsson and Ægir Þorsteinsson from aranja.is. We first built all the reoccurring components and styles which could then be applied to all the pages as they were built. It was a style guide first approach which we called the “lego” way of development. It really worked well on this project because of its size and complexity; it was an amazing learning process for me.
+I worked on Hunters Alley while I was at Upperquad, together with Eiríkur Nilsson and Ægir Þorsteinsson from Aranja. Our design team at Upperquad designed the site.
+
+We started with a style guide: first the recurring components and styles, then the pages, put together from those pieces. We called it the “lego” way of building. It worked well for a site this large and complex, and it taught me a lot.

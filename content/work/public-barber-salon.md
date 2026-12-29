@@ -11,8 +11,8 @@ categories:
 client: Public Barber Salon
 date: '2007'
 summary: >-
-  Brand identity, print collateral, and website design for a San Francisco
-  barbershop.
+  Brand identity, print and website for a San Francisco barbershop, created
+  before it opened.
 cover:
   src: /work/public-barber-salon/public-03.webp
   alt: Public Barber Salon logo on the shop window
@@ -24,7 +24,16 @@ images:
 liveUrl: null
 status: null
 collaborators: []
-tools: []
+tools:
+  - Illustrator
+  - Photoshop
+  - HTML
+  - CSS
+  - JavaScript
 oldUrl: 'http://iamb4.com/projects/public-barber-salon-2/'
 ---
-Public Barber Salon, a hair salon based in San Francisco, hired me to brand the business before their initial opening. They were looking for something clean yet grungy. The work included identity, print collateral, window stickers, postcards, business cards, stickers, a web site, etc. The store opening was a great success, resulting in the expansion of a second shop in 2012.
+Public Barber Salon hired me to create its brand before the shop opened in San Francisco. They wanted something clean yet grungy.
+
+I did all of the work myself. I designed the logo and carried it through everything customers would see: the shop window, business cards, postcards, price list and stickers. I also designed and built the website.
+
+A second shop opened in 2012 and is still in business today.

@@ -7,8 +7,8 @@ categories:
 client: Clarity RCM
 date: '2026'
 summary: >-
-  Practice Analytics, monthly reporting dashboards that show dermatology
-  practices their revenue, collections and A/R.
+  A monthly financial reporting tool that shows dermatology practices their
+  revenue, collections and A/R.
 cover:
   src: /work/clarity-monthly-reports/practice-analytics-trends.webp
   focus: 100% 50%
@@ -29,11 +29,16 @@ images:
 liveUrl: null
 status: null
 collaborators: []
-tools: []
+tools:
+  - Next.js
+  - React
+  - TypeScript
+  - Tailwind CSS
+  - shadcn/ui
 oldUrl: null
 ---
-Monthly Reports is a project I worked on at [Clarity RCM](/work/clarity). It takes each practice's monthly data from an uploaded file to a dashboard the practice can read.
+I built the entire frontend for Clarity Monthly Reports, which turns each practice's monthly billing data into a dashboard the practice can read. A designer on the project created the designs, and others built the backend API. It's part of my work at [Clarity RCM](/work/clarity).
 
-- **Uploads.** Engineering staff upload and manage each client's monthly report files, which have to match a defined schema.
-- **Notifications.** Once a report is ready, staff can notify the client.
-- **Dashboards.** Charts and KPI cards show revenue, collections and A/R, with comparisons to the month before and tooltips that explain each number.
+- **Dashboards.** Charts and KPI cards cover revenue, collections and A/R. Each number is compared with the month before, and tooltips explain what it means.
+- **Report uploads.** Staff upload and manage each practice's monthly files, which have to match a defined schema.
+- **Notifications.** When a report is ready, staff can let the practice know from the same tool.

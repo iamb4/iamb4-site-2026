@@ -7,8 +7,8 @@ categories:
 client: Moniker
 date: '2014'
 summary: >-
-  Responsive WordPress site featuring custom grid layouts and subtle animations
-  for a branding studio.
+  A responsive WordPress site for a San Francisco branding studio, with custom
+  grid layouts and subtle animations.
 cover:
   src: /work/moniker/moniker-home.webp
   alt: Moniker home page with a grid of studio work
@@ -22,8 +22,13 @@ liveUrl: null
 status: null
 collaborators:
   - name: Upperquad
-    role: Agency
-tools: []
+    role: Agency, design
+tools:
+  - WordPress
+  - Sass
+  - Bootstrap
 oldUrl: 'http://iamb4.com/projects/moniker/'
 ---
-My favorite project while working at Upperquad, this site was for Brent Couchman’s design and branding studio. The site utilizes Sass Bootstrap, within WordPress, it is fully responsive and features a number of interesting grid and content animation configurations. Brent’s work is amazing which made working on it so much more fun.
+This was my favorite project at Upperquad: a site for Moniker, Brent Couchman's design and branding studio. Brent's work is amazing, which made building it even more fun.
+
+Our design team created the site's look, and I built all of it in WordPress with Sass and Bootstrap. It's fully responsive, with custom grid layouts and animations that bring the content in.

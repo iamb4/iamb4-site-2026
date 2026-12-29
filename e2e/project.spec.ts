@@ -33,3 +33,23 @@ test("More work shows the newest other projects and links back to the list", asy
   await page.getByRole("link", { name: "All work →" }).click();
   await expect(page).toHaveURL("/#work");
 });
+
+test("the details list the project's tools, if it has any", async ({
+  page,
+}) => {
+  const samples = [
+    projects.find((p) => p.tools.length > 0),
+    projects.find((p) => p.tools.length === 0),
+  ].filter((p) => p !== undefined);
+  for (const { slug, tools } of samples) {
+    await page.goto(`/work/${slug}`);
+    const entry = page
+      .locator("dl > div")
+      .filter({ has: page.getByText("Tools", { exact: true }) });
+    if (tools.length > 0) {
+      await expect(entry.locator("dd")).toHaveText(tools.join(", "));
+    } else {
+      await expect(entry).toHaveCount(0);
+    }
+  }
+});
