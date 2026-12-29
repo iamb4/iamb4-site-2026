@@ -44,18 +44,18 @@ audit and decisions: `docs/design-sync/` (`audit.md`, `figma-state.json` for nod
 | --- | --- |
 | **Final** (`0:1`) | Ready designs. Implement only from here. |
 | **Components** (`439:50`) | Library components. Don't edit from code. |
-| **WIP** (`439:51`) | Work in progress and reference: old `Frame 1`, an archive section with the unused project page directions and the old `Home`, and three more with the frames that had work filters (`585:590`), the work cards before role icons (`594:707`) and the pages before the Atmosphere and text updates (`597:281`). Guidance only. |
+| **WIP** (`439:51`) | Work in progress and reference: old `Frame 1`, an archive section with the unused project page directions and the old `Home`, and four more with the frames that had work filters (`585:590`), the work cards before role icons (`594:707`), the pages before the Atmosphere and text updates (`597:281`) and before the Clarity cards and 800px text (`601:1084`). Guidance only. |
 | **Proposed from code** (`439:52`) | Code-originated changes waiting for review. Empty when nothing is pending. |
 
 ### Frame → route map
 
 | Figma frame | Route | Notes |
 | --- | --- | --- |
-| `Home` (`596:302`) on Final | `/` (`app/page.tsx`) | Work list uses `Home cards — Editorial`: five projects, then three more per click. |
-| `Project page — Editorial` (`596:472`) on Final | `/work/[slug]` | Full page: cover, overview, details, image sequence (spread, pair, full width), More work grid. |
+| `Home` (`599:302`) on Final | `/` (`app/page.tsx`) | Work list uses `Home cards — Editorial`: five projects, then three more per click. |
+| `Project page — Editorial` (`599:650`) on Final | `/work/[slug]` | Full page: cover, overview, details, image sequence (spread, pair, full width), More work grid. |
 | `Project page — Editorial, 1 image` (`596:660`), `…, 2 images` (`596:734`) on Final | `/work/[slug]` | Short pages: cover only; cover plus one full-width image. |
-| `Home — mobile` (`596:387`), `Project page — Editorial, mobile` (`596:566`) on Final | `/`, `/work/[slug]` | 390px layouts, below the `md` breakpoint (768px). |
-| `Home cards — Editorial` (`592:432`) on Final | `/` work list | Alternating cards (image right, then left) that replace `Work card`, at rest and on hover; each links to `/work/[slug]`. |
+| `Home — mobile` (`599:446`), `Project page — Editorial, mobile` (`599:744`) on Final | `/`, `/work/[slug]` | 390px layouts, below the `md` breakpoint (768px). |
+| `Home cards — Editorial` (`599:548`) on Final | `/` work list | Alternating cards (image right, then left) that replace `Work card`, at rest and on hover; each links to `/work/[slug]`. |
 
 ### Component map
 
