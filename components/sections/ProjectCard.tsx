@@ -11,6 +11,7 @@ type ProjectCardProps = {
   /** Position in the list, from 1. Even numbers put the image on the left. */
   number: number;
   href: string;
+  className?: string;
 };
 
 /**
@@ -20,12 +21,20 @@ type ProjectCardProps = {
  * background lightens, the arrow moves and the category labels appear; side
  * by side, the title block also grows toward the image and its text follows.
  */
-export function ProjectCard({ project, number, href }: ProjectCardProps) {
+export function ProjectCard({
+  project,
+  number,
+  href,
+  className,
+}: ProjectCardProps) {
   const flip = number % 2 === 0;
   return (
     <Link
       href={href}
-      className="group relative flex flex-col bg-card-muted transition-colors duration-500 hover:bg-card focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring lg:block lg:h-110"
+      className={cn(
+        "group relative flex flex-col bg-card-muted transition-colors duration-500 hover:bg-card focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring lg:block lg:h-110",
+        className,
+      )}
     >
       <ProjectImage
         image={project.cover}

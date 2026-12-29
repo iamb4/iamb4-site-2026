@@ -1,8 +1,8 @@
 ---
 project: Clarity Monthly Reports
-role: []
+role:
+  - Engineer
 categories:
-  - design
   - engineering
 client: Clarity RCM
 date: '2026'
@@ -32,4 +32,8 @@ collaborators: []
 tools: []
 oldUrl: null
 ---
-Practice Analytics, monthly reporting dashboards that show dermatology practices their revenue, collections and A/R.
+Monthly Reports is a project I worked on at [Clarity RCM](/work/clarity). It takes each practice's monthly data from an uploaded file to a dashboard the practice can read.
+
+- **Uploads.** Engineering staff upload and manage each client's monthly report files, which have to match a defined schema.
+- **Notifications.** Once a report is ready, staff can notify the client.
+- **Dashboards.** Charts and KPI cards show revenue, collections and A/R, with comparisons to the month before and tooltips that explain each number.
