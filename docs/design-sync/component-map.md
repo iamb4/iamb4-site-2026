@@ -33,7 +33,7 @@ a sub-headline (`Card/Title`, an `h3` in code) and three paragraphs, which the c
 copy field can't hold. Content headings in `ContentBlocks` use `Card/Title`; paragraphs are 24px
 apart (`mb-6`, `spacing/6`).
 
-### `Home cards — Editorial` (`592:432`, frame on Final) → `ProjectCard`
+### `Home cards — Editorial` (`599:548`, frame on Final) → `ProjectCard`
 
 Code: `components/sections/ProjectCard.tsx`, listed by `WorkList.tsx`. Replaces `Work card`
 (`442:113`), which neither the `Home` frame nor the code uses any more. The side-by-side
@@ -50,7 +50,7 @@ layout starts at `lg` (1024px); below that, tablets included, cards stack as in 
 | `Tagline` (`Card/Tagline`) | `project.role`, joined |
 | `Summary` (`Card/Description`) | `project.summary` |
 
-### `Project page — Editorial` (`596:472`, frame on Final) → `app/work/[slug]/page.tsx`
+### `Project page — Editorial` (`599:650`, frame on Final) → `app/work/[slug]/page.tsx`
 
 | Figma layer | Code |
 | --- | --- |

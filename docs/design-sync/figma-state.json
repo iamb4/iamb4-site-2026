@@ -105,14 +105,14 @@
     "Work list empty": "473:231"
   },
   "finalPage": {
-    "Home (page frame for /)": "596:302",
-    "Project page — Editorial (page frame for /work/[slug])": "596:472",
+    "Home (page frame for /)": "599:302",
+    "Project page — Editorial (page frame for /work/[slug])": "599:650",
     "Project page — Editorial, 1 image": "596:660",
     "Project page — Editorial, 2 images": "596:734",
-    "Home cards — Editorial (replaces Work card in the home work list)": "592:432",
-    "Home about section (frame, not an instance)": "596:377",
-    "Home — mobile (390px, below md)": "596:387",
-    "Project page — Editorial, mobile (390px, below md)": "596:566"
+    "Home cards — Editorial (replaces Work card in the home work list)": "599:548",
+    "Home about section (frame, not an instance)": "599:377",
+    "Home — mobile (390px, below md)": "599:446",
+    "Project page — Editorial, mobile (390px, below md)": "599:744"
   },
   "proposedFromCode": {},
   "wipPage": {
@@ -120,6 +120,7 @@
     "Archive — project page directions (Mosaic, Index, Clarity copies, old Home)": "536:437",
     "Archive — work filters and year slider (Home, project page, Work list states, More work — no other matches)": "585:590",
     "Archive — work cards before role icons and hover (Home, Home — mobile, Home cards — Editorial)": "594:707",
-    "Archive — before the Atmosphere page, More work titles and text updates (Home, Home — mobile, four project page frames)": "597:281"
+    "Archive — before the Atmosphere page, More work titles and text updates (Home, Home — mobile, four project page frames)": "597:281",
+    "Archive — before the Clarity cards and 800px text (Home, Home — mobile, Home cards — Editorial, two project page frames)": "601:1084"
   }
 }
