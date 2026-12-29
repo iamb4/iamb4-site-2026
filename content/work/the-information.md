@@ -21,7 +21,10 @@ status: null
 collaborators:
   - name: Upperquad
     role: Agency, design
-tools: []
+tools:
+  - HTML
+  - CSS
+  - JavaScript
 oldUrl: 'http://iamb4.com/projects/the-information/'
 ---
 I was part of the Upperquad team that designed and built this site for The Information, Jessica Lessin's tech news publication. I worked on the frontend.

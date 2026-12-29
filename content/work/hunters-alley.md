@@ -27,7 +27,8 @@ collaborators:
     role: Agency, design
   - name: Aranja
     role: Development
-tools: []
+tools:
+  - Sass
 oldUrl: 'http://iamb4.com/projects/hunters-alley/'
 ---
 I worked on Hunters Alley while I was at Upperquad, together with Eiríkur Nilsson and Ægir Þorsteinsson from Aranja. Our design team at Upperquad designed the site.

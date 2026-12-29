@@ -24,7 +24,12 @@ images:
 liveUrl: null
 status: null
 collaborators: []
-tools: []
+tools:
+  - Illustrator
+  - Photoshop
+  - HTML
+  - CSS
+  - JavaScript
 oldUrl: 'http://iamb4.com/projects/public-barber-salon-2/'
 ---
 Public Barber Salon hired me to create its brand before the shop opened in San Francisco. They wanted something clean yet grungy.

@@ -29,7 +29,9 @@ images:
 liveUrl: null
 status: null
 collaborators: []
-tools: []
+tools:
+  - Illustrator
+  - Photoshop
 oldUrl: 'http://iamb4.com/projects/tonal-clothing/'
 ---
 Tonal Clothing was my own brand, a passion project I started in 2007. I designed the logo, the clothing and the marketing, and designed and built the online store.
