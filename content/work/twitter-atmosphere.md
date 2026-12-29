@@ -1,15 +1,15 @@
 ---
 project: Twitter Atmosphere
 role:
-  - Engineer
+  - Front-end Engineer
 categories:
   - engineering
 client: Twitter
 date: '2022'
 startDate: '2021'
 summary: >-
-  Atmosphere, Twitter's design system and AEM component library for its
-  marketing websites.
+  The design system behind Twitter's marketing websites, with component
+  libraries in React and Adobe Experience Manager.
 cover:
   src: /work/twitter-atmosphere/atmosphere-home.webp
   focus: 50% 0%
@@ -42,11 +42,19 @@ images:
 liveUrl: null
 status: null
 collaborators: []
-tools: []
+tools:
+  - React
+  - TypeScript
+  - Styled Components
+  - Storybook
+  - Adobe Experience Manager
+  - HTL (Sightly)
+  - CSS
 oldUrl: null
 ---
-I was a front-end engineer on the growing team that built Atmosphere. It has component libraries in React and Adobe Experience Manager (AEM), and kept branding consistent across more than 50 [Twitter websites](/work/twitter).
+I was one of three engineers on Atmosphere, a sub-team of [the group behind Twitter's websites](/work/twitter) that focused only on the design system. It kept branding consistent across more than 50 Twitter websites. With a team that size, I worked on most of it, from the components to the color tokens.
 
-- **Foundations.** Shared rules for color, type, spacing and grid, with color tokens that follow one naming pattern and a linter to check them.
-- **Components.** Each component's Figma properties, such as size and color, match the options authors choose from in AEM.
-- **Results.** The sites built on it served more than 100 million users a month in over 40 languages, and it cut production time and cost by about half.
+- **Two libraries.** We built a library of React primitives with Styled Components and Storybook, and a component library for Adobe Experience Manager (AEM), where authors put pages together.
+- **Foundations.** Both follow shared rules for color, type, spacing and grid. The color tokens use one naming pattern, with a linter to check them.
+- **Design to authoring.** Each component's Figma properties, such as size and color, match the options authors choose from in AEM.
+- **Results.** We estimated that it cut production time and cost by about half.

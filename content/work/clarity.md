@@ -9,8 +9,8 @@ date: '2026'
 startDate: '2025'
 order: 1
 summary: >-
-  Billing and revenue cycle tools for dermatology practices: an admin app for
-  statements, claims and reconciliation.
+  An internal admin portal for dermatology billing, used by operations,
+  engineering and admin teams.
 cover:
   src: /work/clarity/statements-blurred.webp
   alt: 'Clarity RCM admin: statements table with status badges'
@@ -42,15 +42,15 @@ tools:
   - TypeScript
   - Tailwind CSS
   - shadcn/ui
+  - Storybook
   - Auth0
 oldUrl: null
 ---
-I'm a front-end engineer on the small team building Clarity RCM's admin app from the ground up. It's where staff manage patients, statements, reconciliation and organizations, built with Next.js, React, TypeScript, Tailwind and shadcn/ui. The app handles patient billing data, so access control and security were core requirements from the start.
+I'm driving development of Clarity RCM's admin portal, the internal app its operations, engineering and admin teams use to manage statements, reconciliation, tasks and organizations. I'm part of the small team building it from the ground up with Next.js, React, TypeScript and shadcn/ui.
 
-- **Permissions.** I built detailed, Auth0-backed permissions across the app. Each role sees only the views and actions it needs, which keeps access to patient data to a minimum.
-- **Secure previews.** I designed a way to preview patient-facing billing pages from the admin app using short-lived, signed tokens. It replaced a server-to-server design with a simpler one.
-- **Credentials.** I built the screens for storing each practice's API secrets, with masked inputs and access limited by permission.
-- **Billing workflows.** I built core statement and reconciliation workflows, along with the tools for configuring organizations.
-- **Shared components.** I led the move from a legacy CSS system to Tailwind and shadcn/ui, replacing one-off styles with reusable components.
+- **Core features.** I've built much of the reconciliation, task management, organization setup and notifications.
+- **Secure branding preview.** Staff can see each practice's logo and colors in the separate patient-facing app without leaving the admin portal. I designed the connection around signed, short-lived tokens, which replaced a more complex server-to-server design.
+- **Permissions.** The portal handles patient billing data, so each role sees only the views and actions it needs. I built those permissions on Auth0, along with the screens that store each practice's API credentials.
+- **Design system.** I led the move from a legacy CSS system to Tailwind and shadcn/ui, and set up the Storybook library and linting rules the team works from.
 
-The app's reporting tool has its own page: [Clarity Monthly Reports](/work/clarity-monthly-reports).
+The portal's reporting tool has its own page: [Clarity Monthly Reports](/work/clarity-monthly-reports).

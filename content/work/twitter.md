@@ -1,7 +1,7 @@
 ---
 project: Twitter
 role:
-  - Engineer
+  - Front-end Engineer
 categories:
   - engineering
 client: Twitter
@@ -9,8 +9,8 @@ date: '2022'
 order: 1
 startDate: '2017'
 summary: >-
-  Twitter's marketing websites beyond twitter.com, built in React and Adobe
-  Experience Manager on a shared design system.
+  Five years building Twitter's websites beyond twitter.com, including its
+  help, marketing and engineering sites.
 cover:
   src: /work/twitter/developer-platform-hero.webp
   focus: 0% 50%
@@ -45,10 +45,10 @@ tools:
   - CSS
 oldUrl: null
 ---
-I was a front-end engineer on Twitter's marketing websites: the sites beyond twitter.com, such as the developer platform, About, Business and campaign pages. Day to day I worked in HTL (Sightly) and AEM, React, and HTML, CSS and JavaScript.
+I spent five years as a front-end engineer on Twitter's websites beyond twitter.com. I worked most on the help, marketing and engineering sites. I also worked on the developer platform, About, Business, privacy and partner sites, and one for Cannes 2018.
 
-I was part of a growing team that built a design system, [Atmosphere](/work/twitter-atmosphere), with React and Adobe Experience Manager (AEM) component libraries, to keep branding consistent across more than 50 Twitter websites.
+- **Shared components.** Most of my work went into the component library behind these sites, built with Adobe Experience Manager (AEM), HTL (Sightly) and React. It let teams around the world create and manage their own pages.
+- **Reach.** The library supported more than 50 websites in over 40 languages, which reached an estimated 100 million people a month.
+- **Growth.** I joined as a contractor in 2017, became a full-time employee in 2019 and was promoted to Senior Front-end Engineer in 2021.
 
-- **Reach.** The sites built on it served more than 100 million users a month in over 40 languages, and let teams around the world create and manage their own content.
-- **Cost.** It cut production time and cost by about half and gave Twitter's websites one consistent brand experience.
-- **Recognition.** I was promoted from Software Engineer to Senior Software Engineer.
+The design system behind the sites has its own page: [Twitter Atmosphere](/work/twitter-atmosphere).

@@ -12,8 +12,8 @@ categories:
 client: Tonal Clothing
 date: '2007'
 summary: >-
-  Independent clothing brand project involving product development, marketing,
-  and ecommerce.
+  A clothing brand I started in 2007 and ran myself, from the logo and T-shirts
+  to the online store.
 cover:
   src: /work/tonal-clothing/tonal-01.webp
   alt: 'Tonal Clothing T-shirts, hang tags and stickers'
@@ -28,10 +28,10 @@ images:
     alt: Tonal Clothing posters and marketing graphics
 liveUrl: null
 status: null
-collaborators:
-  - name: Agility Graphics
-    role: Agency
+collaborators: []
 tools: []
 oldUrl: 'http://iamb4.com/projects/tonal-clothing/'
 ---
-Tonal Clothing was a clothing brand I created in 2007 as a side project and creative outlet. It was a great learning experience for me in terms of getting product into shops and developing some marketing and social media promotional skills. I received orders from all over the world and made it to the best of the U.S. Thrillist.
+Tonal Clothing was my own brand, a passion project I started in 2007. I designed the logo, the clothing and the marketing, and designed and built the online store.
+
+It taught me how to get a product into shops and how to promote it. Orders came in from all over the world, and the brand was featured on Thrillist.

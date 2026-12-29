@@ -7,8 +7,8 @@ categories:
 client: The Information
 date: '2013'
 summary: >-
-  A responsive tech news site that keeps its content readable and well displayed
-  at every screen size.
+  A responsive site for the tech news publication The Information, designed to
+  put the reading first.
 cover:
   src: /work/the-information/ti-home-01.webp
   alt: The Information home page with a list of articles
@@ -20,8 +20,10 @@ liveUrl: null
 status: null
 collaborators:
   - name: Upperquad
-    role: Agency
+    role: Agency, design
 tools: []
 oldUrl: 'http://iamb4.com/projects/the-information/'
 ---
-Jessica Lessin’s web site reporting on tech news. The idea of this site was to really let the content be in the foreground and to make sure that it was easily readable and beautifully displayed in all screen sizes. We spent a large amount of time working on the display of the content in the different view sizes.
+I was part of the Upperquad team that designed and built this site for The Information, Jessica Lessin's tech news publication. I worked on the frontend.
+
+The idea was to keep the articles in the foreground, easy to read and well presented on any screen. We spent much of our time on exactly that, working out how the content should look at each size.
