@@ -57,7 +57,7 @@ layout starts at `lg` (1024px); below that, tablets included, cards stack as in 
 | `Back link` | a link to `/#work` in `app/work/[slug]/page.tsx` |
 | `Cover` (image 16:9 + `Title block`, `Display/Large`) | `ProjectCover` |
 | `Overview` (`Card/Title` heading, `Body/Copy` lead, `Card/Description` text) | `ProjectOverview`: `summary` as the lead, the Markdown body below |
-| `Details` (Client, Role, Year, With) | `ProjectDetails`; empty ones are left out. Code also has Tools, on its own row (not in Figma yet) |
+| `Details` (Client, Role, Year, With, then `Tools` on its own row) | `ProjectDetails`; empty ones are left out |
 | `Spread 01.` / `Spread 02.` (608 × 456 + note, `Display/Medium` number) | `ImageSequence`, row kind `spread`: an image with a `note` |
 | `Pair` (2 × 494 × 659) | row kind `pair`: two tall images in a row |
 | `Full width` (+ `Caption`) | row kind `full`: wide images, shown uncropped (see below) |
