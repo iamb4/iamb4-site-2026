@@ -10,7 +10,10 @@ test("the contact form explains what's missing before sending", async ({
   const form = page.getByRole("form", { name: "Contact" });
   await form.getByRole("button", { name: "Send message" }).click();
 
-  await expect(form.getByLabel("From")).toHaveAttribute("aria-invalid", "true");
+  await expect(form.getByLabel("Email")).toHaveAttribute(
+    "aria-invalid",
+    "true",
+  );
   await expect(form.getByText("Enter your email address.")).toBeVisible();
   await expect(form.getByText("Enter a subject.")).toBeVisible();
   await expect(
@@ -18,7 +21,7 @@ test("the contact form explains what's missing before sending", async ({
   ).toBeVisible();
 
   // Each error is tied to its field for screen readers.
-  await expect(form.getByLabel("From")).toHaveAccessibleDescription(
+  await expect(form.getByLabel("Email")).toHaveAccessibleDescription(
     "Enter your email address.",
   );
   await expect(form.getByLabel("Message")).toHaveAccessibleDescription(
@@ -26,7 +29,7 @@ test("the contact form explains what's missing before sending", async ({
   );
 
   // Fixing a field clears its error.
-  await form.getByLabel("From").fill("ada@example.com");
+  await form.getByLabel("Email").fill("ada@example.com");
   await form.getByRole("button", { name: "Send message" }).click();
   await expect(form.getByText("Enter your email address.")).toBeHidden();
 });
@@ -34,7 +37,7 @@ test("the contact form explains what's missing before sending", async ({
 test("a failed send keeps what was typed", async ({ page }) => {
   // The e2e server has no Resend key, so sending fails on the server.
   const form = page.getByRole("form", { name: "Contact" });
-  await form.getByLabel("From").fill("ada@example.com");
+  await form.getByLabel("Email").fill("ada@example.com");
   await form.getByLabel("Subject").fill("Hello");
   await form.getByLabel("Message").fill("A message that is long enough.");
   await form.getByRole("button", { name: "Send message" }).click();
@@ -51,7 +54,7 @@ test("losing the connection keeps the page and what was typed", async ({
   page,
 }) => {
   const form = page.getByRole("form", { name: "Contact" });
-  await form.getByLabel("From").fill("ada@example.com");
+  await form.getByLabel("Email").fill("ada@example.com");
   await form.getByLabel("Subject").fill("Hello");
   await form.getByLabel("Message").fill("A message that is long enough.");
   await page.route("**/*", (route) =>

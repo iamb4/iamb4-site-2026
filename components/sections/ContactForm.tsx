@@ -33,7 +33,7 @@ type TextField = {
 };
 
 const textFields: TextField[] = [
-  { name: "from", label: "From", type: "email", autoComplete: "email" },
+  { name: "from", label: "Email", type: "email", autoComplete: "email" },
   { name: "name", label: "Name (optional)", autoComplete: "name" },
   { name: "subject", label: "Subject", autoComplete: "off" },
 ];
